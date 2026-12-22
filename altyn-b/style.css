@@ -134,3 +134,5 @@ dialog::backdrop{background:#0b0607}
 @media(max-height:520px){.hero{height:calc(100svh - 128px);min-height:190px;--hh:calc(100svh - 152px)}.hero .d{display:block}}
 @media(min-height:521px) and (max-height:640px) and (min-width:821px){.selv span{font-size:14px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.good:hover img{transform:none}}
+
+html{color-scheme:dark;scrollbar-color:#6b4a3a #1a1012}

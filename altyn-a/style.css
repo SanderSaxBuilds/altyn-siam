@@ -134,3 +134,5 @@ dialog::backdrop{background:rgba(8,4,3,.66)}
  .stop .say{left:0;right:auto;bottom:0;width:33vw;padding:0 0 12px 16px}.stop ul,.stop.long ul{display:none}
  .stop h1{font-size:27px}.stop h2{font-size:34px}.stop .say>p{font-size:16px;margin:6px 0 10px;max-width:25vw}
 }
+
+html{color-scheme:dark;scrollbar-color:#6b4a22 #120c08}

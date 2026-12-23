@@ -3,9 +3,9 @@ let L={};try{L=JSON.parse(localStorage[K]||'{}')}catch(e){}for(const k in L)if(!
 const nm=g=>g.t+', '+g.s,msg=()=>'Здравствуйте. Хочу заказать в ALTYN SIAM.\n'+Object.keys(L).map((k,i)=>`${i+1}. ${nm(G[k])}${G[k].c?', код '+G[k].c:''}, ${L[k]} шт.`).join('\n')+'\nПодскажите, пожалуйста, цену и наличие.';
 const im=g=>`<img src="${R}a/goods/${g.i}-s.webp" width="${g.w}" height="${g.h}" alt="" loading="lazy">`;
 const nb=t=>t.replace(/[^\s,]+-[^\s,]+/g,m=>m.length<19?`<n-b>${m}</n-b>`:m);const link=(e,t)=>{e.href=W+encodeURIComponent(t)};
-function draw(){const a=Object.keys(L),n=a.reduce((s,k)=>s+L[k],0);$$('.cn').forEach(e=>e.textContent=n||'');
+function draw(){const a=Object.keys(L),n=a.reduce((s,k)=>s+L[k],0);$$('.cn').forEach(e=>{const t=''+(n||'');if(e.textContent!==t){e.textContent=t;if(t&&draw.r&&e.animate&&!matchMedia('(prefers-reduced-motion:reduce)').matches)e.animate([{scale:1},{scale:1.45},{scale:1}],{duration:280,easing:'ease-out'})}});draw.r=1;
 $$('[data-add]').forEach(b=>{const on=!!L[b.dataset.add];b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);const x=$('span',b);if(x)x.textContent=on?'В списке':'В список'});
-const d=$('#list');if(d){$('.dl',d).innerHTML=a.map(k=>`<li>${im(G[k])}<div><b>${nb(G[k].t)}</b><span>${G[k].s}</span></div><div class="qt"><button data-m="${k}" aria-label="Меньше">-</button><output>${L[k]}</output><button data-p="${k}" aria-label="Больше">+</button></div></li>`).join('')||'<li class="nil">Здесь пока пусто. Нажмите плюс у товара, и он появится в списке.</li>';const s=$('.b',d);s.hidden=!a.length;link(s,msg())}
+const d=$('#list');if(d){$('.dl',d).innerHTML=a.map(k=>`<li>${im(G[k])}<div><b>${nb(G[k].t)}</b><span>${G[k].s}</span></div><div class="qt"><button data-m="${k}" aria-label="Меньше">-</button><output>${L[k]}</output><button data-p="${k}" aria-label="Больше">+</button></div></li>`).join('')||'<li class="nil">Здесь пока пусто. Нажмите «В список» у товара, и он появится в списке.</li>';const s=$('.b',d);s.hidden=!a.length;link(s,msg())}
 const p=$('#prev');if(p&&a.length){p.textContent=msg();const l=$('#prevl');link(l,msg());const x=$('span',l);x.textContent='Отправить мой список'}}
 const save=()=>{try{localStorage[K]=JSON.stringify(L)}catch(e){}draw()};
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;

@@ -4,9 +4,9 @@ const nm=g=>g.t+', '+g.s,msg=()=>'Здравствуйте. Хочу заказ�
 const im=g=>`<img src="${R}a/goods/${g.i}-s.webp" width="${g.w}" height="${g.h}" alt="" loading="lazy">`;
 const nb=t=>t.replace(/[^\s,]+-[^\s,]+/g,m=>m.length<19?`<n-b>${m}</n-b>`:m);const link=(e,t)=>{e.href=W+encodeURIComponent(t)};
 function draw(){const a=Object.keys(L),n=a.reduce((s,k)=>s+L[k],0);$$('.cn').forEach(e=>e.textContent=n||'');
-$$('[data-add]').forEach(b=>{const on=!!L[b.dataset.add];b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);const x=$('span',b);if(x)x.textContent=x.dataset.t=on?'В списке':'В список'});
+$$('[data-add]').forEach(b=>{const on=!!L[b.dataset.add];b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);const x=$('span',b);if(x)x.textContent=on?'В списке':'В список'});
 const d=$('#list');if(d){$('.dl',d).innerHTML=a.map(k=>`<li>${im(G[k])}<div><b>${nb(G[k].t)}</b><span>${G[k].s}</span></div><div class="qt"><button data-m="${k}" aria-label="Меньше">-</button><output>${L[k]}</output><button data-p="${k}" aria-label="Больше">+</button></div></li>`).join('')||'<li class="nil">Здесь пока пусто. Нажмите плюс у товара, и он появится в списке.</li>';const s=$('.b',d);s.hidden=!a.length;link(s,msg())}
-const p=$('#prev');if(p&&a.length){p.textContent=msg();const l=$('#prevl');link(l,msg());const x=$('span',l);x.textContent=x.dataset.t='Отправить мой список'}}
+const p=$('#prev');if(p&&a.length){p.textContent=msg();const l=$('#prevl');link(l,msg());const x=$('span',l);x.textContent='Отправить мой список'}}
 const save=()=>{try{localStorage[K]=JSON.stringify(L)}catch(e){}draw()};
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
 if(d.add){if(L[d.add])delete L[d.add];else L[d.add]=1;save()}
@@ -32,7 +32,7 @@ const ctl=()=>{const n=document.createElement('div'),v='<svg viewBox="0 0 20 20"
 const cw=$('.cf .w');if(cw){const n=ctl(),x=document.createElement('div'),[a,z]=$$('.ar',n),B=$$('button',cw),M=()=>cw.scrollWidth-cw.clientWidth,P=()=>parseFloat(getComputedStyle(cw).paddingLeft);n.hidden=false;x.className='cx';x.append(n);$('.cf').after(x);$('output',n).textContent=$('output',cw).textContent;
 const cut=l=>{const r=l+cw.clientWidth,b=B.find(b=>b.offsetLeft+b.offsetWidth>r-4);return b?[(r-b.offsetLeft)/b.offsetWidth,b.offsetWidth]:[.5,0]};
 const fit=l=>{l=Math.max(0,Math.min(l,M()));if(l>M()-5)return M();const [f,w]=cut(l);return f<.18?l+(.24-f)*w:f>.8?l-(f-.7)*w:l};
-const up=()=>{const m=M();x.hidden=m<5;a.disabled=cw.scrollLeft<5;z.disabled=cw.scrollLeft>m-5},gap=()=>{cw.style.gap='';if(M()<5)return;for(const g of [8,10,12,14,16,6,4]){cw.style.gap=g+'px';const f=cut(0)[0];if(f>.18&&f<.8)return}cw.style.gap=''};
+const up=()=>{const m=M();x.hidden=m<5;a.disabled=cw.scrollLeft<5;z.disabled=cw.scrollLeft>m-5},gap=()=>{cw.style.gap='';if(M()<5)return;for(const g of [26,24,28,22,30,20,18]){cw.style.gap=g+'px';const f=cut(0)[0];if(f>.18&&f<.8)return}cw.style.gap=''};
 const to=l=>cw.scrollTo({left:fit(l),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 z.onclick=()=>{const r=cw.scrollLeft+cw.clientWidth,b=B.find(b=>b.offsetLeft+b.offsetWidth>r+2);if(b)to(b.offsetLeft-P())};a.onclick=()=>{const b=B.filter(b=>b.offsetLeft<cw.scrollLeft+P()-2).pop();if(b)to(b.offsetLeft+b.offsetWidth+P()-cw.clientWidth)};
 let t=0;cw.addEventListener('scroll',()=>{t=t||requestAnimationFrame(()=>{t=0;up()})},{passive:true});new ResizeObserver(()=>{gap();up()}).observe(cw);document.fonts.ready.then(()=>{gap();up()})}

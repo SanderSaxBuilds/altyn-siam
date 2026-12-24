@@ -48,4 +48,10 @@ const io=new IntersectionObserver(L=>L.forEach(e=>{if(e.isIntersecting){e.target
 const iq=new IntersectionObserver(L=>L.forEach(e=>{if(e.isIntersecting){e.target.classList.add('run');iq.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px',threshold:1});$$('.rn').forEach(e=>iq.observe(e));
 // home: the large logo hangs over the header, the small one comes when the large one has gone up
 const lk=$('.hero .lk');if(lk){let t=0;const B=document.body,H=$('.hd'),f=()=>{t=0;B.classList.toggle('scr',scrollY>6);B.classList.toggle('past',lk.getBoundingClientRect().bottom<H.offsetHeight+6)};f();addEventListener('scroll',()=>{t=t||requestAnimationFrame(f)},{passive:true})}
+// threads drift in place while the page moves, the two sheets slide against each other and settle softly. Whole device pixels, nothing runs when the page stands still
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const D=devicePixelRatio||1,px=v=>Math.round(v*D)/D,on=new Set;let v=0,run=0;const y0=scrollY;
+const io2=new IntersectionObserver(L=>L.forEach(e=>{if(e.isIntersecting)on.add(e.target);else on.delete(e.target)}));
+$$('.oils,.balms,.tq,.care,.her,.o2,.wd2+.ad,.dh,.it').forEach(h=>{const i=document.createElement('i');i.className='th';i.setAttribute('aria-hidden','true');i.append(document.createElement('b'),document.createElement('b'));h.classList.add('thh');h.prepend(i);io2.observe(i)});
+const f=()=>{v+=(scrollY-y0-v)*.09;on.forEach(i=>{i.firstChild.style.transform=`translate3d(${px(24*Math.sin(v/520))}px,0,0)`;i.lastChild.style.transform=`translate3d(${px(-14*Math.sin(v/520))}px,${px(210*Math.sin(v/900))}px,0)`});if(Math.abs(scrollY-y0-v)>.4)requestAnimationFrame(f);else run=0};
+addEventListener('scroll',()=>{if(!run){run=1;requestAnimationFrame(f)}},{passive:true})}
 draw()})();

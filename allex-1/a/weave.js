@@ -1,5 +1,5 @@
 // The brand cloth woven in light. One WebGL canvas for the whole site stands in the block on screen, every other block keeps a sharp still of its last frame.
-// <section data-w="black" data-m="1" data-at="78,52" data-r="1"> colour, cloth (0 ikat rhombs, 1 sun star, 2 mudmee waves, 3 weft lattice), centre in percent, size. data-to=".sel" puts the centre behind that element. el.hit() sends a shock through the threads.
+// <section data-w="black" data-m="1" data-at="78,52" data-r="1"> colour, cloth (0 ikat rhombs, 1 sun star, 2 mudmee waves, 3 weft lattice, 4 Forte threads that shoot up from under the pack, 5 Impegra two bundles that meet and wind round each other, 6 Prostate Complex an even current that parts round the pack, 7 the blow of the double impact), centre in percent, size. data-to=".sel" puts the centre behind that element. el.hit() sends a shock through the threads.
 // Always drawn in the real pixels of the screen. A slow device never gets a blurred cloth, it keeps the sharp still and only the light moves over it.
 (()=>{const H=[...document.querySelectorAll('[data-w]')];if(!H.length)return;
 const calm=matchMedia('(prefers-reduced-motion:reduce)'),gl=document.createElement('canvas'),g=gl.getContext('webgl',{alpha:false,antialias:false,depth:false,powerPreference:'low-power'});if(!g)return;
@@ -8,8 +8,8 @@ float h1(float n){return fract(sin(mod(n,1013.)*12.9898)*43758.5453);}
 float tri(float x){return abs(fract(x)-.5)*2.;}
 float in1(float c,float a,float z,float w){return clamp((c-a)/w+.5,0.,1.)*clamp((z-c)/w+.5,0.,1.);}
 void main(){vec2 p=vec2(gl_FragCoord.x,Z.y-gl_FragCoord.y)/R;
-bool weft=M>2.5;float tw=(R<1.4?2.:R<2.4?3.:4.)/R,along=weft?p.y:p.x,cross=weft?p.x:p.y,th=floor(along/tw),j=h1(th)-.5,j2=h1(floor(th/5.)+71.)-.5,j3=h1(floor(th/17.)+9.)-.5;
-vec2 s=weft?vec2(p.x,(th+.5)*tw):vec2((th+.5)*tw,p.y),q=s-C;                                    // a thread has one colour across its width
+bool nw=M>3.5,weft=M>2.5&&!nw;float tw=(R<1.4?2.:R<2.4?3.:4.)/R,along=weft?p.y:p.x,cross=weft?p.x:p.y,th=floor(along/tw),j=h1(th)-.5,j2=h1(floor(th/5.)+71.)-.5,j3=h1(floor(th/17.)+9.)-.5;
+vec2 q0=p-C,s=weft?vec2(p.x,(th+.5)*tw):vec2((th+.5)*tw,p.y),q=s-C;                                    // a thread has one colour across its width
 float dye=j*15.+j2*13.+j3*9.;if(M>.5&&M<1.5)dye=j*9.+j2*7.;if(M>1.5&&M<2.5)dye=j*10.+j2*6.;if(weft)dye=j*8.+j2*5.;
 if(weft)q.x+=dye;else q.y+=dye;                                                                 // every thread is dyed a little higher or lower, that is the ikat edge
 float far=length((p-C)/vec2(max(C.x,D.x-C.x),D.y*(D.x<600.&&D.y>D.x*1.15?.5:.9))),d=(abs(q.x)/.80+abs(q.y))/Q,gold=0.,wv=d;vec3 col=k;
@@ -21,6 +21,15 @@ else if(M<1.5){float ax=abs(q.x),ay=abs(q.y),sq=max(ax,ay),di=(ax+ay)*.7071,st=m
 else if(M<2.5){float P=212.,x=abs(q.x)/P,zg=tri(x+.5),Hh=128.,y=(q.y-zg*96.)/Hh+T*.028,c=fract(y),w=1./Hh/R*1.2;                          // the river of the Thai mudmee, waves climb past the pack
  wv=length(q/vec2(1.25,1.))/Q;float e=abs(fract(x*2.+.25)-.5)*P*.5/Hh,o=abs(c-.68)+e*.92;
  col=mix(col,m,in1(c,.02,.17,w));gold=in1(c,.205,.225,w)+in1(c,.375,.395,w);col=mix(col,b,in1(c,.235,.365,w));col=mix(col,m,in1(o,-1.,.215,w)*.9);col=mix(col,k,in1(o,-1.,.155,w));gold+=in1(o,.085,.115,w);col=mix(col,b,in1(o,-1.,.055,w));col=mix(col,l,min(gold,1.));}
+else if(nw&&(M<4.5||M>6.5)){bool hitm=M>6.5;vec2 o=p-C-vec2(0.,hitm?0.:Q*.92);float A=atan(o.x,-o.y),rr=length(o),K=hitm?.10472:.0698,n=A/K,i=floor(n),c=abs(fract(n)-.5)*K*rr,h=h1(i+40.),e=h1(i*3.+7.);
+ float beam=1.-smoothstep(.45,1.5+.4*e,c),st=smoothstep(.22+.75*h,.55+.95*h,rr/Q),ph=fract(rr/(Q*1.9)-T*(.055+.035*e)-h),tail=ph*ph*ph*ph;                     // each thread starts at its own height, a charge runs up along it
+ float fan=hitm?1.:smoothstep(1.42,.75,abs(A));gold=beam*st*fan*(.34+.9*tail);col=mix(col,m,fan*st*step(.62,e)*.75);col=mix(col,l,min(gold,1.));wv=rr/Q*.8;}
+else if(nw&&M<5.5){float ca=.955,sa=-.296;vec2 z=vec2(ca*q0.x+sa*q0.y,-sa*q0.x+ca*q0.y);float ax=abs(z.x)/Q,en=mix(.17,.62,smoothstep(.25,1.7,ax))*Q,f=2.5/Q,a=z.x*f+.35*sin(T*.16),y=sin(a)*en,sl=cos(a)*en*f,N=1./sqrt(1.+sl*sl),sp=mix(5.5,15.,smoothstep(.1,1.5,ax)),hf=sp*5.5;
+ float d1=(z.y-y)*N,d2=(z.y+y)*N,b1=1.-smoothstep(hf-1.,hf+1.,abs(d1)),b2=1.-smoothstep(hf-1.,hf+1.,abs(d2)),l1=b1*(1.-smoothstep(.5,1.6,abs(fract(d1/sp+.5)-.5)*sp)),l2=b2*(1.-smoothstep(.5,1.6,abs(fract(d2/sp+.5)-.5)*sp));
+ float ov=step(.5,fract(floor(a/3.14159+.5)*.5+.25)),g1=.62+.38*sin(z.x/Q*3.-T*.5),g2=.62+.38*sin(z.x/Q*3.+T*.5);l1*=mix(1.-b2*.92,1.,ov);l2*=mix(1.,1.-b1*.92,ov);                                   // over and under, like two people arm in arm
+ col=mix(col,m,max(b1,b2)*.55);col=mix(col,l,l1*g1);col=mix(col,b,l2*g2);gold=l1*g1;wv=ax*.8;}
+else if(nw){vec2 z=q0;z.y+=sin(z.x/(Q*.62)+T*.11)*Q*.045+sin(z.x/(Q*1.5)-T*.07)*Q*.08;float A2=Q*Q*.30,r2=max(dot(z,z),A2*.35),ps=z.y*(1.-A2/r2),gy=length(vec2(2.*z.x*z.y*A2/(r2*r2),1.-A2/r2+2.*z.y*z.y*A2/(r2*r2))),sp=Q/12.,n=ps/sp,i=floor(n+.5),c=abs(n-i)*sp/max(gy,.25);      // lines of a quiet stream round a stone
+ float wd=mod(i,4.)<.5?1.7:1.15,ln=1.-smoothstep(wd-.75,wd+.35,c),go=.5+.5*sin(z.x/(Q*.75)-T*.34+i*.9);gold=ln*(.26+.62*go*go*go)*smoothstep(A2*.55,A2*1.1,dot(z,z));col=mix(col,m,.5+.5*sin(i*1.3));col=mix(col,l,gold);wv=length(z)/Q;}
 else{float a=q.x/152.,e=q.y/118.+T*.006,u=a+e,v=a-e;vec2 id=floor(vec2(u,v)+.5),f=abs(fract(vec2(u,v)+.5)-.5);float c=max(f.x,f.y)*2.,w=.017/R*1.3,od=mod(id.x+id.y,2.);   // small rhombs side by side, thread runs across
  vec2 cc=vec2((id.x+id.y)*.5*152.,((id.x-id.y)*.5-T*.006)*118.);wv=length(cc)/Q*1.05;
  col=mix(col,mix(m,b,od*.55),in1(c,.50,.80,w));gold=in1(c,.88,.915,w);col=mix(col,b,in1(c,.20,.40,w));gold+=in1(c,.40,.435,w)*od+in1(c,-1.,.085,w);col=mix(col,l,min(gold,1.));
@@ -28,7 +37,8 @@ else{float a=q.x/152.,e=q.y/118.+T*.006,u=a+e,v=a-e;vec2 id=floor(vec2(u,v)+.5),
 float ring=fract(T*.075)*3.4-.3,w=exp(-pow((wv-ring)*3.2,2.))*smoothstep(3.1,1.6,ring);                 // light that travels outwards from the pack
 float sh=S<0.?0.:exp(-pow((d-S*2.9)*4.,2.))*exp(-S*1.7)*2.6;
 vec2 sp=(p-C-vec2(sin(T*.21)*D.x*.10,-D.y*.12+cos(T*.17)*D.y*.06))/vec2(D.x*.46,D.y*.62);float L=exp(-dot(sp,sp)*1.5);
-float fade=weft?smoothstep(1.02,.18,far):smoothstep(1.25,.25,far);float amt=clamp((.20+.80*L+w*(weft?.85:.55)+sh)*fade,0.,1.6);
+float fade=weft?smoothstep(1.02,.18,far):smoothstep(1.25,.25,far);if(nw){bool tall=D.y>D.x*1.05;float sd=C.x<D.x*.5?1.:-1.;fade=tall?smoothstep(.50,.24,(p.y-C.y)/D.y):M>6.5?smoothstep(1.1,.3,far):smoothstep(.40,.13,(p.x-C.x)*sd/D.x);}      // no thread runs under the text
+float amt=clamp(((nw?.62:.20)+(nw?.38:.80)*L+w*(nw?.18:weft?.85:.55)+sh)*fade,0.,1.6);if(nw)gold*=.5;
 vec3 o=mix(k,col,min(amt,1.));o+=l*(w*.10+sh*.34)*(gold*1.6+.35)*fade;
 float rd=abs(fract(along/tw)-.5)*2.,pk=mod(floor(cross/tw/1.5)+mod(th,2.),2.);                              // the round of the thread and the pick that crosses it, seen on a sharp screen
 o*=.93+.14*h1(th+3.);o*=(1.05-.17*rd*rd*step(1.5,R))*(.955+.08*pk);
@@ -39,7 +49,7 @@ g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Fl
 const u={};for(const n of['Z','D','C','T','S','Q','M','R','k','m','b','l'])u[n]=g.getUniformLocation(P,n);
 const X=s=>s.match(/../g).map(h=>parseInt(h,16)/255);
 //        ground   band     broad    fine gold
-const W={black:['0B0D0D','1E170C','33260F','8A6829'],wine:['3A0911','540F1B','6B1724','B07A35'],emerald:['05271D','0A3C2D','0F5440','AF8A3D'],bronze:['1A1209','2E210F','4A3517','B28A3E'],ivory:['F3EAD7','EDE1C8','E7D7B6','D9BE83'],gold:['DDB360','E5BF71','EBCB86','FAE7B8']};
+const W={black:['0B0D0D','1E170C','33260F','8A6829'],wine:['3A0911','540F1B','6B1724','B07A35'],emerald:['05271D','0A3C2D','0F5440','AF8A3D'],bronze:['1A1209','2E210F','4A3517','B28A3E'],ivory:['F3EAD7','EDE1C8','E7D7B6','D9BE83'],gold:['DDB360','E5BF71','EBCB86','FAE7B8'],pair:['F3EAD7','EDDFC6','7C1628','B8862F'],pairw:['3A0911','4A0E19','E9D3B4','C8964A']};
 for(const n in W)W[n]=W[n].map(X);
 let t=+(location.hash.match(/w=([\d.]+)/)||[,8])[1],run=0,cur=null,last=0,lite=0,av=33,fr=0,quiet=0;
 const V=H.map(el=>{const bx=document.createElement('wv-g'),cv=document.createElement('canvas');bx.className='wv';cv.width=cv.height=1;bx.setAttribute('aria-hidden','true');bx.append(cv);el.prepend(bx);const v={el,bx,cv,x:cv.getContext('2d'),a:0,near:0,s:-1,m:+el.dataset.m||0,c:W[el.dataset.w]||W.black,top:!!el.closest('dialog')};
@@ -54,16 +64,18 @@ el.aim=(x,y,w,m)=>{v.g=[x,y];v.n=W[w]||v.c;v.nm=m??v.m;if(calm.matches||cur!==v|
 function paint(v){const w=v.pw,h=v.ph;if(gl.width!==w||gl.height!==h){gl.width=w;gl.height=h}g.viewport(0,0,w,h);
 g.uniform2f(u.Z,w,h);g.uniform2f(u.D,v.w,v.h);g.uniform2f(u.C,v.C[0],v.C[1]);g.uniform1f(u.T,t);g.uniform1f(u.S,v.s);g.uniform1f(u.Q,v.q);g.uniform1f(u.M,v.m);g.uniform1f(u.R,v.R);g.uniform3fv(u.k,v.c[0]);g.uniform3fv(u.m,v.c[1]);g.uniform3fv(u.b,v.c[2]);g.uniform3fv(u.l,v.c[3]);g.drawArrays(g.TRIANGLES,0,3)}
 // the still of a block, made when the block comes near and let go when it is far
-function still(v){if(!v.C)return;paint(v);if(v.cv.width!==v.pw||v.cv.height!==v.ph){v.cv.width=v.pw;v.cv.height=v.ph}v.x.drawImage(gl,0,0);v.ok=1;if(gl.parentNode&&cur&&cur!==v)paint(cur)}
-function live(v){const o=gl.parentNode;if(o===v.bx)return;if(o){const w=V.find(x=>x.bx===o);if(w&&w.near&&w.C){paint(w);w.x.drawImage(gl,0,0)}}gl.style.cssText=v.css;v.bx.append(gl);paint(v)}
+function still(v){if(!v.C)return;paint(v);if(v.cv.width!==v.pw||v.cv.height!==v.ph){v.cv.width=v.pw;v.cv.height=v.ph}v.x.drawImage(gl,0,0);v.ok=1}
+// the WebGL picture is copied into the block's own flat canvas: a live WebGL layer under the fixed header left a black band in the block
+function live(v){still(v)}
 function tick(n){if(!run)return;run=requestAnimationFrame(tick);const d=n-last,q=cur.s>=0?14:31;if(d<q)return;
-if(last&&d<600&&cur.s<0&&n>quiet){av+=(d-av)*.08;if(++fr>24&&av>70){lite=1;const c=cur;stop();still(c);gl.remove();V.forEach(v=>v.bx.append(document.createElement('i')));return}}
-last=n;if(n<quiet&&cur.s<0)return;const s=Math.min(d,120)/1000;t+=s;if(cur.mv)dye(cur,s);if(cur.s>=0){cur.s+=s;if(cur.s>2.6)cur.s=-1}if(gl.style.width!==cur.cv.style.width||gl.style.height!==cur.cv.style.height)gl.style.cssText=cur.css;paint(cur)}
+if(last&&d<600&&cur.s<0&&n>quiet){av+=(d-av)*.08;if(++fr>24&&av>70){lite=1;const c=cur;stop();still(c);V.forEach(v=>v.bx.append(document.createElement('i')));return}}
+last=n;if(n<quiet&&cur.s<0)return;const s=Math.min(d,120)/1000;t+=s;if(once&&cur.s<0&&!cur.mv&&(cur.u=(cur.u||0)+s)>2.5){stop();still(cur);return}if(cur.mv)dye(cur,s);if(cur.s>=0){cur.s+=s;if(cur.s>2.6)cur.s=-1}if(cur.C)still(cur)}
 function dye(v,s){const out=v.mv<2,e=1-Math.exp(-s*(out?13:6)),a=v.g[0]*v.w,b=v.g[1]*v.h,to=out?[v.n[0],v.n[0],v.n[0],v.n[0]]:v.n;let far=0;
 v.c=v.c.map((r,i)=>r.map((n,j)=>{const x=n+(to[i][j]-n)*e;far=Math.max(far,Math.abs(to[i][j]-x));return x}));
 if(out){if(far<.05){v.m=v.nm;v.C=[a,b];v.mv=2}}else{v.C=[v.C[0]+(a-v.C[0])*e,v.C[1]+(b-v.C[1])*e];if(far<.002&&Math.abs(a-v.C[0])+Math.abs(b-v.C[1])<1){v.C=[a,b];v.c=v.n;v.mv=0}}}
+const once=document.body.classList.contains('comp');   // on the company page each cloth moves for a moment and rests
 const stop=()=>{cancelAnimationFrame(run);run=0};
-const pick=()=>{let b=null;V.forEach(v=>{if(v.a>0&&v.C&&(!b||v.top>b.top||v.top===b.top&&v.a>b.a))b=v});const go=b&&!lite&&!calm.matches&&!document.hidden;if(b&&b!==cur){cur=b;if(go)live(b)}else if(go&&gl.parentNode!==b.bx)live(b);if(go&&!run){last=0;run=requestAnimationFrame(tick)}else if(!go&&run)stop()};
+const pick=()=>{let b=null;V.forEach(v=>{if(v.a>0&&v.C&&(!b||v.top>b.top||v.top===b.top&&v.a>b.a))b=v});const go=b&&!lite&&!calm.matches&&!document.hidden&&!(once&&b.u>2.5&&b.s<0);if(b&&b!==cur){cur=b;if(go)live(b)}if(go&&!run){last=0;run=requestAnimationFrame(tick)}else if(!go&&run)stop()};
 const io=new IntersectionObserver(E=>{E.forEach(e=>{V.find(v=>v.el===e.target).a=e.isIntersecting?e.intersectionRect.width*e.intersectionRect.height:0});pick()},{threshold:[0,.1,.25,.5,.75,1]});
 const nr=new IntersectionObserver(E=>E.forEach(e=>{const v=V.find(v=>v.el===e.target);v.near=e.isIntersecting;if(v.near){if(!v.C)v.fit();else if(!v.ok)still(v)}else if(v.cv.width>1){v.cv.width=v.cv.height=1;v.ok=0}}),{rootMargin:'70% 0px'});
 const ro=new ResizeObserver(E=>{E.forEach(e=>V.find(v=>v.el===e.target).fit());if(cur)pick()});V.forEach(v=>{nr.observe(v.el);io.observe(v.el);ro.observe(v.el)});

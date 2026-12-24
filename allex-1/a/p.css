@@ -108,3 +108,26 @@
 .rug2{grid-template-columns:minmax(0,1fr);padding-block:var(--sec-s);gap:22px}.ru2{padding:20px 18px;outline-offset:5px;margin:6px}
 .r6{padding-block:var(--sec-s)}.r6t{display:block;margin-bottom:10px}.r6g{grid-template-columns:minmax(0,1fr)}.r6h,.r6h+.r6h{display:grid;grid-template-columns:128px 1fr;align-items:center;gap:16px;padding:16px}.r6h .pk{--ph:136px}.r6h+.r6h .pk{--ph:auto;--pw:100%}}
 @media(max-width:374px){.i2h span{font-size:30px}.r6h,.r6h+.r6h{grid-template-columns:104px 1fr;gap:12px}}
+
+/* the double impact of the home page, the same block stands on the Prostate Complex page */
+:where(.p-prostate-complex) .duo{background:var(--ink);color:#fff;overflow:hidden}
+:where(.p-prostate-complex) .duo .w{padding-block:var(--sec)}
+:where(.p-prostate-complex) .dh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px;position:relative;z-index:2}
+:where(.p-prostate-complex) .sg{display:flex;border:1px solid var(--gold)}
+:where(.p-prostate-complex) .sg button{padding:8px 20px;min-height:44px;font-size:16px;font-weight:600;transition:background .2s}
+:where(.p-prostate-complex) .sg button+button{border-left:1px solid var(--gold)}
+:where(.p-prostate-complex) .sg [aria-selected=true]{background:var(--gold);color:var(--ink)}
+@media(hover:hover){:where(.p-prostate-complex) .sg button:hover:not([aria-selected=true]){background:rgba(227,188,108,:where(.p-prostate-complex) .18)}}
+:where(.p-prostate-complex) .ds{position:relative;display:flex;justify-content:center;align-items:flex-end;gap:150px;padding-top:44px}
+:where(.p-prostate-complex) .ds .pk{--ph:var(--pk-m)}
+:where(.p-prostate-complex) .dx{position:absolute;fill:var(--gold);--sky:#8A6A34;height:calc(var(--pk-m) + 60px);width:auto;max-width:none;left:50%;bottom:-24px;transform:translateX(-50%)}
+:where(.p-prostate-complex) .d1,:where(.p-prostate-complex) .d2{position:relative;flex:1 1 0;min-width:0}
+:where(.p-prostate-complex) .d1 .pk{margin-right:0}
+:where(.p-prostate-complex) .d2 .pk{margin-left:0}
+:where(.p-prostate-complex) .pk1[data-k=impegra] .pk{--ph:calc(var(--pk-m)*.86)}
+:where(.p-prostate-complex) .db{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end;margin-top:44px;border-top:1px solid var(--gold);padding-top:20px}
+:where(.p-prostate-complex) .db h3{margin-bottom:6px}
+:where(.p-prostate-complex) .pt .bs{margin-top:16px}
+@media(max-width:1199px){:where(.p-prostate-complex) .ds{gap:110px}}
+@media(max-width:1023px){:where(.p-prostate-complex) .db{grid-template-columns:1fr;gap:12px}}
+@media(max-width:599px){:where(.p-prostate-complex) .duo .w{padding-block:var(--sec-s)}:where(.p-prostate-complex) .dh{gap:14px}:where(.p-prostate-complex) .sg{width:100%}:where(.p-prostate-complex) .sg button{flex:1;padding:6px 8px;line-height:1.2}:where(.p-prostate-complex) .ds{gap:0;padding-top:22px;justify-content:space-between;--pk-m:170px}:where(.p-prostate-complex) .d1 .pk,:where(.p-prostate-complex) .d2 .pk{margin-inline:auto}:where(.p-prostate-complex) .dx{height:calc(var(--pk-m) + 26px);bottom:-12px}:where(.p-prostate-complex) .db{margin-top:22px;padding-top:14px}:where(.p-prostate-complex) .db .bs{gap:8px;flex-wrap:nowrap;align-items:stretch}:where(.p-prostate-complex) .db .bs .bt{flex:1;padding-inline:6px;font-size:var(--f-cap)}}

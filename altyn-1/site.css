@@ -815,7 +815,7 @@ main>.sec.o2{background:var(--melt),var(--silk),radial-gradient(60% 66% at 74% 4
 main>.alx{border-top:0}
 .wd2+.ad.no{border-top:0;background:var(--melt),var(--silk),radial-gradient(60% 120% at 50% 100%,var(--wm),transparent),var(--night)}
 .thh{position:relative;isolation:isolate}
-.th{--em:linear-gradient(transparent,#000 170px,#000 calc(100% - 150px),transparent);position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;-webkit-mask:var(--em);mask:var(--em)}
+.th{--em:linear-gradient(transparent,#000 170px,#000 calc(100% - 150px),transparent);position:absolute;inset:0;z-index:-1;overflow:hidden;overflow:clip;pointer-events:none;-webkit-mask:var(--em);mask:var(--em)}
 .th b{position:absolute;display:block}
 .th b:first-child{inset:0 -48px;background:repeating-linear-gradient(90deg,transparent 0 6px,rgba(255,226,176,.05) 6px 7px,transparent 7px 13px,rgba(0,0,0,.16) 13px 14px,transparent 14px 23px,rgba(255,226,176,.032) 23px 24px)}
 .th b:last-child{inset:-420px 0;background:var(--rays) 50% 0/1180px 840px}
@@ -852,3 +852,5 @@ main>.sec.balms{background:var(--melt),linear-gradient(transparent calc(100% - 1
 @media(min-width:761px){.ro>.fs.fs,.aph .fs.fs{box-shadow:inset 0 0 70px 34px var(--night)}}
 .d-balms .fs,.d-oils .fs,.d-tea .fs,.d-care .fs,.d-herbs .fs,.d-inhalers .fs,.fs{box-shadow:inset 0 44px 40px -22px var(--night),inset 0 -44px 40px -22px var(--night)}
 .s3.s3{background:linear-gradient(var(--night),transparent 130px,transparent calc(100% - 130px),var(--night)),var(--silk),radial-gradient(70% 90% at 22% 20%,var(--mid),var(--lo) 60%,transparent),var(--deep)}
+.th.ths b:last-child{display:none}.thc{position:sticky;top:0;display:block;width:100%;height:min(100%,100vh);height:min(100%,100lvh)}
+.lk .lkg{position:absolute;left:-15%;top:-11.11%;width:130%;height:122.22%;max-width:none;pointer-events:none;opacity:0}.lk.lit .lkg{opacity:1}.lk.lit .lkp{opacity:0}.lk{cursor:default}@media(max-width:1000px){.lk{position:relative;inset:auto}}

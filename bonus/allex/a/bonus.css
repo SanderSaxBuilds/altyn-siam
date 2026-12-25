@@ -1,0 +1,71 @@
+/* bonus, 26.12.2026. Only the weak points of allex-1, loaded last */
+/* shop buttons: Kaspi is the strong one, Ozon is light and takes the colour of its ground */
+.bt.kas.kas,.bt.ozn.ozn{min-height:48px;padding:6px 18px;border-radius:14px;font-size:16px;font-weight:600;box-shadow:none;white-space:nowrap}
+.bt.kas.kas{background:#D9382A;border:1px solid #D9382A;color:#fff}
+.bt.ozn.ozn{background:color-mix(in srgb,currentColor 7%,transparent);border:1px solid color-mix(in srgb,currentColor 38%,transparent);color:inherit;gap:9px}
+.bt.ozn.ozn::before{content:"";flex:none;width:9px;height:9px;background:#2F7BFF;rotate:45deg;border-radius:1px}
+@media(hover:hover){.bt.kas.kas:hover{background:#B92A1D;border-color:#B92A1D;box-shadow:none}
+.bt.ozn.ozn:hover{background:color-mix(in srgb,currentColor 16%,transparent);border-color:currentColor;box-shadow:none}}
+.shs.shs{display:flex;gap:10px}.shs.shs .kas{flex:1.7 1 0}.shs.shs .ozn{flex:1 1 0}
+
+/* opening: the lion on the box is the button */
+.hero.bx{display:block;min-height:0;padding-bottom:40px}
+.bxg{position:relative;padding-inline:var(--side);display:grid;grid-template-columns:minmax(0,392px);grid-template-rows:auto auto 1fr;height:clamp(390px,calc(100svh - 372px),500px)}
+.bxg .h2{font:400 var(--f-line)/1.08 PA,serif;letter-spacing:-.015em;color:#fff;padding-top:36px;grid-column:1}
+.bxg .h2 span{display:block;white-space:nowrap}
+.bxs{position:absolute;bottom:0;left:calc(var(--side) + var(--wm)*.8836);translate:-50% 0;--ph:clamp(350px,calc(100svh - 420px),450px);display:grid;justify-items:center;align-items:end}
+.bxp{grid-area:1/1;display:block;animation:bxin .42s cubic-bezier(.2,.8,.2,1)}
+.bxp[hidden],.bxy[hidden]{display:none}
+.bxp .pk{--ph:inherit}.bxs [data-k=impegra] .pk{--ph:calc(clamp(350px,calc(100svh - 420px),450px)*.74)}
+@keyframes bxin{from{transform:translateY(22px);opacity:0}}
+.bxc{display:grid;grid-template-columns:repeat(3,1fr);margin:30px 0 0 -10px}
+.bxc button{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;color:#fff;opacity:.72;transition:opacity .2s}
+.bxc img{width:76px;height:76px;margin:6px;border-radius:50%;display:block;transition:box-shadow .2s,transform .25s cubic-bezier(.2,.8,.2,1)}
+.bxc b{display:block;white-space:nowrap;font:400 20px/1.08 PA,serif;color:var(--gold)}
+.bxc small{display:block;margin-top:3px;font-size:15px}
+.bxc [aria-checked=true]{opacity:1}
+.bxc [aria-checked=true] img{box-shadow:0 0 0 3px var(--ink),0 0 0 6px var(--gold)}
+@media(hover:hover){.bxc button:hover{opacity:1}.bxc button:hover img{transform:scale(1.05)}}
+.bxy{display:flex;align-self:start;gap:10px;color:#fff;max-width:380px;margin-top:30px}
+.bxy .kas{flex:1 0 auto}
+
+/* task: short pills, the box and its shop right under them */
+.home .cgn.cgn{display:flex;flex-wrap:wrap;gap:10px;border:0;margin-top:24px}
+.home .cgn.cgn button,.home .cgn.cgn button:nth-child(n){display:inline-flex;align-items:center;width:auto;min-height:46px;padding:4px 18px;border:1px solid #B8924C;border-radius:14px;font:500 16px/1.2 On,sans-serif;color:var(--ink);order:0;transition:background .2s,color .2s}
+.home .cgn.cgn button::before{display:none}
+.home .cgn.cgn button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff;padding-inline:18px}
+@media(hover:hover){.home .cgn.cgn [aria-selected=false]:hover{background:rgba(107,69,15,.12);padding-left:18px;color:var(--ink)}}
+.cgs.cgs{overflow:hidden;border-radius:22px;background:#17110A}
+.cgs .cgx{display:none}
+.cgp.cgp{padding-top:30px;padding-bottom:30px}
+@media(min-width:1024px){.cgl.cgl{align-self:center}}
+.cgt.cgt{background:none;border-top:1px solid rgba(227,188,108,.3);margin-inline:26px;padding-inline:0}
+.cgb{min-width:300px}.cgb .kas{flex:1 0 auto}
+
+/* the end: one lion, no frames */
+.con .cg{align-items:center;padding-block:clamp(56px,7vw,96px)}
+.lio img{display:block;width:clamp(180px,20vw,270px);height:auto}
+
+@media(max-width:1199px) and (min-width:1024px){.bxs{--ph:340px}.bxs [data-k=impegra] .pk{--ph:250px}.bxc b{font-size:18px}}
+@media(max-width:1023px){.hero.bx{padding-bottom:30px}
+.bxg{display:flex;flex-direction:column;align-items:stretch;height:auto;padding-inline:var(--pad)}
+.bxg .h2{padding-top:16px}
+.bxs{position:static;translate:none;--ph:min(46vw,420px);height:min(48vw,440px);margin-top:18px}.bxs [data-k=impegra] .pk{--ph:min(36vw,330px)}
+.bxc{margin:20px 0 0}.bxc button{gap:6px}
+.bxy{max-width:none;margin-top:20px;align-self:stretch}
+.cgs.cgs{margin-top:26px}}
+@media(max-width:599px){.hero.bx{padding-top:12px;padding-bottom:26px}
+.bxg .h2{padding-top:10px;text-shadow:0 0 4px var(--ink),0 0 10px var(--ink)}
+.bxs{--ph:clamp(200px,calc(100svh - 540px),310px);height:clamp(206px,calc(100svh - 534px),316px);margin-top:8px}
+.bxs [data-k=impegra] .pk{--ph:min(clamp(170px,calc(100svh - 600px),226px),58vw)}
+.bxc{margin-top:14px}.bxc img{width:66px;height:66px}.bxc b{font-size:19px;white-space:nowrap}.bxc small{font-size:14px}
+.bxy{margin-top:16px}.bxy .bt{min-height:52px}
+.home .cgn.cgn{gap:8px}.home .cgn.cgn button,.home .cgn.cgn button:nth-child(n){font-size:16px;padding:4px 15px;min-height:44px}
+.cgw.cgw{padding-block:44px}.cgs.cgs{margin-inline:0;margin-top:22px}
+.cgt.cgt{margin-inline:18px;padding:16px 0 18px}.cgb{min-width:0;flex-wrap:wrap}.cgb .kas{padding-inline:12px}
+.con .cg{position:relative}.lio{position:absolute;right:var(--pad);top:clamp(56px,7vw,96px)}.lio img{width:92px}.con .cd h2{padding-right:100px}
+.con .cd .bs .bt{min-height:52px}}
+@media(prefers-reduced-motion:reduce){.bxp{animation:none}.bxc img,.bxc button{transition:none}}
+
+/* the woven ground ends softly, without a cut line */
+.hero.bx>wv-g{-webkit-mask:linear-gradient(#000 78%,transparent);mask:linear-gradient(#000 78%,transparent)}

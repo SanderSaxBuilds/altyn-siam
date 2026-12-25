@@ -1,0 +1,71 @@
+/* bonus, 26.12.2026. The look of altyn-2, the goods-first order of altyn-1, loaded last */
+/* opening: real jars on the evening water */
+.zh.gd .crest{width:min(12vh,17%);min-width:0}
+.zh.gd .word{width:min(100%,520px)}
+.gds{position:absolute;right:max(3vw,calc(50vw - 690px));width:min(47vw,680px,82vh);bottom:21%;container-type:inline-size;height:0}
+.gds a{position:absolute;display:block;transition:transform .4s cubic-bezier(.2,.8,.3,1)}
+.gds img{display:block;width:100%;height:auto}
+.gds .rf{position:absolute;top:100%;left:0;transform:scaleY(-1);opacity:.34;-webkit-mask:linear-gradient(transparent 58%,#000);mask:linear-gradient(transparent 58%,#000);margin-top:-1.6%;filter:blur(1px)}
+.gds .p05{width:42cqw;left:2cqw;bottom:3cqw}
+.gds .p33{width:28cqw;left:69cqw;bottom:3cqw}
+.gds .p26{width:33cqw;left:38cqw;bottom:0}
+.gds .p12{width:22cqw;left:-2cqw;bottom:-5cqw}
+.gds .p20{width:32cqw;left:61cqw;bottom:-6cqw}
+@media(hover:hover){.gds a:hover{transform:translateY(-6px)}}
+
+/* departments: one straight row of niches */
+.znav .nt.nt.nt.nt{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;max-width:1240px;padding-inline:var(--pad)}
+.znav .nt.nt.nt.nt li:nth-child(n){grid-column:auto;margin:0;pointer-events:auto}
+.znav .nt.nt .og.n.n.n{clip-path:none;background-image:url(a/z/arch.svg);aspect-ratio:112/220;--mw:74;--mh:78;--up:12.5%;--rr:1.964;margin-bottom:44px;height:auto}
+.znav .nt.nt .nn.nn{top:calc(100% + 8px)}
+.znav .nt.nt.nt .nn b{font-size:18px;letter-spacing:0}
+.znav .nt .nn small{display:block}
+
+/* shops of ALLEX in their own colours */
+.b.kas.kas:before{border-image-source:url(a/z/k1.svg)}.b.ozn.ozn:before{border-image-source:url(a/z/o1.svg)}
+.b.kas,.b.ozn{color:#fff!important}.b.kas:hover:before,.b.ozn:hover:before{opacity:.86}.b.kas:after,.b.ozn:after{display:none}
+
+/* chosen goods stand on a small shelf at the bottom */
+.shf{position:fixed;z-index:29;left:50%;translate:-50% 0;bottom:14px;width:min(560px,calc(100vw - 24px));display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 12px 10px 16px;background:#1c0607;border:1px solid #a8562a;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.shf[hidden]{display:none}
+.shf button{display:flex;align-items:flex-end;gap:6px;height:52px;min-width:0;overflow:hidden;color:var(--tx);border-bottom:2px solid #d99c5c}
+.shf button img{height:46px;width:auto;max-width:44px;object-fit:contain;object-position:50% 100%}
+.shf button b{align-self:center;margin-left:6px;font-size:15px;white-space:nowrap}
+.shf .b.b{padding-inline:20px;white-space:nowrap}
+body.shy .bar{display:none}
+
+@media(max-width:760px){.zh.gd{height:clamp(690px,calc(100svh - 24px),900px)}
+.zh.gd .zt{padding-top:58px}
+.zh.gd .lk{gap:8px}
+.zh.gd .crest{width:46px}.zh.gd .word{width:252px}
+.zh.gd .hs{margin-top:10px}
+.gds{right:auto;left:50%;translate:-50% 0;width:min(calc(100vw - 32px),50svh,430px);bottom:26.5%}
+.zh.gd .ha{position:absolute;left:var(--pad);right:var(--pad);top:auto;bottom:16px;width:auto;flex-direction:column;gap:8px;padding:0}
+.zh.gd .ha .b{flex:none;width:100%}
+.sec.znav.znav{padding-block:26px 30px}
+.znav .nt.nt.nt.nt{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-inline:var(--pad);scrollbar-width:none}
+.znav .nt::-webkit-scrollbar{display:none}
+.znav .nt.nt.nt.nt li:nth-child(n){flex:0 0 27vw;scroll-snap-align:start}
+.znav .nt.nt.nt .nn b{font-size:16px}
+.znav .nt .nn small{font-size:14px}
+/* ALLEX: compact rows */
+.alx2.alx2 .c3.c3{gap:30px}
+.alx2 .c3.c3>li{display:grid;grid-template-columns:134px minmax(0,1fr);grid-template-rows:auto 1fr auto;gap:0 16px;text-align:left;align-items:start;justify-items:start}
+.alx2 .c3 .og.og.og{grid-row:1/3;width:134px;aspect-ratio:134/124;background-image:url(a/z/niche.svg);--rr:.925;--mw:88;--mh:80;--up:10%}
+.alx2 .c3 li>h3{margin:8px 0 0;font-size:20px}.alx2 .c3 li>p{margin:6px 0 0}
+.alx2 .c3 .bs{grid-column:1/-1;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.alx2 .c3 .bs .b{padding-inline:8px;min-height:46px;font-size:15px;white-space:nowrap}
+/* pastes: three equal rows */
+.cr2 .ac3.ac3.ac3{grid-template-columns:minmax(0,1fr);gap:22px}
+.cr2 .ac3.ac3>li:nth-child(n){grid-column:auto;display:grid;grid-template-columns:134px minmax(0,1fr);gap:0 16px;text-align:left;align-items:start;justify-items:start}
+.cr2 .ac3.ac3>li:nth-child(n) .og.og.og{grid-row:1/4;width:134px;aspect-ratio:134/150;background-image:url(a/z/niche.svg);--rr:1.12;--mw:84;--mh:78;--up:10%}
+.cr2 .ac3 li>h4{margin:2px 0 0}.cr2 .ac3 li>p{margin:5px 0 10px}
+/* item: a shallow niche, the order button on the first screen */
+.it .pc.pc.pc{padding:12px var(--pad) 0}
+.it .og.xl.xl.xl{width:100%;aspect-ratio:354/214;background:url(a/z/niche.svg) 50% 50%/100% 100% no-repeat;--rr:.6;--mw:78;--mh:83;--up:9%;clip-path:none}
+.it .tx.tx{padding-top:12px}
+.it:not(.d-allex) .fa.fa{display:grid;grid-template-columns:auto 1fr;gap:3px 16px;margin-top:10px}
+.it:not(.d-allex) .fa.fa :is(dt,dd){border:0;padding:0;margin:0}
+.it .byy.byy{margin-top:14px;gap:8px}
+.shf .b.b{padding-inline:14px;font-size:15px;min-height:46px}}
+@media(prefers-reduced-motion:reduce){.gds a{transition:none}}

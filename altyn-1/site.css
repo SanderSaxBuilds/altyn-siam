@@ -868,3 +868,4 @@ main>.sec.balms{background:var(--melt),linear-gradient(transparent calc(100% - 1
 }
 @media(max-width:760px){.b.s[href*="dept/"]{display:flex;justify-content:center;width:100%}.ft .in>div:last-child ul{grid-template-columns:1fr 1fr;gap:0 18px}}
 @media(max-width:760px){.bar.bar{padding:8px var(--pad)}}
+/*MOB25*/@media(max-width:760px){.ft .in.in>div:last-child ul{grid-template-columns:minmax(116px,.72fr) minmax(0,1fr);gap:0 14px}.cr.cr a,.nx a:not(.b):not(.og){position:relative}.cr.cr a:after{content:"";position:absolute;inset:-2px -9px}.nx.nx{padding-top:52px}}@media(min-width:350px) and (max-width:760px){.ft .in.in>div:last-child li a{white-space:nowrap}}

@@ -659,5 +659,6 @@ html{background:var(--ink)}body{background:var(--silk)}
 .scs.scs::before,.xps::before{background:linear-gradient(270deg,#1A070900 44%,#1A0709 68%),var(--gr) 72% 100%/cover no-repeat}
 .sc.sc.sc .scw{padding-block:56px;column-gap:36px}.scc.scc .scp .pk{--ph:min(420px,39vw)}.scs.scs .scp .pk{--ph:34vw}
 .scs.scs .sct>.bt,.scs.scs .sct>.bt.bt.ln{margin:0 10px 10px 0}}
+@media (min-width:2100px){.sci.sci::before{background:linear-gradient(0deg,#1A0706 0,#1A070600 34%),linear-gradient(90deg,#1A0706E6 24%,#1A070600 50%),var(--gr) 75% 14%/cover no-repeat;transform-origin:75% 14%}}
 @media (max-width:374px){.bt.bt.bt.kas,.bt.bt.bt.ozn{padding-inline:10px}}
 @media (max-width:599px){.scc.scc .scp .pk{--ph:min(340px,46svh,78vw)}}

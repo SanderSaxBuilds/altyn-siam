@@ -40,3 +40,38 @@ const im=new Image;im.src=(document.currentScript||{src:''}).src.replace(/lines\
  R.classList.add('lnz');size();draw(0);go();addEventListener('scroll',()=>{mv=0;if(calm)draw(0)},{passive:true});
  const re=()=>{size();if(calm)draw(0)};addEventListener('resize',re);new ResizeObserver(re).observe(document.querySelector('main'));document.addEventListener('visibilitychange',go);addEventListener('load',()=>{first();re()});
 }).catch(e=>console.warn(e))})();
+
+// the first screen: red silk with the woven net hangs in moving air. One still frame for reduced motion, the plain picture stays without WebGL
+(()=>{const z=document.querySelector('.zh'),zn=z&&z.querySelector('.zn');if(!zn)return;const c=document.createElement('canvas'),g=c.getContext('webgl2',{alpha:false,antialias:false,powerPreference:'low-power'});if(!g)return;
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,V=`#version 300 es
+in vec2 a;void main(){gl_Position=vec4(a,0.,1.);}`,F=`#version 300 es
+precision highp float;uniform vec2 S;uniform float D,T,P;uniform vec4 M;uniform sampler2D N;out vec4 o;
+float h(vec2 p){p/=mix(330.,210.,P);float a=p.x+.42*sin(p.y*.8+T*.31)+.2*sin(p.y*1.9-T*.23+p.x*.5);
+return .62*sin(a*1.7+p.y*.45+T*.42)+.3*sin(a*3.4-p.y*.7-T*.33+1.3)+.13*sin(a*6.3+p.y*1.1+T*.55)+.12*sin(p.y*2.3+a*.8-T*.6);}
+void main(){vec2 p=vec2(gl_FragCoord.x/D,S.y-gl_FragCoord.y/D);float e=2.,H=h(p);vec2 G=vec2(h(p+vec2(e,0.))-H,h(p+vec2(0.,e))-H)/e*mix(330.,210.,P)*.3;
+vec2 u=p/S;float r=length((u-vec2(.5,.4))/vec2(.76,.84));
+vec3 b=r<.42?mix(vec3(.329,.075,.059),vec3(.239,.055,.051),r/.42):mix(vec3(.239,.055,.051),vec3(.153,.031,.035),min((r-.42)/.58,1.));
+float l=dot(G,normalize(vec2(-.86,-.5))),k=clamp(.5+.5*H,0.,1.);
+b*=1.+.62*clamp(l,-.85,1.1)+.16*(k-.5);b+=vec3(.36,.11,.055)*pow(max(l,0.),2.6)*.42;
+vec2 q=p+G*mix(26.,17.,P);float w=mix(236.,150.,P);q=vec2((q.x-S.x*.5)/w+.5,(q.y+mix(40.,30.,P))/(w*1.273));vec4 n=texture(N,q);
+float m=smoothstep(.52,1.2,length((u-M.xy)/M.zw))*(1.-smoothstep(.46,.8,u.y));
+float w2=pow(.5+.5*sin(dot(p,vec2(.0062,.0038))*mix(1.,1.9,P)+H*.7-T*.62),7.);
+b=mix(b,n.rgb/max(n.a,.001)*(mix(.86,1.02,P)+.8*clamp(l,-.7,1.)+.75*w2),n.a*mix(.82,.95,P)*m);
+b+=(fract(sin(dot(gl_FragCoord.xy,vec2(12.9898,78.233)))*43758.5453)-.5)/200.;o=vec4(b,1.);}`;
+const p=g.createProgram();for(const[t,s]of[[g.VERTEX_SHADER,V],[g.FRAGMENT_SHADER,F]]){const h=g.createShader(t);g.shaderSource(h,s);g.compileShader(h);g.attachShader(p,h)}
+g.linkProgram(p);if(!g.getProgramParameter(p,g.LINK_STATUS)){console.warn(g.getProgramInfoLog(p));return}g.useProgram(p);
+g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);const al=g.getAttribLocation(p,'a');g.enableVertexAttribArray(al);g.vertexAttribPointer(al,2,g.FLOAT,false,0,0);
+const U={};for(const n of'SDTPMN')U[n]=g.getUniformLocation(p,n);
+const im=new Image;im.src=document.currentScript.src.replace(/lines\.js.*/,'')+'a/z/net.webp';im.decode().then(()=>{
+g.pixelStorei(g.UNPACK_PREMULTIPLY_ALPHA_WEBGL,true);g.bindTexture(g.TEXTURE_2D,g.createTexture());g.texImage2D(g.TEXTURE_2D,0,g.RGBA,g.RGBA,g.UNSIGNED_BYTE,im);g.generateMipmap(g.TEXTURE_2D);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.LINEAR_MIPMAP_LINEAR);
+let on=1,run=0,t=9,last=0;
+const size=()=>{const w=z.clientWidth,h=z.clientHeight,ph=w<=760,d=Math.min(devicePixelRatio||1,ph?1.5:1.25);c.width=Math.round(w*d);c.height=Math.round(h*d);g.viewport(0,0,c.width,c.height);g.uniform2f(U.S,w,h);g.uniform1f(U.D,d);g.uniform1f(U.P,ph?1:0);
+const win=z.classList.contains('win');g.uniform4f(U.M,...(ph?[.5,.36,.64,.5]:win?[.5,.34,.5,.62]:[.34,.4,.5,.7]))};
+const draw=()=>{g.uniform1f(U.T,t);g.drawArrays(g.TRIANGLES,0,3)};
+const f=n=>{if(!on||document.hidden){run=0;return}requestAnimationFrame(f);t+=Math.min(.05,(n-last)/1000);last=n;draw()};
+const go=()=>{if(calm)draw();else if(!run&&on){run=1;last=performance.now();requestAnimationFrame(f)}};
+c.className='sk';c.setAttribute('aria-hidden','true');z.prepend(c);size();draw();z.classList.add('silk');go();
+new ResizeObserver(()=>{size();draw()}).observe(z);new IntersectionObserver(e=>{on=e[0].isIntersecting;go()}).observe(z);document.addEventListener('visibilitychange',go);
+c.addEventListener('webglcontextlost',()=>{on=0;z.classList.remove('silk');c.remove()})}).catch(()=>{})})();
+// plants sway only while they are on the screen
+{const o=new IntersectionObserver(L=>L.forEach(e=>e.target.classList.toggle('go4',e.isIntersecting)));document.querySelectorAll('.bo,.zh .wab,.chh .st4').forEach(e=>o.observe(e))}

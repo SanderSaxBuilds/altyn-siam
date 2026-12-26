@@ -1,4 +1,4 @@
-window.PLATES={"h": 96, "top": 8, "first": 10, "bg": [12, 11, 9], "on": [[".zh", 10, 1.2, 0], [".oils", 0, 1, 0.5], [".balms", 1, 0.5, 0.42], [".inh", 2, 0.8, 0.5], [".care", 5, 0.5, 0], [".her", 6, 0.5, 0.36]]};
+window.PLATES={"h": 48, "top": 8, "first": 10, "bg": [12, 11, 9], "on": [[".zh", 10, 1.2, 0], [".oils", 0, 1, 0.5], [".balms", 1, 0.5, 0.42], [".inh", 2, 0.8, 0.5], [".care", 5, 0.5, 0], [".her", 6, 0.5, 0.36]]};
 // Quiet upright threads over each department's own dark ground. Every department has a plate, its goods laid side by side, and the threads are one row of it,
 // stretched. Scrolling moves the row over the goods, so the threads shift the way the packs do. a/plates.webp holds the plates one under another.
 (()=>{const R=document.documentElement,P=window.PLATES,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;

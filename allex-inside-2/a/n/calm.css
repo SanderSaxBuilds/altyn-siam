@@ -1,0 +1,12 @@
+/* still catalog grounds with one slow light, no live scenes. Words always stand on a dark enough place */
+[data-cloth]{position:relative;isolation:isolate}
+.n-w.live .b{animation-duration:14s}
+@media(prefers-reduced-motion:reduce){.n-w.live .b{animation:none}}
+.n-w[data-k=i]::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(14,9,4,.86) 0 26%,rgba(14,9,4,.5) 44%,rgba(14,9,4,0) 62%)}
+.n-w[data-k=i].flip::before{transform:scaleX(-1)}
+.n-w::after{z-index:2}
+@media(max-width:740px){
+.n-w[data-k=i]::before{background:linear-gradient(rgba(14,9,4,0) 0 34%,rgba(14,9,4,.82) 52%,rgba(14,9,4,.86))}
+.n-hw .n-w[data-k=i]::before{background:linear-gradient(rgba(14,9,4,.62) 0 18%,rgba(14,9,4,0) 40%)}
+.n-w[data-k=x]::before{content:"";position:absolute;inset:0;z-index:1;background:rgba(6,16,14,.66)}
+}

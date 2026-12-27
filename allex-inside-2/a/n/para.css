@@ -1,0 +1,22 @@
+/* compare page: two pairs, each on the ground of its first box */
+.pr{position:relative;background:#0B0908;color:#F3EAD7;padding-top:84px;overflow:hidden}
+.pr h2{font-size:clamp(34px,3.6vw,54px);line-height:1.08}
+.pr-h{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;align-items:end}
+.pr-h p{max-width:34em;font-size:18px;line-height:1.5}
+.pr-g{display:grid;grid-template-columns:1fr 1fr;margin-top:40px}
+.pr-g>div{position:relative;overflow:hidden;min-height:min(660px,82svh);display:flex;flex-direction:column;justify-content:flex-end}
+.pr-k{position:relative;z-index:1;flex:1;display:flex;align-items:flex-end;justify-content:center;padding:56px 5% 34px}
+.pr-k img{display:block;width:auto;height:auto;max-width:100%;max-height:min(330px,40svh);object-fit:contain}
+.pr-x{position:relative;z-index:3;padding:34px 40px 44px;background:linear-gradient(transparent,rgba(11,9,8,.86) 60px)}
+.pr-g>div:first-child .pr-x{padding-left:max(var(--side,24px),calc(50vw - 600px))}
+.pr-x h3{font:400 clamp(25px,2.1vw,34px)/1.12 PA,Georgia,serif;color:#FFF3DC}
+.pr-x p{margin:10px 0 20px;font-size:17px;line-height:1.5;max-width:27em}
+@media (max-width:640px){
+.pr{padding-top:52px}.pr-h{grid-template-columns:1fr}.pr h2{font-size:36px}.pr-h p{margin-top:12px;font-size:17px}
+.pr-g{grid-template-columns:1fr;margin-top:14px}.pr-g>div{min-height:0}.pr-k{padding:58px 5% 30px}.pr-k img{max-height:60vw}
+.pr-x,.pr-g>div:first-child .pr-x{padding:24px var(--pad,16px) 36px}.pr-x a{width:100%}
+.pr .n-w{height:auto;bottom:0}.pr .n-w i{background-size:cover}}
+/* the row with the shops: the same buttons as everywhere */
+.cq .an .n-b{margin:0;flex-wrap:nowrap;gap:8px;justify-content:center}
+.cq .an .kz{flex:0 1 auto;min-width:0;height:44px;padding:0 14px}.cq .an .kz small{display:none}
+@media (max-width:640px){.cq .an .n-b{flex-direction:column}.cq .an .kz{flex:none;width:100%}}

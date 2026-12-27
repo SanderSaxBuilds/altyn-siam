@@ -312,3 +312,7 @@
 @media (max-width:640px){.n-six{gap:38px 14px}.n-six li::before,.n-six li:nth-child(3n+1)::before,.n-six li:nth-child(3n)::before{left:-7px;right:-7px;height:9px;bottom:-8px}.n-six li:nth-child(3n+1)::before{left:-16px}.n-six li:nth-child(3n)::before{right:-16px}.n-six li::after{height:8px;bottom:-3px}}
 .cgs{background:#0B0908}.cgs>.n-w{display:none;bottom:74px}.cgs[data-t=f]>.n-w[data-t=f],.cgs[data-t=i]>.n-w[data-t=i],.cgs[data-t=p]>.n-w[data-t=p]{display:block}.cgs>.n-w::after{display:none}
 .cgk .pk.fl{position:relative}.cgk .pk.fl::before{content:"";position:absolute;left:8%;right:8%;bottom:-9px;height:20px;background:radial-gradient(50% 50% at 50% 50%,rgba(0,0,0,.9),transparent)}.cgk .pk.fl img{position:relative}
+
+/* Kaspi word centred wherever the words before it are hidden */
+.kz.sm>span{align-items:center}.kz.sm.kas img{margin:0;transform:translateY(1px)}
+@media (max-width:1023px){.pg .n-b .kz>span{align-items:center}.pg .n-b .kz.kas img{margin:0;transform:translateY(1px)}}

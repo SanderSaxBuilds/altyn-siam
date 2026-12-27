@@ -60,3 +60,4 @@
 .pg-forte .fo-d{background:#7A3E05}
 @media (max-width:640px){.fo-fn{margin:0 calc(-1*var(--pad,16px))}.pg .fo-k .fo-fn .fo-n{font-size:56vw;justify-content:center;padding:18px 0 10px}}
 @media (min-width:641px){.fo-k .w>div:last-child{padding:56px 0}}
+@media (min-width:1101px){.fo-d .w{column-gap:36px}.fo-ds{grid-template-columns:1.36fr 1.1fr 1fr}.fo-ds .q-dc{padding-inline:14px}.fo-ds .q-dc small{font-size:13.5px;white-space:nowrap;letter-spacing:-.01em}}

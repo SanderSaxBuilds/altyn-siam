@@ -1,17 +1,23 @@
-/* ALLEX product pages, 27.12.2026. Only what every page shares: documents row, one safety line, page bar. Each page has its own sheet. */
-.pg{--y:#FFD21A;--ink2:#14100B}
-.pg .n h2{font-size:clamp(36px,4.7vw,70px);line-height:1.04}
-.pg p.t{font-size:clamp(17px,1.25vw,19px);line-height:1.55;max-width:46ch}
-.pb-bar .n-go.sm{min-height:40px;padding:0 16px;border-radius:10px;font-size:15px}
+/* ALLEX product pages. Only what works the same everywhere: popup buttons for papers, page bar, films. Look, type and layout live in each page's own sheet. */
+.pg .n h1,.pg .n h2,.pg .n h3{font-family:var(--hf),Georgia,serif;font-weight:var(--hw,400);letter-spacing:var(--hs,0);text-wrap:balance}
+.pg p.t{font-size:clamp(17px,1.25vw,19px);line-height:1.55;max-width:44ch}
+.pb-bar .n-go.sm{min-height:40px;padding:0 16px;font-size:15px}
 .pg [hidden]{display:none!important}
 .pg button{font-family:On,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
-.q-ds{display:flex;flex-wrap:wrap;gap:14px 36px;margin-top:30px}
-.q-dc{display:flex;align-items:center;gap:16px;background:none;border:0;padding:8px 0;color:inherit;text-align:left;cursor:pointer;font-size:16px;line-height:1.35;max-width:350px}
-.q-dc img{width:62px;height:88px;object-fit:cover;object-position:top;background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.4),0 10px 22px rgba(0,0,0,.34);flex:none;transition:transform .25s ease}
+.q-dc{display:flex;align-items:center;gap:16px;background:none;border:0;padding:8px 0;color:inherit;text-align:left;cursor:pointer;font-size:16px;line-height:1.35}
+.q-dc img{width:62px;height:88px;object-fit:cover;object-position:top;background:#fff;flex:none}
 .q-dc b{display:block;font-weight:600}
 .q-dc small{display:block;font-size:14px;opacity:.78;margin-top:4px;word-break:break-word}
-@media (hover:hover){.q-dc:hover img{transform:translateY(-4px)}.q-dc:hover b{text-decoration:underline;text-underline-offset:3px}}
-.q-dc:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
-.q-no{font-size:16px;line-height:1.55;max-width:62ch;opacity:.84}
+@media (hover:hover){.q-dc:hover b{text-decoration:underline;text-underline-offset:3px}}
+.pg button:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
 .pg a.lk{color:inherit;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
-@media (max-width:640px){.q-ds{gap:8px}.q-dc{max-width:none;width:100%}}
+.pg video{display:block;width:100%;height:100%;object-fit:cover}
+.pg .hero{min-height:min(880px,calc(100svh - var(--top,64px) - 48px))}
+/* page name in the sticky bar in the page's own letters */
+.p-shipastaya-rezina .pb-bar.pb-bar b{font:400 17px/1 Rub,sans-serif;color:#FFE03B}
+.p-vibrokolco .pb-bar.pb-bar b{font:700 21px/1 Com,sans-serif;color:#fff}
+.p-dvoinoi-udar .pb-bar.pb-bar b{font:800 21px/1 Tek,sans-serif;color:#FFB21A}
+/* wide screens: only the outer bays keep the page margin, so breakfast keeps its pills */
+@media (min-width:1300px){.pg-dvoinoi-udar .u-sk{grid-template-columns:calc(50vw - 190px) 430px 1fr}.pg-dvoinoi-udar .u-sk .u-pt:not(:last-child){padding-right:60px}}
+/* tablets and foldables: words on the neon street stand on their own shade */
+@media (min-width:641px) and (max-width:1023px){.z-e .z-er{position:relative;margin-top:26px}.z-e .z-er::before{content:"";position:absolute;z-index:-1;inset:-34px -100vw -80px;background:linear-gradient(transparent,rgba(5,5,8,.93) 34px)}.z-er{z-index:1}.z-h .z-tx{position:relative;z-index:1}.z-h .z-tx::before{content:"";position:absolute;z-index:-1;inset:-30px -40px -10px -60px;background:radial-gradient(70% 70% at 35% 55%,rgba(5,5,8,.9),transparent)}}

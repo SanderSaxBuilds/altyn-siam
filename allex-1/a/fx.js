@@ -29,7 +29,7 @@ if(dp<0.){c=scene(q,0.);}else{float k=dp/max(hz,.05);
 vec2 w=rip(q,dp);{vec2 e=(q-M.xy)*vec2(1.,2.4);float l=length(e);w+=e/max(l,.01)*sin(l*64.-T*11.)*exp(-l*7.)*.014*M.z;}vec2 r=vec2(q.x+w.x,2.*hz-q.y+w.y);
 c=scene(r,1.)*mix(FA,FB,smoothstep(0.,.9,k));
 float yb=P.y+bot(q.x+w.x*.5)*P.w,dy=yb-q.y;
-if(dy>0.){vec4 a=pk(vec2(q.x+w.x*(.4+dy*3.),yb+dy+w.y*dy*4.),1.5+dy*14.);c=mix(c,a.rgb*LT,a.a*RF*exp(-dy*5.5));}
+if(dy>0.){vec4 a=pk(vec2(q.x+w.x*(.4+dy*3.),yb+dy+w.y*dy*4.),1.5+dy*14.);float sx=min(abs(q.x-P.x)/max(P.z,.001),.5);c=mix(c,a.rgb*LT,a.a*RF*exp(-dy*5.5)*smoothstep(.5,.5-min(.20,.02+dy*1.6),sx));}
 float ux=(q.x-P.x)/P.z;float sh=exp(-pow(abs(ux)*2.05,6.))*exp(-pow((q.y-yb)/(.035),2.));c*=1.-.86*sh*step(.02,P.z);}
 #ifdef LITE
 c=mix(ED,c,smoothstep(0.,.16,q.y));c+=(h1(gl_FragCoord.xy)-.5)*.016;o=vec4(clamp(c,0.,1.),1.);return;

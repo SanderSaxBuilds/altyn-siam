@@ -45,3 +45,5 @@
 .se-ph{overflow:hidden;display:flex;align-items:flex-end;justify-content:center}.se-ph::after{display:none}.se-ph .k{position:relative;width:min(46%,300px);margin-bottom:15%}.se-ph .k img{position:static;display:block;width:100%;height:auto;object-fit:contain}
 @media (max-width:640px){.se-ph{min-height:118vw}.se-ph .k{width:47%;margin-bottom:20vw}}
 @media (min-width:641px) and (max-width:1023px){.se-ph{min-height:88vw}.se-ph .k{width:32%;margin-bottom:14%}}
+.p-sekret-imperatora .pb-bar .n-go.n-go{min-height:38px;height:38px;padding:0 18px;font:600 15px/1 On,Arial,sans-serif;background:#E8C27E;color:#1A0A10;border:0;box-shadow:none}
+@media (max-width:640px){.se-v{height:100vw}.se-v video,.se-v img{object-position:74% 50%}.se-n .w{padding-top:92vw}.se-v::after{background:linear-gradient(transparent 66%,#0B0508 98%)}}

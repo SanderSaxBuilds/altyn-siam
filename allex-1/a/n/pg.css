@@ -1,0 +1,17 @@
+/* ALLEX product pages, 27.12.2026. Only what every page shares: documents row, one safety line, page bar. Each page has its own sheet. */
+.pg{--y:#FFD21A;--ink2:#14100B}
+.pg .n h2{font-size:clamp(36px,4.7vw,70px);line-height:1.04}
+.pg p.t{font-size:clamp(17px,1.25vw,19px);line-height:1.55;max-width:46ch}
+.pb-bar .n-go.sm{min-height:40px;padding:0 16px;border-radius:10px;font-size:15px}
+.pg [hidden]{display:none!important}
+.pg button{font-family:On,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+.q-ds{display:flex;flex-wrap:wrap;gap:14px 36px;margin-top:30px}
+.q-dc{display:flex;align-items:center;gap:16px;background:none;border:0;padding:8px 0;color:inherit;text-align:left;cursor:pointer;font-size:16px;line-height:1.35;max-width:350px}
+.q-dc img{width:62px;height:88px;object-fit:cover;object-position:top;background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.4),0 10px 22px rgba(0,0,0,.34);flex:none;transition:transform .25s ease}
+.q-dc b{display:block;font-weight:600}
+.q-dc small{display:block;font-size:14px;opacity:.78;margin-top:4px;word-break:break-word}
+@media (hover:hover){.q-dc:hover img{transform:translateY(-4px)}.q-dc:hover b{text-decoration:underline;text-underline-offset:3px}}
+.q-dc:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.q-no{font-size:16px;line-height:1.55;max-width:62ch;opacity:.84}
+.pg a.lk{color:inherit;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+@media (max-width:640px){.q-ds{gap:8px}.q-dc{max-width:none;width:100%}}

@@ -53,3 +53,10 @@
 @media (min-width:641px) and (max-width:1023px) and (max-height:900px){.fo-h h1{font-size:24svh}.pg .fo-h .fo-sl{margin-top:12px;font-size:32px}.fo-pk{margin-top:14px}.fo-pk img{height:36svh}.fo-r{padding:34px 0 26px}}
 @media (min-width:1024px) and (max-width:1240px){.fo-h .w{grid-template-columns:1fr minmax(0,400px) 1fr}.pg .fo-h .fo-sl{font-size:38px}}
 @media (min-width:1024px){.fo-r .t{background:rgba(18,11,5,.74);padding:14px 16px;margin-left:-16px!important}}
+/* the dose: the same sun as on the first screen burns inside the figures */
+.pg-forte .fo-k{background:#000}.fo-fn{position:relative;isolation:isolate;overflow:hidden;background:#000;align-self:stretch;display:flex;align-items:center;margin-left:calc(50% - 50vw)}
+.fo-fn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(1.5) saturate(1.15)}.fo-fn::before{content:"";position:absolute;inset:0;z-index:1;background:#FF9A0A;mix-blend-mode:screen;opacity:.5}
+.pg .fo-k .fo-fn .fo-n{position:relative;z-index:2;flex:1;align-self:stretch;display:flex;align-items:center;justify-content:flex-end;margin:0 -1px;color:#fff;background:#000;mix-blend-mode:multiply;font-size:min(31vw,480px);line-height:1;padding:40px 0}
+.pg-forte .fo-d{background:#7A3E05}
+@media (max-width:640px){.fo-fn{margin:0 calc(-1*var(--pad,16px))}.pg .fo-k .fo-fn .fo-n{font-size:56vw;justify-content:center;padding:18px 0 10px}}
+@media (min-width:641px){.fo-k .w>div:last-child{padding:56px 0}}

@@ -135,6 +135,10 @@ float s=sprig(q-vec2(-W*.5-.05,.98),-.36,.8);s=max(s,sprig(q-vec2(-W*.22,1.16),-
 float lt=pane*(1.-s*.82);if(m<.5){float a=0.;for(float i=0.;i<16.;i++){float g2=i*2.4,r2=sqrt((i+.5)/16.)*.055;a+=pk(q-vec2(.075,-.015)-vec2(cos(g2),sin(g2))*r2,3.).a;}lt*=1.-a/16.*.55;}vec3 sh=vec3(.735,.80,.715),su=vec3(1.,.985,.90);vec3 c=mix(sh,su,.22+.78*lt);c*=1.-.10*smoothstep(.2,1.1,length(q-vec2(-.2,.6)));return c;}
 vec3 front(vec2 q){return vec3(1.,.95,.8)*rim(q,normalize(vec2(-1.,.7)),.014)*.16;}`};
 SC.d.c=SC.d.c.replace('vec3 front',RIM+'vec3 front');
+/* Секрет: the jar stands on a glass of sparkling wine, gold bubbles rise through it */
+SC.w={c:SC.p.c.replace('LT=vec3(.85,1.,.94)','LT=vec3(1.,.80,.70)').replace('vec3 scene(','vec3 sceneP(').replace('vec3 front(','vec3 frontP(')+`
+vec3 wn(vec3 c){float l=dot(c,vec3(.25,.55,.25));return vec3(.60,.035,.085)*pow(l,.8)*1.05+vec3(1.,.62,.30)*l*l*1.15+vec3(.018,.002,.007);}
+vec3 scene(vec2 q,float m){return wn(sceneP(q,m));}vec3 front(vec2 q){vec3 c=frontP(q);return vec3(1.,.70,.42)*dot(c,vec3(.3,.5,.2));}`};
 const sh=(t,s)=>{const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);return x};
 const vs=sh(gl.VERTEX_SHADER,'#version 300 es\nvoid main(){vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(p*2.-1.,0.,1.);}');
 gl.bindVertexArray(gl.createVertexArray());gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);

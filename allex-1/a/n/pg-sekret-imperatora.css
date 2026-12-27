@@ -39,3 +39,9 @@
 .se-k .w{grid-template-columns:1fr}.se-ph{min-height:84vw}.se-k .w>div:last-child{padding:44px var(--pad,16px) 52px}
 .se-z .w{display:flex;flex-direction:column-reverse;align-items:stretch;gap:0;padding:56px var(--pad,16px) 0}.se-pk2{padding:36px 8% 20vw}}
 @media (prefers-reduced-motion:reduce){.se-v{animation:none}}
+/* the evening: words in the middle of the dark half, not under the picture */
+@media (min-width:641px){.se-n{align-items:center}.se-n .w{align-items:center;padding-bottom:0}.se-x{min-height:0}.se-n h2{font-size:clamp(54px,7.200vw,116px)!important}.se-n .t{font-size:21px;max-width:22em!important}.se-v::after{background:linear-gradient(90deg,rgba(11,5,8,.94),rgba(11,5,8,.66) 42%,rgba(11,5,8,.12) 78%,rgba(11,5,8,.42))}}
+/* the jar in sparkling wine */
+.se-ph{overflow:hidden;display:flex;align-items:flex-end;justify-content:center}.se-ph::after{display:none}.se-ph .k{position:relative;width:min(46%,300px);margin-bottom:15%}.se-ph .k img{position:static;display:block;width:100%;height:auto;object-fit:contain}
+@media (max-width:640px){.se-ph{min-height:118vw}.se-ph .k{width:47%;margin-bottom:20vw}}
+@media (min-width:641px) and (max-width:1023px){.se-ph{min-height:88vw}.se-ph .k{width:32%;margin-bottom:14%}}

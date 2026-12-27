@@ -49,29 +49,6 @@ const cd=$('.cd');let day=3,big=0,laid=()=>{};if(cd){const L=$$('.cd-l',cd),bd=$
  addEventListener('pointermove',e=>{if(!on)return;if(on===1){if(Math.abs(e.clientX-x0)<6)return;if(Math.abs(e.clientY-y0)>Math.abs(e.clientX-x0)){on=0;return}on=2;bd.classList.add('dr')}to(e,true)},{passive:true});
  addEventListener('pointerup',e=>{if(!on)return;to(e);on=0;bd.classList.remove('dr');at()});addEventListener('pointercancel',()=>{if(on){on=0;bd.classList.remove('dr');at()}})}
 
-// THREADS. A thread runs from a pack to each of its components, a shared component is held by two
-const cl=$('.cl'),B=$('.cl-b',cl),svg=$('.cl-s',cl),H=JSON.parse(B.dataset.has),it=$$('.cl-i',cl),pt=$$('.cl-p [role=tab]',cl);let n=0,cur=0,A='',Z='',TH=[],hov=-1;
-const NS='http://www.w3.org/2000/svg';
-function draw(){const r=B.getBoundingClientRect(),a=$('.cl-a a:not([hidden]) .pk img',cl).getBoundingClientRect(),z=$('.cl-z a:not([hidden]) .pk img',cl).getBoundingClientRect(),col=innerWidth<1024,N={};TH.forEach(t=>N[t.k]=Math.max(N[t.k]||0,t.n+1));
- TH.forEach(t=>{const w=t.el.getBoundingClientRect(),cs=t.pad,L=t.side==='a',m=(N[t.k]-1)/2,wx=(L?w.left+cs[0]-10:w.right-cs[1]+10)-r.left,wy=w.top+w.height/2-r.top;let d;
-  if(col){const o=t.n*(innerWidth<600?2.6:5),x=L?4+o:r.width-4-o,R=L?a:z,y=R.top-r.top+R.height*.8,s0=(L?R.left+16+t.n*4:R.right-16-t.n*4)-r.left,y1=y+R.height*.2+34,q=Math.min(46,(wy-y1)*.8);d=`M${s0} ${y}C${s0} ${y+(y1-y)*.6} ${x} ${y+(y1-y)*.4} ${x} ${y1}L${x} ${wy-q}Q${x} ${wy} ${L?Math.min(x+q,wx):Math.max(x-q,wx)} ${wy}L${wx} ${wy}`}
-  else{const x=(L?a.right-6:z.left+6)-r.left,y=(L?a:z).top-r.top+(L?a:z).height*.27+t.n*9,h=(wx-x)*.55;d=`M${x} ${y}C${x+h} ${y} ${wx-h} ${wy} ${wx} ${wy}`}
-  t.p.setAttribute('d',d)})}
-const hi=()=>TH.forEach(t=>t.p.classList.toggle('hi',+t.el.dataset.i===(hov<0?cur:hov)));
-const tell=i=>{cur=i;it.forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===i));$$('.cl-t',cl).forEach(t=>t.hidden=+t.dataset.i!==i);hi()};
-let raf=0;function pairUp(i,move=true){n=i;const t=pt[i];pt.forEach((b,j)=>{b.setAttribute('aria-selected',i===j);b.tabIndex=i===j?0:-1});line($('.cl-p'),t);A=t.dataset.a;Z=t.dataset.b;$('.cl-c',cl).textContent=t.dataset.s;
- const old=new Map(it.filter(b=>!b.hidden).map(b=>[b,b.getBoundingClientRect()]));$$('.cl-a a,.cl-z a',cl).forEach(a=>{const k=a.dataset.k,on=a.closest('.cl-a')?k===A:k===Z,was=!a.hidden;a.hidden=!on;if(on&&!was&&move&&!calm.matches)a.animate([{opacity:0,transform:`translateX(${a.closest('.cl-a')?-60:60}px)`},{opacity:1,transform:'none'}],{duration:480,easing:'cubic-bezier(.2,.8,.2,1)'})});
- const S=H[A].filter(x=>H[Z].includes(x)),a=H[A].filter(x=>!S.includes(x)),z=H[Z].filter(x=>!S.includes(x));it.forEach(b=>{b.hidden=true;b.className='cl-i'});const put=(x,c,r,gc)=>{const b=it[x];b.hidden=false;b.className='cl-i '+c;b.style.gridRow=r;b.style.gridColumn=gc;b.style.marginTop=c!=='s'&&r===S.length+1?'12px':''};
- S.forEach((x,j)=>put(x,'s',j+1,'1/-1'));a.forEach((x,j)=>put(x,'a',S.length+j+1,'1'));z.forEach((x,j)=>put(x,'b',S.length+j+1,'2'));
- // the order in the page follows the order on the screen
- const W=$('.cl-w',cl);[...S,...a,...z].forEach(x=>W.append(it[x]));
- svg.textContent='';TH=[];const mk=(k,side,L)=>L.forEach((x,j)=>{const e=document.createElementNS(NS,'path');e.setAttribute('class',k);svg.append(e);const c=getComputedStyle(it[x]);TH.push({k,side,n:j,el:it[x],p:e,pad:[parseFloat(c.paddingLeft),parseFloat(c.paddingRight)]})});mk(A,'a',[...S,...a]);mk(Z,'b',[...S,...z]);
- if(it[cur].hidden)tell(S[0]);else hi();
- if(move&&!calm.matches){it.filter(b=>!b.hidden).forEach(b=>{const o=old.get(b),r=b.getBoundingClientRect(),e={duration:620,easing:'cubic-bezier(.25,.8,.2,1)'};if(o)b.animate([{transform:`translate(${o.left-r.left+(o.width-r.width)/2}px,${o.top-r.top}px)`},{transform:'none'}],e);else b.animate([{opacity:0,transform:`translateX(${b.classList.contains('b')?70:-70}px)`},{opacity:1,transform:'none'}],e)});
-  cancelAnimationFrame(raf);const t0=performance.now(),run=t=>{draw();if(t-t0<720)raf=requestAnimationFrame(run)};raf=requestAnimationFrame(run);cl.hit?.()}else draw()}
-pt.forEach((b,i)=>b.addEventListener('click',()=>pairUp(i)));keys(pt,()=>n,pairUp);
-it.forEach(b=>{b.addEventListener('click',()=>tell(+b.dataset.i));b.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){hov=+b.dataset.i;hi()}});b.addEventListener('pointerleave',()=>{hov=-1;hi()})});
-
 // sizes
-const all=()=>{pair(p);ask(q,false);line($('.cq-w'),wish.find(x=>x.dataset.k===f));laid();pairUp(n,false)};
-all();tell(cur);document.fonts.ready.then(all);let W0=innerWidth;addEventListener('resize',()=>{if(innerWidth!==W0){W0=innerWidth;all();ground()}});$$('.cl .pk img').forEach(i=>i.complete||i.addEventListener('load',draw));new ResizeObserver(()=>draw()).observe(B)})();
+const all=()=>{pair(p);ask(q,false);line($('.cq-w'),wish.find(x=>x.dataset.k===f));laid()};
+all();document.fonts.ready.then(all);let W0=innerWidth;addEventListener('resize',()=>{if(innerWidth!==W0){W0=innerWidth;all();ground()}});})();

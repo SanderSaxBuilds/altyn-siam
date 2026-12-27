@@ -621,28 +621,16 @@ background:radial-gradient(closest-side,rgba(var(--l2),.42),rgba(var(--l2),.25) 
 :is(#_,html) .st7 .ic6{width:88px;height:88px;padding:18px;background:rgba(12,8,4,.42)}
 :is(#_,html) .st7 span{color:#F3E9D8}
 @media(max-width:760px){:is(#_,html) .g7,:is(#_,html) .g7.no{display:flex;flex-direction:column;gap:34px;padding-block:44px 46px}:is(#_,html) .g7 .i7{order:1}:is(#_,html) .g7 .w6{order:2}:is(#_,html) .pa7.pa7{height:230px}:is(#_,html) .i7.duo li b{font-size:20px}:is(#_,html) .b7>.w{padding-block:36px 40px}:is(#_,html) .b7 h2{text-align:left}:is(#_,html) .st7.st7{display:block;margin-top:20px}:is(#_,html) .st7.st7 li{flex-direction:row;text-align:left;padding:0 0 24px;gap:18px}:is(#_,html) .st7.st7 li:last-child{padding-bottom:0}:is(#_,html) .st7.st7 li:not(:last-child):before{left:37px;top:50%;width:2px;height:100%;background:repeating-linear-gradient(#FFD98A 0 7px,transparent 7px 13px)}:is(#_,html) .st7 .ic6{width:76px;height:76px;padding:15px;background:rgb(var(--r1));flex:none}}
-:is(#_,html) .cg .ln.lq.lq .g.f.f:before{background:url(a/arch-l.svg) 50% 0/100% auto no-repeat,url(a/gr.webp),radial-gradient(62% 34% at 50% 72%,rgba(var(--l2),.42),transparent),linear-gradient(rgba(var(--l1),.26),rgba(var(--l1),.1) 60%,transparent),var(--rm) 50% 100%/cover}
+:is(#_,html) .cg .ln.lq.lq .g.f.f:before{background:url(a/arch-l.svg) 50% 0/100% auto no-repeat,radial-gradient(58% 30% at 50% 74%,rgba(var(--l2),.2),transparent),linear-gradient(rgba(17,15,13,.44),rgba(17,15,13,.56)),var(--rm) 50% 100%/cover}
 :is(#_,html) .cg.cg .ln.lq.lq .g.f.f{--gx:16px;width:var(--pk);max-width:none;--mw:none}
 :is(#_,html) .cg.cg li:is([data-k=p03],[data-k=p02],[data-k=p31],[data-k=p27],[data-k=p33],[data-k=p34],[data-k=p32]) .ln.lq.lq .g.f.f{--hd2:min(18cqw,44px)}
 :is(#_,html) .cg.cg li:is([data-k=p08],[data-k=p35],[data-k=p36],[data-k=p37],[data-k=p38]) .ln.lq.lq .g.f.f{--gx:8px}
 @media(max-width:760px){:is(#_,html) .cg.cg .ln.lq.lq .g.f.f{--gx:9px}:is(#_,html) .cg.cg li:is([data-k=p08],[data-k=p35],[data-k=p36],[data-k=p37],[data-k=p38]) .ln.lq.lq .g.f.f{--gx:4px}}
 @media(min-width:761px){:is(#_,html) .cs.cs .fit.fit{--ft:314px}:is(#_,html) .cs.cs:is(.d-tea,.d-allex) .fit.fit{--ft:334px}:is(#_,html) .cs.cs.d-balms .fit.fit{--ft:300px}}
 @media(max-width:760px){:is(#_,html) .cs.cs:not(.d-balms):not(.d-allex) .fit.fit{--ft:min(306px,calc((100vw - 50px)*.9))}:is(#_,html) .cs.cs.cs .cg.cg.cg li[data-k=p08][data-k]{--ft:204px}}
-:is(#_,html) .t-oils{--mc:206,132,28}
-:is(#_,html) .t-balms{--mc:206,48,28}
-:is(#_,html) .t-inhalers{--mc:148,76,184}
-:is(#_,html) .t-tea{--mc:158,142,42}
-:is(#_,html) .t-care{--mc:226,108,40}
-:is(#_,html) .t-herbs{--mc:38,150,94}
-:is(#_,html) .t-allex{--mc:230,180,80}
-:is(#_,html) .mg.mg.mg{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-:is(#_,html) .mg.mg>li.t-allex{grid-column:1/-1}
-:is(#_,html) .mg.mg a{height:96px;padding:0 16px;border:1px solid rgba(var(--mc),.5);border-radius:12px;background:linear-gradient(100deg,rgba(var(--mc),.46),rgba(var(--mc),.14) 75%);transition:background-color .2s}
-:is(#_,html) .mg.mg a:is(:hover,:active){background-color:rgba(var(--mc),.18)}
-:is(#_,html) .mg.mg small{color:#E4DCCD}
-:is(#_,html) .mg.mg .t-allex a{justify-content:center;gap:20px;border:1.5px solid var(--gold);background:radial-gradient(60% 150% at 50% 100%,rgba(230,180,80,.34),transparent),linear-gradient(#211a0e,#15110a)}
-:is(#_,html) .mg.mg .t-allex b{font:600 25px/1.1 EM,serif;color:var(--gold)}
-@media(max-width:760px){:is(#_,html) .mg.mg.mg{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}:is(#_,html) .mg.mg a{height:74px;padding:0 8px;gap:9px}:is(#_,html) .mg.mg .t-allex a{height:80px}:is(#_,html) .mn .big.big{margin-top:20px;padding-top:20px;position:relative}:is(#_,html) .mn .big.big:before{content:"";position:absolute;top:0;left:var(--pad);right:var(--pad);height:8px;background:var(--ed,none) 50%/auto 100% repeat-x;opacity:.9}}
+:is(#_,html) .mg.mg img{object-position:50% 50%}
+:is(#_,html) .mg.mg a{border-bottom-color:#39332A}
+@media(max-width:760px){:is(#_,html) .mn .big.big{margin-top:20px;padding-top:20px;position:relative}:is(#_,html) .mn .big.big:before{content:"";position:absolute;top:0;left:var(--pad);right:var(--pad);height:8px;background:var(--ed,none) 50%/auto 100% repeat-x;opacity:.9}}
 :is(#_,html) .mn .big.big a{border-color:rgba(var(--bc),.42);background:rgba(var(--bc),.13)}
 :is(#_,html) .mn .big a .mi6{stroke:rgb(var(--bc))}
 :is(#_,html) .mn .big a .mi6 .f{fill:rgba(var(--bc),.2)}
@@ -651,13 +639,13 @@ background:radial-gradient(closest-side,rgba(var(--l2),.42),rgba(var(--l2),.25) 
 :is(#_,html) .mn .big a:nth-child(3){--bc:112,204,152}
 :is(#_,html) .mn .big a:nth-child(4){--bc:196,152,230}
 @media(max-width:559px){:is(#_,html) .cs.cs.cs .cg.cg.cg li:is([data-k=p04],[data-k=p20],[data-k=p13],[data-k=p15])[data-k]{--ft:min(258px,calc((100vw - 50px)*.76))}}
-:is(#_,html) .nx .mg.mg:not(:has(>li:nth-child(7)))>li.t-allex{grid-column:auto}
 :is(#_,html) .nx.nx{padding-bottom:56px}
-@media(max-width:760px){:is(#_,html) .nx.nx{padding-bottom:40px}:is(#_,html) .nx .mg.mg:not(:has(>li:nth-child(7))) .t-allex a{height:74px;gap:9px;justify-content:flex-start}:is(#_,html) .nx .mg.mg:not(:has(>li:nth-child(7))) .t-allex b{font-size:19px;white-space:nowrap}}
+@media(max-width:760px){:is(#_,html) .nx.nx{padding-bottom:40px}}
 :is(#_,html) .i7 .pa7.pa7{max-width:100%}
 @media(min-width:761px) and (max-width:1180px){:is(#_,html) .g7,:is(#_,html) .g7.no{column-gap:44px}:is(#_,html) .i7 .pa7.pa7{height:200px;gap:12px}}
 @media(min-width:761px) and (max-width:920px){:is(#_,html) .i7 .pa7.pa7{height:170px}}
 @media(min-width:761px) and (max-width:1330px){:is(#_,html) .mega .x{right:14px;top:22px}:is(#_,html) .mega .mg.mg{padding-right:72px}}
 :is(#_,html) .mn .big.big{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 @media(max-width:350px){:is(#_,html) .mn .big.big a{padding-inline:10px;gap:8px;font-size:16px}:is(#_,html) .mn .big.big .mi6{width:24px;height:24px}}
-@media(max-width:389px){:is(#_,html) .mg.mg.mg a{padding:0 5px;gap:6px}:is(#_,html) .mg.mg.mg img{width:clamp(36px,calc(12vw - 2px),46px)}:is(#_,html) .mg.mg.mg li:not(.t-allex) b{font-size:clamp(13.5px,4.2vw,16px)}:is(#_,html) .nx .mg.mg:not(:has(>li:nth-child(7))) .t-allex b{font-size:clamp(14.5px,4.5vw,17px)}}
+@media(max-width:389px){:is(#_,html) .mg.mg a{gap:8px}:is(#_,html) .mg.mg img{width:42px}:is(#_,html) .mg.mg b{font-size:clamp(13.5px,4.3vw,16px)}:is(#_,html) .mn a[href^="tel:"]{white-space:nowrap;padding-inline:9px;gap:8px;font-size:clamp(13.5px,4vw,16px)}}
+@media(max-width:345px){:is(#_,html) .mn a[href^="tel:"]{white-space:normal}}

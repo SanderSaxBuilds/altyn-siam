@@ -38,7 +38,7 @@
 .hb figure{position:relative;margin:0 0 clamp(20px,2vw,30px);aspect-ratio:4/3}
 .hb figure .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:3px;filter:saturate(.92) contrast(1.05)}
 .hb figure::after{content:"";position:absolute;inset:0;border-radius:3px;background:linear-gradient(200deg,transparent 40%,var(--hs,rgba(10,20,14,.78)))}
-.pg .hb figure .ln{position:absolute;z-index:1;right:-3%;bottom:-13%;width:52%;height:auto;margin:0;filter:drop-shadow(0 3px 10px rgba(0,0,0,.65))}
+.pg .hb figure .ln{position:absolute;aspect-ratio:1;object-fit:contain;max-height:none;z-index:1;right:-3%;bottom:-13%;width:52%;height:auto;margin:0;filter:drop-shadow(0 3px 10px rgba(0,0,0,.65))}
 .pg .hb h3{font:400 clamp(27px,2.2vw,36px)/1.08 PA,serif;color:var(--hh,#F0C56B);margin:0}
 .pg .hb p{margin:8px 0 0;font-size:18px;line-height:1.45;max-width:31ch}
 .pg .hb small{display:block;margin-top:8px;font-size:15px;opacity:.78}
@@ -49,6 +49,7 @@
 .pg .q-ring>.w{padding-bottom:clamp(120px,10.5vw,165px)}
 @media(min-width:740px){.pg .q-ring .bg-v{overflow:hidden}.pg .q-ring .bg-v video{position:absolute;left:0;top:50%;width:134%;height:auto;aspect-ratio:1600/750;min-height:100%;transform:translateY(-46%)}.pg .q-ring h2{max-width:13ch}}
 @media(max-width:739px){.pg .q-ring .bg-v video{object-position:50% 100%}.pg .q-ring>.w{min-height:470px;padding-bottom:120px}}
+.ph-cr{max-width:78ch;margin:0 auto;padding:28px 20px;font-size:14px;line-height:1.5;text-align:center;color:#E9D9B8;opacity:.8}.ph-cr a{color:inherit}
 /* Форте: the carton opened and laid flat. Smooth coated board, the yellows are taken from the edges of the printed face, so the tongue and the sides grow out of it */
 .y-tbl{container-type:inline-size;--g:max(var(--pad,20px),(100cqw - var(--cw,1200px))/2);--br:#3F2204;--nv:#1E2A66;--pp:clamp(20px,2.2vw,36px);position:relative;overflow:hidden;isolation:isolate;color:#F8EED9;background:linear-gradient(rgba(12,5,2,.30),rgba(12,5,2,.52)),url(wood-a.webp) 50% 0/1100px #160B05;padding:clamp(18px,2.2vw,40px) 0 clamp(44px,5vw,90px);font-size:clamp(16px,.35vw + 12.6px,20px);line-height:1.5}
 .y-tbl::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(12,5,2,.10),rgba(12,5,2,.34)),url(wood-b.webp) 50% 0/1100px;animation:y-sh 11s ease-in-out infinite alternate}@keyframes y-sh{from{opacity:0}to{opacity:1}}
@@ -77,8 +78,8 @@
 .y-pan{padding:clamp(28px,2.8vw,50px) var(--pp);display:flex;flex-direction:column;gap:clamp(12px,1.6vw,26px)}.y-pl{grid-area:pl}.y-pr{grid-area:pr}
 .pg .y-pan h2{font-size:clamp(28px,2.7vw,46px);line-height:1.04;color:var(--nv)}.y-pl h2{text-align:right}
 .y-pls{list-style:none;flex:1;display:flex;flex-direction:column;justify-content:space-around;gap:14px}
-.y-pls li{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(12px,1.4vw,24px);align-items:center}.y-pls img{width:100%;height:auto;mix-blend-mode:multiply}
-.y-pl .y-pls li{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}.y-pl .y-pls li img{order:2}.y-pl .y-pls li div{text-align:right}
+.y-pls li{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(12px,1.4vw,24px);align-items:center}.y-pls figure{position:relative;margin:0;aspect-ratio:1;width:100%}.y-pls .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:50%;border:clamp(3px,.32vw,6px) solid #fff;box-shadow:0 0 0 1.5px var(--nv)}.y-pls .ln{position:absolute;right:-9%;bottom:-9%;width:60%;height:auto}.y-pl .y-pls .ln{right:auto;left:-9%}
+.y-pl .y-pls li{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}.y-pl .y-pls li figure{order:2}.y-pl .y-pls li div{text-align:right}
 .pg .y-pls h3{font-size:clamp(28px,2.35vw,40px);line-height:1.02;color:#9C171C}.pg .y-pls p{margin-top:8px;font-size:clamp(15.5px,1.12vw,18px);font-weight:500;line-height:1.38;text-wrap:pretty}.y-pls small{display:block;margin-top:6px;font-size:15px}
 .y-ljar{grid-area:j;z-index:3;margin:0;align-self:center;justify-self:center;width:46%;transform:rotate(-13deg) translateY(-14px)}.y-ljar img{width:100%;height:auto;display:block}
 .y-lcaps{grid-area:k;z-index:3;position:relative;margin-bottom:60px}.y-lcaps img{position:absolute;width:15%;height:auto}
@@ -97,13 +98,13 @@
 .y-pan{clip-path:inset(0 -70px);border-radius:0}.y-pl,.y-pr{background:url(tooth.webp),linear-gradient(90deg,#E1B947 0.0%,#E3BA48 12.5%,#E2BB4B 25.0%,#E1B94B 37.5%,#E4BE4D 50.0%,#E0B94C 62.5%,#E6BE4C 75.0%,#E6BE4B 87.5%,#E5BE4C 100.0%)}
 .y-pl{order:3;padding-bottom:4px}.y-pl::before,.y-back::before{content:"";position:absolute;z-index:3;left:0;right:0;top:-9px;height:18px;background:linear-gradient(transparent,rgba(110,62,0,.13) 38%,rgba(96,52,0,.34) 50%,rgba(255,250,220,.55) 60%,transparent)}.y-pr{order:4;padding-top:10px;margin-top:-1px;box-shadow:none}.y-pl{box-shadow:none}
 .y-pl h2{text-align:left}.y-pl h2::after{content:" в одной капсуле"}.y-pr h2{display:none}
-.y-pls{gap:14px}.y-pls li,.y-pl .y-pls li{grid-template-columns:132px 1fr;gap:16px}.y-pl .y-pls li img{order:0}.y-pl .y-pls li div{text-align:left}
+.y-pls{gap:14px}.y-pls li,.y-pl .y-pls li{grid-template-columns:132px 1fr;gap:16px}.y-pl .y-pls li figure{order:0}.y-pl .y-pls li div{text-align:left}
 .y-back{order:5}.y-flap{order:6;padding-bottom:64px}.y-flap>i.b::before{border-radius:0 0 17% 17%/0 0 72px 72px}
 .y-ljar{order:7;width:40%;margin:40px 0 0 2%;align-self:flex-start}
 .y-lcaps{order:8;height:0;margin:0}.y-lcaps img{width:9.5%}.y-lcaps img:nth-child(n){top:-206px}.y-lcaps img:nth-child(2){left:62%;top:-238px}.y-lcaps img:nth-child(1){left:50%;top:-150px}.y-lcaps img:nth-child(3){left:84%;top:-190px}.y-lcaps img:nth-child(4){left:72%;top:-120px}.y-lcaps img:nth-child(5){display:none}
 .y-c1{order:9;padding:44px 4px 0;grid-template-columns:.42fr 1.58fr}.y-c2{order:10;padding:40px 4px 0}.y-c2 img{margin:4px auto 8px}
 }
-@media(min-width:900px) and (max-width:1300px){.y-tbl .kz small{display:none}.y-tbl .kz{flex:1}.y-pls li,.y-pl .y-pls li{grid-template-columns:1fr;justify-items:center;gap:2px;text-align:center}.y-pl .y-pls li div{text-align:center}.y-pl .y-pls li img{order:0}.y-pls img{max-width:130px}.pg .y-pan h2{text-align:center;font-size:26px}.pg .y-pls h3{font-size:25px}}
+@media(min-width:900px) and (max-width:1300px){.y-tbl .kz small{display:none}.y-tbl .kz{flex:1}.y-pls li,.y-pl .y-pls li{grid-template-columns:1fr;justify-items:center;gap:2px;text-align:center}.y-pl .y-pls li div{text-align:center}.y-pl .y-pls li figure{order:0}.y-pls figure{max-width:150px}.y-pls li{row-gap:20px!important}.pg .y-pan h2{text-align:center;font-size:26px}.pg .y-pls h3{font-size:25px}}
 @media(prefers-reduced-motion:reduce){.y-lamp,.y-tbl::before{animation:none}}
 /* herbs without a photo yet */
 .pg .hb figure.np{aspect-ratio:16/9}.hb figure.np::after{content:none}.pg .hb figure.np .ln{position:static;width:auto;height:100%;object-fit:contain;filter:none}

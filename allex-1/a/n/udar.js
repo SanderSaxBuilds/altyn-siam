@@ -27,10 +27,4 @@ const frame=t=>{if(!on)return;const dt=Math.min((t-last)/1000,.05);last=t;m+=(g-
 size();clip();addEventListener('resize',()=>{size();clip();if(still){on=1;frame(1);on=0}});new ResizeObserver(()=>{size();clip()}).observe(h);
 new IntersectionObserver(E=>{const v=E[0].isIntersecting;if(v&&!on){on=1;last=performance.now();requestAnimationFrame(t=>{frame(t);if(still)on=0})}else if(!v)on=0}).observe(h);
 h.addEventListener('pointermove',e=>{const r=h.getBoundingClientRect();g=tall?((e.clientY-r.top)/r.height-.5)*2:((e.clientX-r.left)/r.width-.5)*2},{passive:true});h.addEventListener('pointerleave',()=>g=0);h.addEventListener('pointerdown',e=>{if(!e.target.closest('button,a'))hit=1});
-/* packs run out */
-const s=$('[data-count]'),cp=$$('.u-caps img',s),tb=$$('.u-tabs img',s);let d=1,per=2;
-const show=()=>{const c=Math.min(10,d*2),t=Math.min(30,d*3*per);cp.forEach((e,i)=>e.classList.toggle('g',i<c));tb.forEach((e,i)=>e.classList.toggle('g',i<t));$$('[data-d]',s).forEach(b=>b.setAttribute('aria-pressed',+b.dataset.d===d));$$('[data-per]',s).forEach(b=>b.setAttribute('aria-pressed',+b.dataset.per===per));
- const w=(n,a,b,c)=>n+' '+(n%10===1&&n!==11?a:n%10>1&&n%10<5&&(n<10||n>20)?b:c),lc=10-c,lt=30-t;
- $('.u-say',s).textContent=per===2?(d<5?`К вечеру останется ${w(lc,'капсула','капсулы','капсул')} и ${w(lt,'таблетка','таблетки','таблеток')}.`:'Обе упаковки закончились в один вечер. Трёх таких пар хватит на пятнадцать дней.'):d<4?`К вечеру останется ${w(lc,'капсула','капсулы','капсул')} и ${w(lt,'таблетка','таблетки','таблеток')}.`:d===4?'Утром ушли последние три таблетки, пора открывать новую упаковку Prostate Complex.':'Капсулы закончились. Таблеток по три за раз хватило на три дня и одно утро.'};
-$$('[data-d]',s).forEach(b=>b.addEventListener('click',()=>{d=+b.dataset.d;show()}));$$('[data-per]',s).forEach(b=>b.addEventListener('click',()=>{per=+b.dataset.per;show()}));show();
 })();

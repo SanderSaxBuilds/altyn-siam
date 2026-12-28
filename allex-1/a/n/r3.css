@@ -1,0 +1,88 @@
+/* ALLEX round 3, 28.12.2026 */
+/* wool strips: the same pattern, knotted, thin */
+.rug{height:clamp(30px,2.9vw,42px);background-size:auto 100%!important;background-position:50% 50%!important;background-repeat:repeat-x!important;box-shadow:0 5px 12px -4px rgba(0,0,0,.6)}
+/* Форте: engraved sun, one light walks round it */
+.sun,.swp{position:absolute;left:var(--gx,30%);top:var(--gy,50%);transform:translate(-50%,-50%)}
+.sun{width:calc(var(--gs,400px)*4.5);aspect-ratio:2880/1600;background:url(sun-w.svg) center/100% 100% no-repeat}
+.swp{width:calc(var(--gs,400px)*5);aspect-ratio:1;background:conic-gradient(rgba(24,12,4,.82),rgba(24,12,4,.05) 11%,rgba(24,12,4,.82) 27%,rgba(24,12,4,.72) 48%,rgba(24,12,4,.12) 61%,rgba(24,12,4,.82) 76%);animation:r3-r 26s linear infinite}
+@keyframes r3-r{from{transform:translate(-50%,-50%) rotate(0)}to{transform:translate(-50%,-50%) rotate(360deg)}}
+.n-w[data-k=f].r2{background:radial-gradient(circle at var(--gx,30%) var(--gy,50%),#7A4510 0,#3E2009 calc(var(--gs,400px)*.7),#140B06 calc(var(--gs,400px)*1.9))}
+.n-w[data-k=f] .g2::after{background:none}
+@media(max-width:740px){.sun{width:calc(var(--gs,400px)*2.75);aspect-ratio:1;background-image:url(sun-t.svg)}.swp{width:calc(var(--gs,400px)*3.2)}.n-w[data-k=f] .g2::after{background:none}}
+/* Prostate: the engraved gland again, now alive */
+.n-w[data-k=p].r2{background:#2A0C12 url(wp-a-1536.webp) 0 50%/cover!important}
+.q-vein .n-w[data-k=p].r2{background:#2A0C12!important}
+.vn{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .6s;z-index:1}.vn.on{opacity:1}
+.n-w.r2::after{z-index:3}
+@media(max-width:740px){.n-w[data-k=p].r2{background-image:url(tp-a-720.webp)!important}.q-vein .n-w[data-k=p].r2{background-image:none!important}}
+.pg .q-vein{min-height:clamp(560px,52vw,800px);display:grid;align-items:center}
+.pg .q-tab{position:absolute;z-index:2;transform:translate(-50%,-50%) rotate(-9deg);right:auto;bottom:auto;margin:0;filter:drop-shadow(0 22px 20px rgba(0,0,0,.6))}
+.pg .q-tab img{width:100%;height:auto;display:block}
+@media(max-width:739px){.pg .q-vein{min-height:760px;align-items:start}.pg .q-vein>.w{padding-bottom:0}.pg .q-tab{width:40%;right:auto;bottom:auto;transform:translate(-50%,-50%) rotate(-9deg)}}
+/* Секрет: both walk one way, he is quicker and keeps catching up with her */
+.sx{inset:-20px auto -20px 0;width:calc(100% + 540px);animation:r3-s 30s linear infinite!important}
+.sx.ma{animation-duration:15s!important}
+@keyframes r3-s{from{transform:translate3d(-270px,0,0)}to{transform:translate3d(0,0,0)}}
+/* Двойной удар */
+.sg.sg:has(#p1[aria-selected=true])>i{background:#D22B33}
+.ds .rep{bottom:-30px}.duo .ds{margin-bottom:30px}
+.d2 .ht-prostate{height:calc(var(--hh)*.98)}
+/* four cases: engraved signs */
+.on-b img{width:min(62%,170px);height:auto;aspect-ratio:1;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.on-b[aria-pressed=true] img{transform:scale(1.08)}
+/* what is inside */
+.pg .r3-in{color:#F6EFE1;--line:rgba(227,188,108,.28)}
+.pg .q-wine{background:#5A0C17;color:#fff}
+.pg .r3-in h2{font-size:clamp(38px,4.2vw,68px);line-height:1.04}
+.in-l{list-style:none;margin:clamp(26px,3.4vw,54px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(30px,3.6vw,58px) clamp(24px,3vw,48px)}
+.in-l img{display:block;width:min(100%,250px);height:auto;margin:0 0 14px -8px}
+.pg .in-l h3{font:400 clamp(25px,2vw,32px)/1.1 PA,serif;color:#F0C56B;margin:0}
+.pg .in-l p{margin:7px 0 0;font-size:18px;line-height:1.42;max-width:25ch}
+.pg .in-f{margin-top:clamp(28px,3vw,46px);font-size:17px;display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center}
+@media(max-width:739px){.in-l{grid-template-columns:100%;gap:0;margin-top:20px}.in-l li{display:grid;grid-template-columns:104px 1fr;gap:18px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}.in-l img{width:112px;margin:0 0 0 -6px}.pg .in-l p{font-size:17px;margin-top:4px}}
+/* how to take it: one glance */
+.pg .r3-how>.w{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(30px,6vw,110px);align-items:start}
+.pg .r3-how h2{text-align:left;font-size:clamp(40px,4.7vw,78px);line-height:1.02}
+.pg .r3-how h2+p{font-size:clamp(19px,1.6vw,24px);line-height:1.42;margin:18px 0 26px;max-width:32ch}
+.pg .r3-how .h-caution{display:block;border:0;margin:0;padding:12px 0 0}
+.pg .r3-how .h-caution h3{margin:0 0 10px}
+@media(max-width:739px){.pg .r3-how>.w{grid-template-columns:100%}.pg .r3-how .h-caution{border-top:1px solid var(--line);padding-top:24px}}
+.pg .q-vn{background:#3A0E17;color:#F6EFE1;--em:#F0C47A;--line:rgba(246,239,225,.26)}
+.pg .q-bk{background:#1B0709;color:#F6EFE1}
+.pg .r3-ch .q-in>h2{font-size:clamp(36px,3.7vw,60px)}
+.r3-pr img{display:block;width:100%;height:clamp(320px,46vw,760px);object-fit:cover}
+.pg .u-print img{object-fit:cover}
+.cocr{width:min(100%,250px)!important}
+/* резина: the rubber itself moves behind the box */
+.sp-v{position:absolute;inset:0;overflow:hidden;background:color-mix(in srgb,var(--bx) 88%,#fff);transition:background .5s;z-index:0}
+.sp-v video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply;filter:brightness(1.35) contrast(1.25)}
+.sp-v::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,8,6,.86) 22%,rgba(13,8,6,.15) 58%,rgba(13,8,6,.3))}
+.pg-shipastaya-rezina #obzor{background:#0d0a08}
+.pg-shipastaya-rezina #obzor>.w{position:relative;z-index:1}
+.r3-of{margin:0}.r3-of img{display:block;width:100%;height:auto}
+@media(max-width:739px){.sp-v::after{background:linear-gradient(rgba(13,8,6,.78),rgba(13,8,6,.1) 34% 56%,rgba(13,8,6,.88) 78%)}}
+@media(prefers-reduced-motion:reduce){.swp,.sx{animation:none!important}}
+
+/* pictures get the wide side, whichever side they stand on */
+@media(min-width:740px){.q-big.q-r{grid-template-columns:38fr 62fr}}
+.pg .q-fire{color:#F6EFE1}
+.pg .q-wine{--em:#F0C56B}.pg .q-wine .h-link{color:#F0C56B;border-color:currentColor}
+/* real footage behind a line */
+.r3-v{background:#0E0A0C}
+.bg-v{position:absolute;inset:0;z-index:0}.bg-v video{width:100%;height:100%;object-fit:cover;display:block}
+.bg-v::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,6,8,.72),rgba(10,6,8,.12) 70%)}
+.pg .r3-v>.w{min-height:clamp(420px,44vw,680px);align-items:center;grid-template-columns:100%}
+.pg .r3-v h2{max-width:14ch}.pg .r3-v p{max-width:30ch;margin-top:18px}
+@media(max-width:739px){.bg-v::after{background:linear-gradient(rgba(10,6,8,.68),rgba(10,6,8,.1) 80%)}.pg .r3-v>.w{min-height:500px;align-items:start}}
+.pg section:has(>.r3-pr){padding-bottom:0}
+/* the gland stays under the words, never over them */
+@media(max-width:740px){.h-cover .n-w[data-k=p].r2::after{background:linear-gradient(rgba(26,7,11,.8),rgba(26,7,11,.62) 30%,rgba(26,7,11,.05) 46%,rgba(26,7,11,.05) 72%,rgba(26,7,11,.75) 86%)!important}
+.d2 .ht-prostate{height:calc(var(--hh)*.74)}}
+/* the pair in the fire: jar and box together, centred, whole on a phone */
+.d2 .ht-prostate{height:calc(var(--hh)*.96)!important;margin-top:calc(var(--hh)*.03)!important}
+.ds{--sh:calc(var(--hh)*-.16)!important}
+.ds:has(.d1>:not([hidden])>.ht-impegra){--sh:calc(var(--hh)*.03)!important}
+.ds .d1 .ht-impegra.ht-impegra{height:calc(var(--hh)*.66)}
+@media(max-width:599px){.ds:not(:has(.d1>:not([hidden])>.ht-impegra)){--hh:min(238px,60vw)!important}.ds:has(.d1>:not([hidden])>.ht-impegra){--hh:min(196px,49vw)!important}}
+@media(max-width:739px){.y26 .cob{grid-template-columns:minmax(0,1fr)!important}.y26 .cog{display:block!important;position:static!important;margin:20px 0 0!important}.y26 .cocr{width:190px!important;position:static!important;margin:0!important}}
+@media(max-width:599px){.ds:has(.d1>:not([hidden])>.ht-impegra){--hh:min(184px,46vw)!important}}

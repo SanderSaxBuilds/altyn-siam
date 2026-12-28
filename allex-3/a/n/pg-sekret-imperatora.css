@@ -1,0 +1,49 @@
+/* Секрет Императора: a dark room, one flame, wine and gold. Thin old style serif, a narrow axis, almost no furniture */
+@font-face{font-family:Ora;src:url(../f/oranienbaum.woff2) format("woff2");font-display:swap}
+.pg-sekret-imperatora{--hf:Ora;--au:#E8C27E;--wn:#5C1A33}
+.pg-sekret-imperatora .n{--bg:#0B0508;background-color:#0B0508;color:#F6E7D2}
+.pg-sekret-imperatora .n h2{color:#F6E7D2}
+.pg-sekret-imperatora .n-go.g{background:#E8C27E;color:#1A0A10;padding:0 30px;min-height:56px;border:0;box-shadow:inset 0 0 0 1px #E8C27E,inset 0 0 0 5px #0B0508,inset 0 0 0 6px #E8C27E;background-clip:padding-box}
+.p-sekret-imperatora .pb-bar b{font:400 25px/1 Ora,Georgia,serif;color:#E8C27E}
+.p-sekret-imperatora .pb-bar{background:#0B0508;border-color:#5C1A33}
+.pg-sekret-imperatora .n-go{background:none;border-radius:0;box-shadow:none;color:#E8C27E;font:400 23px/1 Ora,Georgia,serif;padding:0 4px;min-height:52px;border-bottom:1.5px solid #E8C27E;transition:background-color .25s,color .25s,padding .25s}
+@media (hover:hover){.pg-sekret-imperatora .n-go:hover{background:#E8C27E;color:#1A0A10;padding:0 22px}.pg-sekret-imperatora .n-go.g:hover{background:#FFDFA3;padding:0 30px}}
+.se-h{display:flex}
+.se-h .w{flex:1;display:grid;grid-template-columns:1fr minmax(0,540px) 1fr;grid-template-rows:1fr auto;align-items:center}
+.se-h h1{display:contents}
+.se-h h1 .a,.se-h h1 .b{font:400 clamp(40px,4.700vw,74px)/1 Ora,Georgia,serif;color:#F6E7D2;grid-row:1;z-index:2;align-self:center;padding-bottom:8svh}
+.se-h h1 .a{grid-column:1;text-align:right;padding-right:8px}.se-h h1 .b{grid-column:3;padding-left:8px;max-width:4.600em}
+.se-pk{grid-column:2;grid-row:1/3;align-self:end;margin-bottom:21svh}.se-pk img{display:block;width:100%;height:auto;max-height:54svh;object-fit:contain;object-position:50% 100%}
+.se-c{grid-column:1/-1;grid-row:2;z-index:2;text-align:center;padding-bottom:3.600svh}.pg .se-c p{font-size:18px;line-height:1.45;margin-bottom:14px}
+.se-l{height:min(92svh,880px);display:flex;align-items:center}
+.se-l .w{width:100%;pointer-events:none}.se-l h2{font-size:clamp(54px,7vw,112px)!important;line-height:.9!important;color:#E8C27E!important;text-shadow:0 0 26px #0B0508}.se-l .t{margin-top:18px;max-width:19em!important;text-shadow:0 0 14px #0B0508,0 0 6px #0B0508}
+.se-n{height:min(92svh,880px);display:flex;align-items:flex-end}
+.se-v{position:absolute;inset:0;animation:se-i .9s ease-out}@keyframes se-i{from{opacity:0}}
+.se-v::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,5,8,.86),rgba(11,5,8,.42) 48%,rgba(11,5,8,.05)),linear-gradient(transparent 55%,rgba(11,5,8,.86))}
+.se-n .w{z-index:2;width:100%;padding-bottom:44px;display:grid;grid-template-columns:1fr auto;align-items:end;gap:40px}
+.se-n h2{font-size:clamp(46px,6vw,96px)!important;line-height:.95!important}.se-n .t{margin-top:16px;max-width:30em!important}.se-x{min-height:15em;display:flex;align-items:flex-end}
+.se-t{display:flex;flex-direction:column;align-items:flex-end;gap:2px}.se-t button{background:none;border:0;color:#F6E7D2;font:400 clamp(30px,3vw,46px)/1.200 Ora,Georgia,serif;opacity:.72;cursor:pointer;padding:4px 0;min-height:48px;transition:opacity .2s}
+.se-t button[aria-pressed=true]{opacity:1;color:#E8C27E;font-size:clamp(46px,4.700vw,74px);line-height:1}
+.pg-sekret-imperatora .se-k{background:#3A0F20;padding:0}
+.se-k .w{max-width:none;padding:0;display:grid;grid-template-columns:46% 1fr}.se-ph{position:relative;min-height:min(780px,88svh)}.se-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.se-ph::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 55% 50%,rgba(58,15,32,0),rgba(28,6,14,.62))}
+.se-k .w>div:last-child{padding:72px var(--pad,40px) 72px 7vw;align-self:center;max-width:680px}.se-k h2{font-size:clamp(40px,4.600vw,72px)!important;line-height:.98!important}.se-k .t{margin-top:18px}
+.pg .se-k .se-w{margin-top:26px;padding-top:18px;border-top:1px solid rgba(232,194,126,.5);font-size:16px;line-height:1.5;max-width:46ch;color:#F0CFA0}
+.se-z .w{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;min-height:min(720px,88svh)}.se-pk2{align-self:end;padding-bottom:12svh}.se-pk2 img{display:block;width:100%;height:auto;max-height:54svh;object-fit:contain;object-position:50% 100%}
+.se-z h2{font-size:clamp(42px,4.800vw,76px)!important;line-height:1!important;max-width:6.400em}.se-z .t{margin-top:20px}.se-z .n-b{margin-top:24px}
+@media (min-width:641px) and (max-width:1023px){.se-h h1 .a,.se-h h1 .b{font-size:64px}.se-l{height:auto;display:block}.pg-sekret-imperatora .se-l>.n-w{inset:0 0 auto;bottom:auto;height:88vw}.se-l .w{padding-top:86vw;padding-bottom:56px}.se-h .w{grid-template-columns:1fr;grid-template-rows:auto auto auto auto;padding-top:34px}.se-h h1 .a,.se-h h1 .b{grid-column:1;text-align:center;padding:0;max-width:none}.se-h h1 .a{grid-row:1}.se-h h1 .b{grid-row:2}.se-pk{grid-column:1;grid-row:3;margin:20px auto 16svh;width:min(74vw,540px)}.se-c{grid-row:4}.se-z .w{grid-template-columns:1fr;padding-top:60px}.se-pk2{order:2;padding-bottom:9svh}.se-k .w{grid-template-columns:1fr}.se-ph{min-height:60vw}}
+@media (max-width:640px){
+.se-h .w{display:block;padding:24px var(--pad,16px) 34px}.se-h h1{display:block;text-align:center}.se-h h1 .a,.se-h h1 .b{display:block;font-size:46px;padding:0;max-width:none;text-align:center}.se-pk{margin:26px auto 0;width:86%}.se-pk img{max-height:none}.se-c{padding:76px 0 0}
+.se-l{height:auto;display:block}.pg-sekret-imperatora .se-l>.n-w{inset:0 0 auto;bottom:auto;height:104vw}.se-l .w{padding-top:106vw;padding-bottom:46px}.se-l h2{font-size:56px!important}
+.se-n{height:auto;display:block}.se-v{bottom:auto;height:104vw}.se-v video,.se-v img{object-position:64% 50%}.se-n .w{padding-top:84vw;grid-template-columns:1fr;gap:20px;padding-bottom:26px}.se-x{min-height:13em}.se-t{flex-direction:row;justify-content:space-between;align-items:baseline}.se-t button{font-size:29px}.se-t button[aria-pressed=true]{font-size:46px}.se-v::after{inset:0 0 -3px;background:linear-gradient(rgba(11,5,8,.05) 40%,#0B0508 96%)}
+.se-k .w{grid-template-columns:1fr}.se-ph{min-height:84vw}.se-k .w>div:last-child{padding:44px var(--pad,16px) 52px}
+.se-z .w{display:flex;flex-direction:column-reverse;align-items:stretch;gap:0;padding:56px var(--pad,16px) 0}.se-pk2{padding:36px 8% 20vw}}
+@media (prefers-reduced-motion:reduce){.se-v{animation:none}}
+/* the evening: words in the middle of the dark half, not under the picture */
+@media (min-width:641px){.se-n{align-items:center}.se-n .w{align-items:center;padding-bottom:0}.se-x{min-height:0}.se-n h2{font-size:clamp(54px,7.200vw,116px)!important}.se-n .t{font-size:21px;max-width:22em!important}.se-v::after{background:linear-gradient(90deg,rgba(11,5,8,.94),rgba(11,5,8,.66) 42%,rgba(11,5,8,.12) 78%,rgba(11,5,8,.42))}}
+/* the jar in sparkling wine */
+.se-ph{overflow:hidden;display:flex;align-items:flex-end;justify-content:center}.se-ph::after{display:none}.se-ph .k{position:relative;width:min(46%,300px);margin-bottom:15%}.se-ph .k img{position:static;display:block;width:100%;height:auto;object-fit:contain}
+@media (max-width:640px){.se-ph{min-height:118vw}.se-ph .k{width:47%;margin-bottom:20vw}}
+@media (min-width:641px) and (max-width:1023px){.se-ph{min-height:88vw}.se-ph .k{width:32%;margin-bottom:14%}}
+.p-sekret-imperatora .pb-bar .n-go.n-go{min-height:38px;height:38px;padding:0 18px;font:600 15px/1 On,Arial,sans-serif;background:#E8C27E;color:#1A0A10;border:0;box-shadow:none}
+@media (max-width:640px){.se-v{height:100vw}.se-v video,.se-v img{object-position:74% 50%}.se-n .w{padding-top:92vw}.se-v::after{background:linear-gradient(transparent 66%,#0B0508 98%)}}

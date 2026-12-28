@@ -1,0 +1,135 @@
+/* Page-specific additions to the shared ALLEX layout */
+.prod .pg .pb-bar b {font:400 27px/1 PA,serif;color:var(--gold)}
+.pg .pb-bar .n-go.sm {min-height:44px}
+.pg .n-go.g:not(.sm) {font-size:17px;border-radius:8px;min-height:52px;padding-block:12px}
+.pg .h-front {grid-template-columns:48% 48%;padding-block:clamp(42px,4.3vw,74px)}
+.pg .h-front .h-stage {grid-area:1 / 2 / 3;align-self:center}
+.pg .h-front .h-stage:before,.pg #zakaz .h-stage:before {
+  inset:auto -18% -4% -12%;height:14%;transform:rotate(5deg);
+  background:radial-gradient(ellipse 50% 48%,#180803c7 28%,#1b090568 60%,transparent 100%)
+}
+.pg .h-stage img {filter:drop-shadow(4px 9px 5px #200c0647)}
+.hp-steps {counter-reset:step}
+.hp-steps li {position:relative;counter-increment:step;padding:23px 0 25px clamp(62px,6.2vw,96px);border-top:1px solid var(--line)}
+.hp-steps li:last-child {padding-bottom:0}
+.hp-steps li:before {content:counter(step);position:absolute;left:0;top:19px;font:400 clamp(44px,4.5vw,68px)/1 PA,serif;color:var(--em)}
+.pg .hp-steps h3+p {margin-top:9px}
+.hp-faq.h-columns {grid-template-columns:.82fr 1.18fr}
+.hp-faq details {border-top:1px solid var(--line)}
+.hp-faq details:last-child {border-bottom:1px solid var(--line)}
+.hp-faq summary {display:flex;align-items:center;justify-content:space-between;gap:20px;padding:19px 0;min-height:54px;cursor:pointer;list-style:none;font-weight:550;line-height:1.38}
+.hp-faq summary::-webkit-details-marker {display:none}
+.hp-faq summary:after {content:"";flex:none;width:20px;height:20px;background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 100% no-repeat;color:var(--em)}
+.hp-faq [open] summary:after {background-size:100% 2px,0 0}
+.hp-faq summary:hover,.hp-faq [open] summary {color:var(--em)}
+.hp-faq details p {padding:0 28px 22px 0;max-width:52ch}
+.pg .hp-related {margin-top:32px;border-top:1px solid var(--line);padding-top:22px}
+.pg .hp-related .h-link {font-size:var(--type)}
+@media(max-width:739px){
+  .hp-faq.h-columns {grid-template-columns:100%}
+  .hp-faq summary {padding-block:17px}
+  .hp-steps li {padding:20px 0 23px 52px}
+  .hp-steps li:before {top:16px}
+  .pg .h-actions {justify-content:center}
+  .pg .h-front .h-lead {position:relative}
+  .pg .h-actions .h-link {font-size:17px}
+  .pg .h-actions .n-go {width:100%;max-width:390px}
+  .pg .h-front .h-stage {grid-area:2 / 1}
+  .pg .hp-related {margin-top:26px}
+}
+/* Ochre pack against brick-red linen, with a separate tabletop */
+.pg-shipastaya-rezina {--ochre:#e9c477}
+#obzor {
+  background:linear-gradient(110deg,#230907f5 0%,#52120ee8 36%,#963e2485 68%,#4b170f99),
+    linear-gradient(132deg,#73251b 31%,#eeb577 68%,#812911 96%),url(linen-2048.webp) center / 970px;
+  background-blend-mode:normal,multiply,normal
+}
+#obzor .h-stage {max-width:min(100%,clamp(358px,calc(75svh - 105px),580px))}
+#obzor .h-stage:after {inset:84% -100vw -60%;background:linear-gradient(95deg,#1c0807 35%,#5a2016c9 53%,#ac6546b8 65%,#42130e 77%),url(linen-2048.webp) center 41%/840px,#bc7957;background-blend-mode:normal,multiply;mask-image:linear-gradient(90deg,transparent 40%,black 51%)}
+#obzor h1 {font-size:clamp(64px,8.25vw,119px);line-height:.92}
+#obzor .h-title p {margin-top:17px;color:var(--ochre)}
+#obzor .h-lead>p {max-width:35ch}
+.x-keys {display:grid;grid-template-columns:repeat(6,1fr);gap:6px;max-width:420px;margin-top:26px}
+.x-keys button {border:1px solid #dfbb788c;min-width:44px;min-height:50px;font-weight:600;font-size:18px;line-height:1.1;border-radius:4px}
+.x-keys button:hover {border-color:currentColor}
+.x-keys [aria-pressed=true] {color:#281908;background:var(--ochre);border-color:var(--ochre)}
+.x-name {margin-top:13px;font:400 26px/1.1 PA,serif}
+.x-range {overflow:hidden}
+.x-range .h-columns {align-items:center}
+.x-range p {max-width:36ch}
+.x-range li {display:flex;align-items:center;gap:6px;min-height:64px;border-top:1px solid var(--line);line-height:1.28}
+.x-range li:last-child {border-bottom:1px solid var(--line)}
+.x-range li span:first-child {margin-right:auto}
+.x-range .h-link {min-width:44px;font-size:21px}
+.x-range picture {display:block;position:relative;isolation:isolate;padding-bottom:4vw;background:linear-gradient(transparent 63%,#d4af7859 64%,#d4af781a)}
+.x-range picture:before {position:absolute;content:"";inset:70% 0 10%;background:radial-gradient(ellipse,#4a281a70,transparent 72%);z-index:-1}
+.x-range picture img {width:100%}
+@media(min-width:740px){
+  .x-range picture:before {inset:70% 0 9%;background:radial-gradient(ellipse 53% 46%,#31170798 12%,transparent 95%) left top / calc(100% / 6) 100% repeat-x}
+}
+@media(max-width:739px){
+  .x-range picture img {filter:drop-shadow(3px 9px 5px #3914045c)}
+}
+.x-detail {display:grid;grid-template-columns:51% 45%;gap:4%;align-items:center;padding-block:var(--space)}
+.x-detail figure {display:grid;place-items:center}
+.x-detail figure img {width:100%;aspect-ratio:1;object-fit:contain}
+.x-description h2 span {color:var(--ochre);display:block;margin-bottom:10px}
+.x-description p {max-width:37ch}
+.x-description blockquote {margin-top:26px;color:var(--ochre);font-size:var(--subhead);line-height:1.18}
+#para {text-align:center}
+.x-pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:32px 0;gap:0}
+.x-pair .side+.side {border-left:1px solid var(--line)}
+.x-pair-photo {aspect-ratio:1.15;display:grid;place-items:center}
+.x-pair-photo img {height:100%;width:100%;object-fit:contain;min-height:0}
+.x-pair p {margin:15px auto;font:400 clamp(26px,2.5vw,38px)/1.12 PA,serif}
+.x-pair .x-keys {width:90%;margin:20px auto 0}
+.x-pair button {border-color:var(--line)}
+.x-pair [aria-pressed=true] {background:var(--ochre);color:#23150c}
+#para .h-btn {background:var(--wine);color:var(--cream)}
+#para .h-btn:hover {background:#722232}
+#razmer {text-align:center}
+#razmer h2 {max-width:22ch;margin:auto}
+#razmer .h-facts {border-block:1px solid var(--line);margin-block:32px}
+#razmer .h-facts strong {font-size:clamp(38px,4vw,60px)}
+#razmer p {max-width:56ch;margin:auto}
+#pokupka .h-columns {align-items:center}
+#pokupka p {max-width:35ch}
+#pokupka .n-go.ask {padding:12px 20px;max-width:100%}
+#pokupka .h-stage:after {display:none}
+#pokupka .h-stage img {filter:drop-shadow(4px 9px 6px #17020196)}
+@media(max-width:1023px){
+  .x-pair .x-keys {gap:4px}
+  .x-keys button {min-height:47px}
+}
+@media(max-width:739px){
+  #obzor {background:linear-gradient(145deg,#42100ed9 2%,#9e4d2e70 46%,#48120eeb 79%),url(linen-2048.webp) center/660px,#b8623c;background-blend-mode:normal,multiply}
+  #obzor .h-front {row-gap:16px}
+  #obzor h1 {font-size:clamp(57px,15.6vw,84px)}
+  #obzor .h-title p {margin-top:9px}
+  #obzor .h-stage {width:min(86vw,410px,max(270px,calc(67svh - 200px)))}
+  #obzor .h-stage:after {background:linear-gradient(#773621bc,#45110f 48%),url(linen-2048.webp) center / 630px,#d68b5e;background-blend-mode:normal,multiply;mask-image:none;bottom:-120%}
+  #obzor .h-lead {display:flex;flex-direction:column;align-items:center}
+  #obzor .x-keys {order:-2;margin:6px auto 0}
+  #obzor .x-name {order:-1;margin:12px 0 9px}
+  .x-keys {width:100%;gap:5px}
+  .x-keys button {font-size:17px}
+  .x-range li {min-height:62px}
+  .x-range picture {padding-bottom:9vw}
+  .x-detail {grid-template-columns:100%;gap:24px;text-align:center;overflow:hidden}
+  .x-detail figure img {width:min(117vw,520px);max-width:none}
+  .x-detail figure {display:flex;justify-content:center}
+  .x-detail figure img {flex:none}
+  .x-description blockquote {font-size:25px;margin-top:18px}
+  .x-description p,.x-detail .x-keys {margin-inline:auto}
+  .x-description h2 span {display:inline}
+  .x-pair {margin:26px -8px;overflow:hidden}
+  .x-pair-photo {aspect-ratio:.84;display:flex;justify-content:center}
+  .x-pair-photo img {flex:none;width:120%;max-width:none}
+  .x-pair p {font-size:clamp(21px,5.8vw,30px);min-height:2.3em;padding-inline:6px;text-wrap:balance}
+  .x-pair .x-keys {grid-template-columns:repeat(3,1fr);max-width:210px;margin-top:16px}
+  #razmer .h-facts strong {font-size:clamp(30px,8vw,38px)}
+  #pokupka .h-stage {max-width:450px}
+}
+@media(min-width:740px) and (max-width:800px){
+  .x-pair .x-keys {grid-template-columns:repeat(3,1fr)}
+}

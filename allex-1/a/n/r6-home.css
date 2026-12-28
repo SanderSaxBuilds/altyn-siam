@@ -1,0 +1,103 @@
+/* ALLEX round 6, 28.12.2026, home */
+/* ---- Форте: the ring ground is back, and it lives */
+.n-w[data-k=r6f]{background:radial-gradient(circle at 50% 30%,#3A2009 0,#140B06 46%,#0B0908 80%)}
+.r6-cv{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity .9s}.r6-cv.on{opacity:1}
+/* ---- ® and ™ */
+.r6-r.r6-r{font:600 .36em/0 On,system-ui,sans-serif;vertical-align:baseline;position:relative;top:-1.18em;margin-left:.14em;letter-spacing:0;color:inherit;opacity:.82}
+.r6-r.r6-t{font-size:.33em;top:-1.35em}
+/* ---- phone: the packs and their words stand closer */
+@media(max-width:640px){.r6-im.n-sh .pk{height:81vw}.n-sh .n-tx.n-tx{padding-bottom:58px}}
+/* ---- the diamond sits in the middle of the crown */
+.co .r6-cw::before{left:calc(0px - var(--l))}.co .r6-cw::after{left:calc(-4.5px - var(--l))}.co .up.r6-cw::after{bottom:-4.5px}
+/* ---- Где купить: the lines of light stand still */
+.r5-buy .r5-mg.r5-mg.r5-mg::after{display:none!important}
+/* ---- the official register, right after the first screen */
+.r6-pf{position:relative;background:var(--silk);color:var(--ink);padding:clamp(44px,5vw,76px) 0}
+.r6-pf .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,470px);column-gap:clamp(40px,7vw,120px);grid-template-rows:auto 1fr;align-items:start}
+.r6-ph h2{font-size:clamp(40px,4.4vw,64px);line-height:1.04;text-wrap:balance}.r6-ph p{margin-top:16px;max-width:44ch}
+.r6-pw{grid-column:2;grid-row:1/3}
+.r6-pn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:34px;align-self:start}
+.r6-pn button{display:grid;grid-template-rows:auto auto;gap:10px;align-content:end;justify-items:center;padding:16px 8px 14px;min-height:44px;border:0;border-radius:12px;background:rgba(60,34,8,.055);color:var(--ink);font:400 clamp(17px,1.5vw,21px)/1.15 PA,Georgia,serif;cursor:pointer;transition:background .25s,color .25s}
+.r6-pn .r6-pt{height:clamp(84px,9vw,128px);display:flex;align-items:flex-end;justify-content:center}.r6-pn img{display:block;max-width:100%;max-height:100%;width:auto;height:auto}
+.r6-pn b{font-weight:400;text-wrap:balance}
+.r6-pn [aria-selected=true]{background:#2A0D10;color:#F0C56B}
+@media(hover:hover){.r6-pn [aria-selected=false]:hover{background:rgba(60,34,8,.12)}}
+.r6-sh{display:block;border-radius:4px;overflow:hidden;box-shadow:0 1px 0 rgba(0,0,0,.08),0 18px 44px -10px rgba(50,28,6,.42);background:#fff}.r6-sh img{display:block;width:100%;height:auto}
+.r6-pb{display:grid;grid-template-columns:1.35fr 1fr;gap:10px;margin-top:18px}.r6-pb .n-go{justify-content:center;text-align:center;cursor:pointer}
+.r6-pb .n-go:not(.g){background:rgba(11,13,13,.075);color:var(--ink);box-shadow:none;border-color:transparent}
+.r6-hi{margin-top:12px;font-size:15px;line-height:1.4;opacity:.78}
+@media(min-width:700px) and (max-width:1100px){.r6-pf .w{grid-template-columns:minmax(0,1fr) minmax(0,47%);column-gap:32px}.r6-pn{gap:8px}.r6-ph h2{font-size:38px}.r6-pb{grid-template-columns:1fr}}@media(max-width:699px){.r6-pf .w{grid-template-columns:minmax(0,1fr)}.r6-pw{grid-column:1;grid-row:auto}.r6-pn{margin:22px 0 14px;gap:8px}.r6-ph p{margin-top:10px}}
+@media(max-width:640px){.r6-pf{padding:36px 0 40px}.r6-ph h2{font-size:36px}.r6-pn button{padding:12px 4px 10px;font-size:16px;gap:8px}.r6-pn .r6-pt{height:66px}.r6-pb .n-go{padding-inline:8px}}
+/* ---- the button in the document viewer */
+.r6-go[hidden]{display:none}.r6-go{margin-top:18px}.r6-go .bt{width:100%;text-align:center;justify-content:center}.r6-go p{margin-top:9px!important;font-size:15px;line-height:1.4;opacity:.8}
+.r6-fl:not(.bt){display:inline-flex;align-items:center;min-height:44px;margin-top:8px;color:inherit;font-weight:600;font-size:15px;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.svt .r6-go+.bs{margin-top:10px}
+@media(max-width:760px){.dv .dvi img{max-height:52dvh;object-fit:contain}.r6-go{position:fixed;left:0;right:0;bottom:0;z-index:6;margin:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:#FBF6EB;box-shadow:0 -10px 26px rgba(30,16,4,.22);color:#17110A}.r6-go p{font-size:14px;margin-top:8px!important}.dvt.dvt{padding-bottom:140px}.svt.svt{padding-bottom:36px}.sve{margin-bottom:112px}}
+/* ---- a small medal with our words going round it */
+.r6-md{display:none}
+@media(max-width:640px){.n-ct .n-w[data-k=x] i{display:none}.n-ct .n-w[data-k=x]{background:radial-gradient(120% 90% at 84% 12%,#12392F,#0B1512 62%,#0B0908)}
+.n-ct>.w>div{position:relative}.r6-md{display:block;position:absolute;right:-4px;top:-16px;width:124px;height:124px}.r6-md svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.r6-md circle{fill:none;stroke:#C79A4B;stroke-width:1.3;opacity:.7}
+.r6-md text{font:400 24px PA,Georgia,serif;fill:#EBCB86}.r6-mr{transform-origin:100px 100px;animation:r6-tn 60s linear infinite}.r6-md .r6-mx{inset:31%;width:38%;height:38%}
+main:has(#kontakty)~.n-ft .n-cx{display:none}}
+@keyframes r6-tn{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.r6-mr{animation:none}}
+/* a sign never pushes a title onto a second line */
+.n-sh .r6-r{margin-right:-1.6em}
+.r6-pn .r6-r.r6-r,h3 .r6-r.r6-r,.r5-p .r6-r.r6-r,.r5-cap .r6-r.r6-r{font-size:.52em;top:-.66em;margin-left:.1em}
+.r6-pn .r6-t.r6-t,h3 .r6-t.r6-t,.r5-p .r6-t.r6-t,.r5-cap .r6-t.r6-t{font-size:.46em;top:-.86em}
+.r6-pn .r6-r,.r5-p .r6-r{margin-right:-1.2em}
+.r6-mx{fill:#E3BC6C}
+@media(min-width:700px){.r6-pn{align-self:end}.r6-pn .r6-pt{height:clamp(84px,12vw,120px)}}@media(min-width:900px){.r6-pn .r6-pt{height:clamp(110px,11.5vw,168px)}}
+.sg .r6-r.r6-r,.sgp .r6-r.r6-r{font-size:.46em;top:-.82em}
+.n-mk .n-b .n-op{cursor:pointer}
+@media(max-width:640px){.n-mk .n-b .r6-mk{flex:1 1 100%}.n-mk .n-b .n-go:not(.r6-mk){flex:1 1 calc(50% - 6px);padding:0 8px}.r5-fan.r5-fan{height:112vw;margin-top:10px}.r5-fan button{top:46%}}
+.co .up.r6-cw::before{bottom:-.5px}@media(max-width:740px){.co .r6-cw::after{left:calc(-3.9px - var(--l))}}
+@media(min-width:741px){.n-sh .n-w.n-w[data-k=r6f]::after{background:linear-gradient(#0B0908,rgba(11,9,8,.3) 7%,rgba(11,9,8,0) 16% 84%,#0B0908 98%),linear-gradient(90deg,rgba(11,9,8,0) 48%,rgba(11,9,8,.72) 64%,rgba(11,9,8,.55))}}
+.n-w[data-k=r6f].r6-st{background:#0B0908 url(r6-ring.webp) no-repeat 0 0}
+/* ---- the marks exactly as in the registration papers, flat */
+.r6-lg.r6-lg{width:196px;height:62px;background:#fff;padding:0 14px}.r6-lg.r6-lg img{max-height:none;height:auto;width:100%}.r6-lim.r6-lim img{width:134px}.r6-len.r6-len img{width:166px}
+@media(max-width:640px){.r6-lg.r6-lg{width:178px;height:60px;padding:0 11px}}
+/* ---- the words of the register, large */
+.r6-qt[hidden],.r6-pp[hidden],.r6-go [hidden]{display:none!important}
+.r6-qt{margin:0;color:#5A0F1A}.r6-qt p{font:400 clamp(25px,2.15vw,33px)/1.2 PA,Georgia,serif;text-wrap:pretty}.r6-qt footer{margin-top:12px;font-size:15px;line-height:1.35;color:#5E4a34;background:none;padding:0}
+.r6-pf .w{grid-template-rows:auto 1fr auto}.r6-pf .r6-qs{grid-column:1;grid-row:2;align-self:center;padding:26px 0}.r6-pf .r6-pn{grid-row:3;margin-top:0}.r6-pf .r6-pw{grid-row:1/4}
+@media(max-width:699px){.r6-pf .w{grid-template-rows:none}.r6-pf .r6-qs,.r6-pf .r6-pn,.r6-pf .r6-pw{grid-row:auto}.r6-pf .r6-pn{margin:20px 0 0}.r6-pf .r6-qs{padding:22px 0 20px}.r6-qt p{font-size:26px}}
+/* ---- IMPEGRA® over Prostate Complex */
+.r6-ov.r6-ov{display:block;font:400 .44em/1.2 PA,Georgia,serif;letter-spacing:.02em;margin:0 0 .12em;color:inherit}
+h3 .r6-ov.r6-ov,.r5-p .r6-ov.r6-ov,.r6-pn .r6-ov.r6-ov{font-size:.74em;margin-bottom:0}
+.n-sh h2 .r6-ov .r6-r{margin-right:0}.r6-ov .r6-r.r6-r{font-size:.5em;top:-.62em}
+.sgp .r6-pc{color:inherit;font-weight:inherit;white-space:nowrap}
+@media(max-width:640px){.duo .sgp.r5-pc{font-size:22px}}
+/* ---- the entry of a trademark */
+.r6-dl{border:0;padding:0;margin:auto;width:min(470px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;border-radius:10px;background:#EDEDED;color:#17110A}.r6-dl::backdrop{background:rgba(8,5,4,.78)}
+.r6-dl img{display:block;width:100%;height:auto}.r6-dh{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 10px 10px 18px;background:#2A0D10;color:#F5E6C8}.r6-dh p{margin:0;font-size:15px;line-height:1.35}
+.r6-x{flex:none;width:44px;height:44px;border:0;border-radius:50%;background:#0B0908;color:#E3BC6C;display:grid;place-items:center;cursor:pointer}.r6-x svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.r6-go button.bt{border:0;font:inherit;font-weight:600;cursor:pointer}
+.r5-f.r5-f[aria-pressed=false] video{filter:brightness(.96)}
+/* ---- the four tiles: a clean gold frame, the chosen one is lit and has a gold line under its words */
+.on-g.on-g{outline:0}.r5-f.on-b.on-b[aria-pressed=true]::after{display:none}
+.r5-f.r5-f[aria-pressed=false] video{filter:brightness(.58) saturate(.8)}
+.r5-f span{padding-bottom:7px;background:linear-gradient(#F0C56B,#F0C56B) 50% 100%/0 2px no-repeat;transition:background-size .45s cubic-bezier(.2,.8,.2,1),opacity .35s}.r5-f[aria-pressed=true] span{background-size:100% 2px}.r5-f[aria-pressed=false] span{opacity:.86}
+@media(hover:hover){.r5-f.r5-f[aria-pressed=false]:hover video{filter:brightness(.8)}}
+/* one page papers: own class for the viewer bar */
+.svz.o1 #svl,.svz.o1 #svr,.svz.o1 #svn,.svz.o1 i:not(.fw){display:none}
+/* ---- IMPEGRA stands on a floor of its own: the light, the shade and the reflection are in the picture */
+.r6-im.n-sh .pk img{filter:none}
+@media(max-width:640px){.r6-im.n-sh .pk img{max-width:100%}}
+@media(min-width:900px){.r6-im.n-sh .pk{width:min(48vw,700px)}}
+@media(max-width:640px){.r6-im.r6-im.n-sh .pk{height:73vw}}
+/* ---- the pair in the fire: the new packs in their true sizes to each other, whole and in the middle */
+.ds.ds.ds{--sh:calc(var(--hh)*-.23)!important}
+.ds.ds.ds:has(.d1>:not([hidden])>.ht-impegra){--sh:calc(var(--hh)*.09)!important}
+.ds.ds .d1 .ht-impegra.ht-impegra{height:calc(var(--hh)*.6)!important}
+@media(max-width:599px){.ds.ds.ds:has(.d1>:not([hidden])>.ht-impegra){--hh:min(172px,43vw)!important}.ds.ds.ds:not(:has(.d1>:not([hidden])>.ht-impegra)){--hh:min(230px,58vw)!important}}
+/* the other three tiles stay readable, the gold line marks the chosen one */
+.r5-f.r5-f[aria-pressed=false] video{filter:brightness(.86) saturate(.95)}
+@media(hover:hover){.r5-f.r5-f[aria-pressed=false]:hover video{filter:none}}
+.ds.ds .d1 .ht-impegra.ht-impegra{rotate:none!important;margin-right:0!important}
+.ds.ds.ds:has(.d1>:not([hidden])>.ht-impegra){--sh:calc(var(--hh)*.075)!important}
+@media(max-width:599px){.ds.ds.ds:has(.d1>:not([hidden])>.ht-impegra){--hh:min(162px,41vw)!important}}
+@media(max-width:640px){.r6-im.r6-im.n-sh .pk{padding-top:28px}}
+.ds.ds .d1 .ht-impegra.ht-impegra{margin-top:calc(var(--hh)*.39)!important}
+@media(min-width:900px){.ds.ds.ds:has(.d1>:not([hidden])>.ht-impegra){--sh:calc(var(--hh)*.12)!important}}
+@media(max-width:640px){.on-b.r5-f:nth-child(2) span{width:min-content}}

@@ -36,7 +36,7 @@ picks.forEach(b=>b.addEventListener('click',()=>{document.body.dataset.pair=b.da
 /* six reliefs, one at a time */
 const rel=one('.relief')
 if(rel){const M=all('.card',rel).map(c=>c.dataset.m),buy=one('.buyone')
- const set=m=>{if(!M.includes(m))return;for(const s of [rel,buy]){s.dataset.m=m;all('.card',s).forEach(c=>c.hidden=c.dataset.m!==m)}one('#cnt').textContent=M.indexOf(m)+1+' из '+M.length}
+ const set=m=>{if(!M.includes(m))return;for(const s of [rel,buy]){s.dataset.m=m;all('.card',s).forEach(c=>c.hidden=c.dataset.m!==m)}}
  const go=d=>set(M[(M.indexOf(rel.dataset.m)+d+M.length)%M.length])
  all('[data-go]',rel).forEach(b=>b.addEventListener('click',()=>go(+b.dataset.go)))
  rel.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)})

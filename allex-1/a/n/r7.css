@@ -13,3 +13,4 @@
 .r7q-i h2{color:#FFD9B0}.r7q-p h2{color:#F3C27E}
 @media(min-width:900px){.r7q{display:grid;grid-template-columns:.8fr 1.2fr;gap:6vw;padding:6vw var(--px,4vw)}.r7q h2{font-size:4vw}.r7q summary{font-size:20px}}
 @media(prefers-reduced-motion:reduce){.r7q summary::after{transition:none}}
+/* round 7, 29 Dec */

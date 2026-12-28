@@ -24,3 +24,10 @@
 
 /* the text edge of these pages is the line of the header logo at every width */
 .z-sekret-imperatora,.z-impegra,.z-prostate-complex{container-type:inline-size;--g:max(var(--pad),(100cqw - var(--cw))/2);--u:calc(min(100cqw,1536px)/100);--cwi:calc(100cqw - 2*var(--g))}
+
+/* round 3 */
+.z .rug{height:clamp(34px,3.4vw,50px);background:center/auto 100% repeat-x;border:0;padding:0}.z .rug::before,.z .rug::after{content:none}
+.y-big1{font:400 clamp(27px,2.5vw,40px)/1.12 PA,serif;letter-spacing:-.01em;text-wrap:balance}.y-big1+p{margin-top:12px}
+.y-shl{font-size:15px;line-height:1.4;opacity:.86}
+.z .asleep,.z .asleep *,.z .asleep::before,.z .asleep::after,.z .asleep *::before,.z .asleep *::after{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){.z *,.z *::before,.z *::after{animation:none!important}}

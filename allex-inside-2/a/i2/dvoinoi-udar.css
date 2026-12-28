@@ -52,3 +52,26 @@
 .y-vee{position:relative;z-index:4}
 .y-fire .ds .dx{--sky:#FFB54A}
 @media(max-width:899px){.y-by .y-nm.y-nm{font:400 19px/1.2 PA,serif}}
+
+
+.z-dvoinoi-udar{container-type:inline-size;--q:max(var(--pad),(100cqw - var(--cw))/2)}
+/* round 3: the halves are two real boards, the days, the second title and the leaflet are gone, buying sits under the hit */
+.y-hlf{background:none;isolation:isolate}.y-hL,.y-hR{position:absolute;top:0;bottom:0;width:50%;z-index:-1}
+.y-hL{left:0;background:linear-gradient(100deg,rgba(255,248,206,.34),rgba(255,240,170,0) 50%,rgba(110,60,0,.24)),url(board.webp) 100% 0/430px,var(--l)}.y-hR{right:0;background:linear-gradient(100deg,rgba(0,14,8,.42),rgba(255,255,255,.05) 40%,rgba(0,10,6,.22)),url(boardg.webp) 0 0/430px,var(--r)}
+[data-first=i] .y-hL{background:linear-gradient(100deg,rgba(255,255,255,.3),rgba(255,255,255,0) 50%,rgba(30,40,80,.16)),url(boardw.webp) 100% 0/430px,var(--l)}
+.y-hlf::before{width:26px;margin-left:-13px;background:url(fold-v.webp) 0 0/100% 500px;opacity:.9}
+.y-vee{background:none;isolation:isolate}
+.y-rw.y-ml>h2{font-size:clamp(23px,3.6vw,66px)}.y-kc img:last-child,.y-kt img:last-child{opacity:1}.y-kt img:first-child{transform:rotate(-7deg)}.y-kt img:last-child{transform:rotate(6deg)}
+.y-hlf{padding-bottom:0}.y-op .y-pk img{filter:drop-shadow(0 2px 1px rgba(0,0,0,.4)) drop-shadow(0 18px 18px rgba(0,0,0,.34))}
+.y-by{width:min(1120px,100% - 2*var(--g));margin:clamp(22px,2.6vw,46px) auto 0;display:grid;grid-template-columns:1fr 1fr;gap:14px clamp(24px,5vw,90px);text-align:center}.y-by>div{display:grid;justify-items:center;align-content:start}
+.y-by .y-cho.y-cho button,.y-by .y-nm.y-nm{font:400 clamp(24px,2.3vw,40px)/1.15 PA,serif;min-height:52px;color:#F3EAD7}.y-by .y-cho [aria-pressed=true]{border-color:#E3BC6C;color:#F0CD7E}.y-by .y-nm{display:flex;align-items:center}.y-by.y-by .y-bts{margin-top:14px;justify-content:center}
+.y-end1{text-align:center;width:min(46em,100% - 2*var(--g));margin:clamp(30px,3.4vw,56px) auto 0}.y-end1 .y-tx{margin-top:10px;color:#F0CD7E}
+.y-tl2 h2{font-size:clamp(30px,3.7vw,66px)}
+@media(max-width:899px){.y-hL,.y-hR,[data-first=i] .y-hL{background-size:auto,360px}.y-by{grid-template-columns:1fr;gap:20px}.y-by.y-by .y-bts{display:flex;width:100%}.y-by>div,.y-by>div>div:not(.y-cho){width:100%}.y-L.y-mr,.y-R.y-mr{min-height:104px}.y-end1{text-align:left}.y-rw{padding-top:44px}.y-op{padding-top:8px}.y-rw.y-ml>h2{font-size:clamp(24px,6.6vw,54px)}.y-fire .ds{--hh:min(62vw,420px)}.y-kt{gap:6px}.y-kt img{width:clamp(48px,17vw,110px)}}
+@media(max-width:899px){.y-fire{padding-bottom:48px}}
+@media(min-width:600px) and (max-width:899px){.y-by{grid-template-columns:1fr 1fr;gap:20px 28px}}
+/* the seam stays in the middle at every width */
+.y-rw,.y-rw>:is(h1,h2){grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.y-op h1{font-size:min(214px,(50cqw - var(--q))/3.74)}
+@media(min-width:900px){.y-op .y-L{grid-template-columns:minmax(0,1fr) auto}.y-op .y-R{grid-template-columns:auto minmax(0,1fr)}.y-ot{font-size:clamp(18px,1.75vw,29px)}.y-pk img{height:clamp(410px,36vw,640px)}}
+@media(min-width:900px){.y-L.y-mr{column-gap:min(24px,1.8cqw)}.y-L.y-mr h3{font-size:min(100px,7cqw)}.y-kc img{max-width:none}.y-pk img{height:clamp(410px,36vw,580px)}.y-ot{font-size:clamp(18px,1.75vw,26px)}}
+@media(min-width:900px){.y-pk a[data-pf=i] img{height:auto;width:min(21.5cqw,300px)}}

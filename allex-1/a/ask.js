@@ -9,7 +9,7 @@ let topic=()=>{},hits=[];
 function near(){const L=hits.length>1&&hits.some(h=>h.a===cur)?hits.map(h=>h.a):A,i=L.indexOf(cur);$$('.aqf a',cur).forEach((a,j)=>{const n=L[(i+(j?1:-1)+L.length)%L.length];a.setAttribute('href','#'+n.id);$('b',a).textContent=$('h2',n).textContent})}
 function show(n,an){if(n&&n!==cur){$$('.aqa.was').forEach(x=>x.classList.remove('was'));$$('.aqa.in').forEach(x=>x.classList.remove('in'));cur.classList.remove('on');
   if(an&&wide.matches&&!calm.matches){const p=cur;p.classList.add('was');n.classList.add('in');n.addEventListener('animationend',e=>{if(e.target===n)p.classList.remove('was')},{once:false});clearTimeout(show.t);show.t=setTimeout(()=>{p.classList.remove('was');n.classList.remove('in')},1100)}
-  n.classList.add('on');n.scrollTop=0;cur=n;near();const c=$('[data-w]',n);setTimeout(()=>c.hit&&c.hit(),90)}sign();if(wide.matches)topic(cur.id.split('-')[1])}
+  n.classList.add('on');n.scrollTop=0;cur=n;near();const c=$('[data-w]',n);setTimeout(()=>c&&c.hit&&c.hit(),90)}sign();if(wide.matches)topic(cur.id.split('-')[1])}
 // phone and tablet: the answer comes over the list, back returns to the same place
 const rest=()=>[box,$('.top'),$('.dend'),$('footer')].filter(Boolean);
 function lift(){if(over)return;over=true;clearTimeout(lift.t);H.classList.add('aqv0');void $('#aqs').offsetWidth;H.classList.add('aqv1');rest().forEach(x=>x.inert=true);$('.aqz',cur).focus({preventScroll:true})}

@@ -37,6 +37,7 @@ const im=new Image,go0=(u=>()=>{im.src=u;return im.decode()})((document.currentS
   g.disable(g.BLEND);g.drawArrays(g.TRIANGLES,0,3);s.x.globalCompositeOperation='copy';s.x.drawImage(c,0,c.height-k,c.width,k,0,0,c.width,k)}};
  const f=n=>{if(document.hidden){run=0;return}requestAnimationFrame(f);if(mv>8&&n-last<40)return;last=n;mv++;t0=t0||n;draw((n-t0)/1000)};
  const go=()=>{if(calm)draw(0);else if(!run){run=1;requestAnimationFrame(f)}};
+ if(!H.length)return;
  R.classList.add('lnz');size();draw(0);go();addEventListener('scroll',()=>{mv=0;if(calm)draw(0)},{passive:true});
  const re=()=>{size();if(calm)draw(0)};addEventListener('resize',re);new ResizeObserver(re).observe(document.querySelector('main'));document.addEventListener('visibilitychange',go);addEventListener('load',()=>{first();re()});
 }).catch(e=>console.warn(e))})();
@@ -64,7 +65,7 @@ const f=n=>{if(!on||document.hidden){run=0;return}requestAnimationFrame(f);t+=Ma
 const go=()=>{if(calm)draw();else if(!run&&on){run=1;last=performance.now();requestAnimationFrame(f)}};
 im.onload=()=>{c.className='sk';c.setAttribute('aria-hidden','true');z.prepend(c);size();draw();z.classList.add('lan');go();
 new ResizeObserver(()=>{size();draw()}).observe(z);new IntersectionObserver(e=>{on=e[e.length-1].isIntersecting;go()}).observe(z);document.addEventListener('visibilitychange',go)};
-im.src=(document.querySelector('link[href$="mix.css"]').getAttribute('href').replace('mix.css',''))+'a/lan.webp'})();
+im.src=(document.querySelector('link[href*="mix.css"]').getAttribute('href').replace(/mix\.css.*/,''))+'a/lan.webp'})();
 // ---- pictures come long before the thumb gets there, what is on the screen goes first, the rest of the page comes quietly when the line is free
 (()=>{const I=[...document.querySelectorAll('img[loading=lazy]')],wait=new Set,go=(i,f)=>{if(f)i.fetchPriority='high';if(i.loading=='eager')return;wait.add(i);const d=()=>{wait.delete(i);i.removeEventListener('load',d);i.removeEventListener('error',d);more()};i.addEventListener('load',d);i.addEventListener('error',d);i.loading='eager';if(i.complete&&i.currentSrc)d()};
 let ok=0,n=0;const save=navigator.connection&&navigator.connection.saveData,more=()=>{if(!ok||save)return;while(wait.size<2&&n<I.length)go(I[n++])};

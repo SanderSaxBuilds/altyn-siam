@@ -269,7 +269,7 @@ background:radial-gradient(closest-side,rgba(var(--l2),.42),rgba(var(--l2),.25) 
 @media(max-width:559px){:is(#_,html) .cs.d-allex .fit.fit{--ft:min(286px,calc((100vw - 50px)*.67 + 6px))}}
 @media(min-width:761px) and (max-width:1180px){:is(#_,html) .cs.d-balms .fit.fit li:nth-child(-n+2){--ft:300px}}
 @media(min-width:761px) and (max-height:520px){:is(#_,html) .zh.gd.side.side{height:max(100svh,380px)}:is(#_,html) .zh.gd.side .hs.hs{font-size:15.5px;line-height:1.35}:is(#_,html) .zh.gd.side .ha.ha{top:81%}:is(#_,html) .dh.dh.dh.dh{min-height:max(326px,calc(100svh - 64px))}:is(#_,html) .dh.dh .tx.tx.tx{padding-top:14px;padding-bottom:16px}:is(#_,html) .dh.dh .bs.bs{margin-top:16px}}
-@media(min-width:1441px){:is(#_,html) :is(.ro,.as3,.own):not(.rv) :is(.fs,.fs.fs).fs.fs{padding-left:calc((100vw - 1440px)/2)}:is(#_,html) :is(.ro,.as3,.own).rv .fs.fs.fs.fs{padding-right:calc((100vw - 1440px)/2)}:is(#_,html) .pr article:first-child .fs.fs.fs.fs{padding-left:calc((100vw - 1440px)/2)}:is(#_,html) .pr article:last-child .fs.fs.fs.fs{padding-right:calc((100vw - 1440px)/2)}}
+@media(min-width:1441px){:is(#_,html) :is(.ro,.as3,.own):not(.rv) :is(.fs,.fs.fs).fs.fs{padding-left:calc((100vw - 1440px)/2)}:is(#_,html) :is(.ro,.as3,.own).rv .fs.fs.fs.fs{padding-right:calc((100vw - 1440px)/2)}:is(#_,html) .pr article:first-of-type .fs.fs.fs.fs{padding-left:calc((100vw - 1440px)/2)}:is(#_,html) .pr article:last-child .fs.fs.fs.fs{padding-right:calc((100vw - 1440px)/2)}}
 @media(min-width:560px) and (max-width:760px){:is(#_,html) .cs.d-balms .fit.fit li,:is(#_,html) .cs.d-balms .fit.fit li.wd{grid-template-columns:46% minmax(0,1fr);--ft:222px}:is(#_,html) .cs.d-balms .fit.fit li:first-child{--ft:290px}}
 @media(min-width:480px) and (max-width:559px){:is(#_,html) .cs:not(.d-balms):not(.d-allex) .fit.fit{--ft:330px}}
 @media(min-width:761px){:is(#_,html) .dh>.th.th.th,:is(#_,html) .it>.th.th.th{-webkit-mask:linear-gradient(transparent,#000 170px,#000 calc(100% - 150px),transparent),linear-gradient(90deg,transparent 50%,#000 64%);-webkit-mask-composite:source-in;mask:linear-gradient(transparent,#000 170px,#000 calc(100% - 150px),transparent),linear-gradient(90deg,transparent 50%,#000 64%);mask-composite:intersect}:is(#_,html) .dh.lf>.th.th.th,:is(#_,html) .it>.th.th.th{-webkit-mask-image:linear-gradient(transparent,#000 170px,#000 calc(100% - 150px),transparent),linear-gradient(270deg,transparent 50%,#000 64%);mask-image:linear-gradient(transparent,#000 170px,#000 calc(100% - 150px),transparent),linear-gradient(270deg,transparent 50%,#000 64%)}}
@@ -676,3 +676,56 @@ background:radial-gradient(closest-side,rgba(var(--l2),.42),rgba(var(--l2),.25) 
 :is(#_,html) .l8 details[open] summary:after,:is(#_,html) .l8 details summary:after{rotate:none;transform:none}
 @media(max-width:760px){:is(#_,html) .sec.tea .br5.br5>ul.sl8.sl8>li{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:206px auto 1fr auto;padding-top:20px}:is(#_,html) .sec.tea .br5.br5 .sl8 .g.f.f{margin:0 auto 34px;align-self:end;justify-self:center}:is(#_,html) .kz.kz.sl8.sl8>li,:is(#_,html) .kz.kz.sl8.sl8>li:last-child{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:224px 1fr}:is(#_,html) .kz.kz.sl8 li .g.f.f,:is(#_,html) .kz.kz.sl8 li:last-child .g.f.f{margin:0 auto 34px;align-self:end}:is(#_,html) .kz.kz.sl8 li .kt{display:flex;flex-direction:column}:is(#_,html) .kz.kz.sl8 li .kt :is(.plus,.qy){margin-top:auto;align-self:flex-start}:is(#_,html) .kz.kz.sl8 li .kt p{margin-bottom:14px}:is(#_,html) .kz.kz.sl8 li .kt h4{min-height:3.8em}:is(#_,html) .gl.gl.gl.sl8 a{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:160px auto 1fr;padding-top:8px}:is(#_,html) .gl.gl.gl.sl8 .g.f.f{grid-column:1;grid-row:1;margin:0 0 28px;align-self:end;justify-self:start}:is(#_,html) .gl.gl.gl.sl8 b{grid-column:1;grid-row:2;justify-self:start}:is(#_,html) .gl.gl.gl.sl8 span{grid-column:1;grid-row:3;min-height:0}}
 @media(max-width:760px){:is(#_,html) .sec.tea .br5.br5>ul.sl8.sl8>li>*{grid-column:1}:is(#_,html) .sec.tea .br5.br5>ul.sl8.sl8>li>.g.f{grid-row:1}:is(#_,html) .sec.tea .br5.br5>ul.sl8.sl8>li>h3{grid-row:2}:is(#_,html) .sec.tea .br5.br5>ul.sl8.sl8>li>p{grid-row:3}:is(#_,html) .sec.tea .br5.br5>ul.sl8.sl8>li>:is(.plus,.qy){grid-row:4;justify-self:start}}
+
+/* ---- 28 Dec, inside pages: threads of light, the stage of an item, the drawings */
+.tzz{position:relative;isolation:isolate}
+.tz{position:absolute;inset:0;z-index:-1;overflow:hidden;overflow:clip;pointer-events:none}
+.tz canvas{position:sticky;top:0;display:block;width:100%;height:min(100%,100vh);height:min(100%,100lvh)}
+:is(#_,html).tzn :is(.dh,.it)>.th.th.th.th{display:none}
+:is(#_,html) .it .em7.em7{display:none}
+/* the goods stand in the middle of the first screen, with air above the plants and a short floor */
+@media(min-width:761px){
+:is(#_,html) .it.it.it .pc.pc .st.st{--hh:clamp(280px,min(29vw,calc(var(--win) - 190px)),430px);--ph:min(400px,calc(var(--win) - 200px));padding-block:64px 112px;min-height:0}
+:is(#_,html) .it.it.it .pc .st .g.f.f{--hh:inherit}
+}
+@media(max-width:760px){
+:is(#_,html) .it.it.it .pc.pc .st.st{--hh:min(70vw,296px);padding-block:52px 58px;min-height:calc(var(--hh) + 124px)}
+:is(#_,html) .it.it.it.wd .pc.pc .st.st{--hh:min(60vw,252px)}
+:is(#_,html) .it.it.it.d-allex .pc.pc .st.st{min-height:318px}
+:is(#_,html) .it.it.it .pc .st .g.f.f{--hh:inherit}
+}
+:is(#_,html) .tz.tz.tz{display:block;left:0;right:0;top:0;bottom:0;width:auto;max-width:none;height:auto;translate:none;background:none;margin:0;padding:0}
+/* the drawings: Astra's engraved set, no rings and no dashes between the steps */
+:is(#_,html) .st6.st6.st7 li:not(:last-child):before{display:none}
+:is(#_,html) .st7.st7 img.ic6{width:128px;height:128px;padding:0;border-radius:0;background:none;box-shadow:none;object-fit:contain;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))}
+:is(#_,html) .st7.st7.n1{display:flex;justify-content:center}
+:is(#_,html) .it .lf6.lf6{padding-left:0;border:0}
+:is(#_,html) img.mi6{width:36px;height:36px;object-fit:contain}
+:is(#_,html) .ct img.mi6{width:32px;height:32px}
+:is(#_,html) .pq4.pq4 button{grid-template-columns:50px minmax(0,1fr)}
+:is(#_,html) .pq4.pq4 img.dh4{width:50px;height:50px;object-fit:contain;border-radius:9px;padding:3px;box-sizing:border-box}
+:is(#_,html) .pq4.pq4 [aria-selected=true] img.dh4{background:#12291F}
+:is(#_,html) img.dw{height:62px;object-fit:contain}
+:is(#_,html) .pk6 .f,:is(#_,html) .pk6 .h{fill:none}
+@media(max-width:760px){
+:is(#_,html) .st7.st7 li{padding-bottom:22px;gap:20px}
+:is(#_,html) .st7.st7 img.ic6{width:96px;height:96px;flex:none}
+:is(#_,html) .pq4.pq4 button{grid-template-columns:44px minmax(0,1fr);gap:8px;padding:5px 7px}
+:is(#_,html) .pq4.pq4 img.dh4{width:44px;height:44px}
+}
+/* the plants breathe a little while their section is on the screen */
+@media(prefers-reduced-motion:no-preference){
+:is(#_,html) .tzv .p7{animation:tzs 8s ease-in-out infinite alternate}
+:is(#_,html) .tzv .p7.r{animation-duration:10s;animation-direction:alternate-reverse}
+:is(#_,html) .tzv .pa7 i{transform-origin:50% 100%;animation:tzs 9s ease-in-out infinite alternate}
+}
+@keyframes tzs{from{rotate:-1.1deg}to{rotate:1.3deg}}
+@media(max-width:760px){
+:is(#_,html) .dh.dh .pc .st.gr.gr.gr{padding-top:42px}
+:is(#_,html) .dh.d-tea .gb>.bo.bo{height:calc(var(--h)*.86)}
+}
+:is(#_,html) .st7.st7 li:has(+li img[src$="sun.svg"]):nth-child(3) img[src$="rub.svg"]{transform:scaleX(-1)}
+:is(#_,html) .mn .ct.ct img.mi6{width:28px;height:28px}
+:is(#_,html) .mn .ct.ct a[href^="tel"]{gap:8px;padding-inline:10px;font-size:15.5px;white-space:nowrap}
+:is(#_,html).tzn main :is(.am,.wr h3):after{display:none}
+@media(min-width:1181px){:is(#_,html).tzn .rk.r6 li>h2{padding-top:calc(var(--fh) + 14px)}}

@@ -22,10 +22,13 @@ const tick=f=>{let q=0;const g=()=>{if(!q)q=requestAnimationFrame(()=>{q=0;f()})
  R.addEventListener('click',e=>{if(Math.abs(mv)>5){e.preventDefault();e.stopPropagation();mv=0}},true);R.addEventListener('dragstart',e=>e.preventDefault())}}
 
 /* the roll stays in the middle of the screen, the latex grows above it */
-{const b=$('.c6-body');if(b){const L=$$('.c6-st li'),G=$$('.c6-rg img',b),TS=JSON.parse(b.dataset.t),a=.522,z=.944,t0=TS[0],t1=TS[TS.length-1];let last=-1;const Y=v=>(v*100).toFixed(3)+'%';
+{const b=$('.c6-body');if(b){const L=$$('.c6-st li'),G=$$('.c6-rg img',b),TS=JSON.parse(b.dataset.t),a=.522,z=.944,t0=TS[0],t1=TS[TS.length-1];let last=-1,cy=-1,rf=0,lt=0;const BX=[[0.9875,0.6714,0.5,0.5],[0.9375,0.6179,0.5,0.5],[0.885,0.5679,0.5,0.5],[0.8325,0.5143,0.5,0.5],[0.79,0.4714,0.5,0.5],[0.745,0.4286,0.5,0.5],[0.7025,0.3857,0.5,0.5],[0.66,0.3429,0.5,0.5],[0.625,0.3107,0.5,0.5],[0.5925,0.2786,0.5,0.5]];const Y=v=>(v*100).toFixed(3)+'%';
  const f=()=>{const r=b.getBoundingClientRect();if(!r.height||r.top>innerHeight*1.5||r.bottom<-innerHeight*.5&&last>=0&&last===G.length-1)return;
-  const y=still?z:cl((innerHeight*.74-r.top)/r.height,a,z),k=(z-y)/(z-a),t=Math.sqrt(t1*t1+k*(t0*t0-t1*t1));let n=0;TS.forEach((v,i)=>{if(Math.abs(v-t)<Math.abs(TS[n]-t))n=i});
-  b.style.setProperty('--ry',(y*100).toFixed(3)+'%');{let q='0 0,100% 0,100% '+Y(y);for(let i=0;i<=10;i++){const g=Math.PI*i/10;q+=','+(50+26.4*Math.cos(g)).toFixed(2)+'% '+Y(y+.0367*Math.sin(g))}b.style.setProperty('--cut','polygon('+q+',0 '+Y(y)+')')}L.forEach((l,i)=>i>1&&l.classList.toggle('wait',!still&&y<[0,0,.76,.925][i]));if(n!==last){G.forEach((g,i)=>g.classList.toggle('on',i===n));last=n}};tick(f)}}
+  const g=still?z:cl((innerHeight*.74-r.top)/r.height,a,z);if(cy<0||still)cy=g;if(!rf&&Math.abs(g-cy)>.0004){lt=performance.now();rf=requestAnimationFrame(go)}show(cy)};
+ const go=n=>{rf=0;const r=b.getBoundingClientRect(),g=cl((innerHeight*.74-r.top)/r.height,a,z),d=Math.min(n-lt,60)/1000;lt=n;cy+=(g-cy)*(1-Math.exp(-d*6.5));if(Math.abs(g-cy)<.0004)cy=g;show(cy);if(cy!==g)rf=requestAnimationFrame(go)};
+ const show=y=>{const k=(z-y)/(z-a),t=Math.sqrt(t1*t1+k*(t0*t0-t1*t1));let n=0;while(n<TS.length-2&&t<TS[n+1])n++;const m=cl((TS[n]-t)/(TS[n]-TS[n+1]),0,1),e=m*m*(3-2*m);
+  b.style.setProperty('--ry',(y*100).toFixed(3)+'%');{let q='0 0,100% 0,100% '+Y(y);for(let i=0;i<=10;i++){const g=Math.PI*i/10;q+=','+(50+26.4*Math.cos(g)).toFixed(2)+'% '+Y(y+.0367*Math.sin(g))}b.style.setProperty('--cut','polygon('+q+',0 '+Y(y)+')')}L.forEach((l,i)=>i>1&&l.classList.toggle('wait',!still&&y<[0,0,.76,.925][i]));
+  const K=BX[n],Q=BX[n+1],mix=j=>K[j]+(Q[j]-K[j])*m,bw=mix(0),bh=mix(1),bx=mix(2),by=mix(3);G.forEach((x,i)=>{const o=i===n?1:i===n+1?e:0,B=BX[i];if(o>0)x.style.transform=`translate(${((bx-.5-(B[2]-.5)*bw/B[0])*100).toFixed(3)}%,${((by-.5-(B[3]-.5)*bh/B[1])*100).toFixed(3)}%) scale(${(bw/B[0]).toFixed(4)},${(bh/B[1]).toFixed(4)})`;x.style.opacity=i===n?(e>.98?0:e<.6?1:(1-e)/.4):o;x.style.visibility=o>0?'visible':'hidden'});last=n};tick(f)}}
 
 /* which one */
 {const g=$('.c6-g');if(g){const B=$$('button',g),a=$('.c6-go .n-go'),f=()=>{const n=B.filter(b=>b.getAttribute('aria-pressed')==='true').map(b=>b.dataset.n),all=!n.length||n.length===6,l=n.length>1?n.slice(0,-1).join(', ')+' и '+n[n.length-1]:n[0];

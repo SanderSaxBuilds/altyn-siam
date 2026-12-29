@@ -1,0 +1,19 @@
+/* round 9, Форте: the page of the version before. The pack is closed first, the plants stand on their own paper */
+.y-tbl.r6m-f.f9{background:#2A0F04 linear-gradient(160deg,#1A0803,#5C260A 46%,#1A0803)}
+.r6m-f.f9 .y-back h2{color:#9C171C}
+.r6m-f.f9 .r6m-sw button{background:rgba(28,10,2,.5)}.r6m-f.f9 .r6m-sw button[aria-pressed=true]{background:#F6D070;color:#3A1604}
+.pg .f9 .r6m-kurs p{text-shadow:0 1px 10px rgba(22,8,2,.9)}.f9 .r6m-ten span{text-shadow:0 1px 8px #1A0803}
+@media(max-width:899px){.f9 .r6m-kurs{padding-top:56px}}
+@media(min-width:900px){.y-tbl.r6m-f.f9 .y-net{grid-template-areas:"j l k" "z fr u" ". b ." ". f ."}.f9 .r6m-kt,.f9 .r6m-ten{align-self:center}}
+/* the paper has the colour of the old engravings, so the drawings lie straight on it */
+.y-tbl.f9-pl{background:#FCE8C6;color:var(--br);padding-block:clamp(56px,7vw,112px)}
+.y-tbl.f9-pl::before{content:none!important}
+.f9-pl>.w{padding-inline:0}
+.pg .f9-pl h2{font-size:clamp(40px,5vw,76px);line-height:1.02;color:var(--nv);max-width:9em}
+.y-tbl.f9-pl .r6m-ul{list-style:none;margin:clamp(30px,4vw,60px) 0 0;padding:0;display:grid;gap:34px}
+.y-tbl.f9-pl .r6m-d h3{color:#9C171C}
+.f9-pl .r6m-ph{overflow:hidden}
+.f9-why{margin-top:clamp(38px,5vw,76px);padding-top:26px;border-top:1.5px solid rgba(63,34,4,.28)}
+.y-tbl .f9-why h3{font-size:clamp(28px,2.7vw,42px);line-height:1.06;color:var(--nv)}.y-tbl .f9-why p{margin-top:12px;font-weight:500;max-width:36em}
+@media(min-width:900px){.y-tbl.f9-pl .r6m-ul{grid-template-columns:repeat(3,1fr);gap:56px clamp(28px,3.4vw,60px);align-items:start}.f9-why{display:grid;grid-template-columns:1fr 2fr;gap:40px;align-items:baseline}.y-tbl .f9-why p{margin:0;font-size:22px}}
+.f8-reg{margin:0 0 22px!important;font-size:17px;line-height:1.45}.f8-reg a{font-weight:600;white-space:nowrap}

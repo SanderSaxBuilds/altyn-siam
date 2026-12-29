@@ -1,0 +1,3 @@
+/* round 9, резина: every body stands on its own film, films run only while the squares are on screen */
+(()=>{const V=[...document.querySelectorAll('.c9 video[data-q]')];if(!V.length||matchMedia('(prefers-reduced-motion:reduce)').matches)return;const ph=matchMedia('(max-width:740px)').matches;
+const o=new IntersectionObserver(E=>E.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src)v.src=v.dataset.q+(ph?'-m.mp4':'.mp4');v.dataset.on='1';const p=v.play();p&&p.catch(()=>addEventListener('touchstart',()=>v.dataset.on&&v.play().catch(()=>{}),{once:true,passive:true}))}else{v.dataset.on='';if(v.src)v.pause()}}),{rootMargin:'140px 0px'});V.forEach(v=>o.observe(v))})();

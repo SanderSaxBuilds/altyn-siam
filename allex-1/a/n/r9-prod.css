@@ -1,0 +1,36 @@
+/* round 9: Prostate Complex, Секрет, резина */
+/* the gland and its vessels, drawn, instead of the waterfall */
+.p8-top{background:#0A2A1C}.p9-v.p9-v{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;z-index:-1;background:#0A2A1C!important;-webkit-mask:none!important;mask:none!important}
+.p9-v canvas{position:absolute;inset:0;width:100%;height:100%}
+.p8-top .p9-v.p9-v::before{display:none!important}.p8-top .p9-v.p9-v::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(rgba(8,34,23,.88),rgba(8,34,23,.55) 19%,rgba(8,34,23,0) 27% 78%,#0E3A29 97%)!important}
+.p8-pk .rf{display:none!important}
+@media(max-width:739px){.p8-pk{bottom:7%!important;width:min(76vw,42svh,470px)!important}.p8-top::after{height:5%!important}}
+@media(min-width:740px){.p8-top .p9-v.p9-v::after{background:linear-gradient(90deg,rgba(8,34,23,.82) 12%,rgba(8,34,23,.30) 48%,rgba(8,34,23,0) 62%),linear-gradient(transparent 80%,#0E3A29)!important}.p8-pk{bottom:8%!important}}
+.p8-s::after{background:linear-gradient(90deg,rgba(18,8,2,.74),rgba(18,8,2,.10) 74%)!important}
+/* Секрет: the signs of the home page at the speed of light */
+.r5b-s .bg-v[data-warp]{background:radial-gradient(90% 60% at 50% 47%,#8E1C2E 0,#5A0F1F 44%,#2A050D 100%)}.bg-v[data-warp] canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.r5b-s .s-film .bg-v[data-warp]::after{background:linear-gradient(rgba(48,6,15,.86),rgba(48,6,15,.62) 17%,rgba(30,4,10,0) 27% 60%,rgba(26,2,7,.74) 84%,#1a0207)!important}
+/* резина */
+.r9-rl{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+@media(max-width:739px){.c6-deck{height:clamp(590px,calc(100svh - var(--top,58px) - 14px),800px)!important}.c6-top{padding-top:28px!important}.c6-tabs{margin-top:16px!important}.c6-n{top:148px!important;font-size:min(40vw,19svh)!important}.c6-o{top:50.5%!important;width:min(94vw,45svh,440px)!important}.c6-t{bottom:18px!important}.c6-t p{margin:6px 0 12px!important}}
+@media(min-width:740px){.c6-top{padding-top:40px!important}}
+.c6-rg img{transition:none;will-change:opacity}.c6-rg,.c6-sh{will-change:transform}
+/* six squares, each with its own film in the colour of the model */
+.c6-pick.c9{padding:70px 0 60px;background:#120205}
+.c9 .c6-g{gap:4px}
+.c9 .c6-g button{aspect-ratio:1/1.12;background:#120205}
+.c9 .c6-g button::before,.c9 .c6-g button::after{display:none!important}
+.c9 .c6-g video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1;filter:brightness(1.02) contrast(1.05);transition:filter .4s}
+.c9 .c6-g img{left:6%;top:2%;width:88%;height:84%;filter:drop-shadow(0 3px 3px rgba(0,0,0,.65)) drop-shadow(0 20px 18px rgba(0,0,0,.62))}
+.c9 .c6-g b,.c9 .c6-g [data-n=X3][aria-pressed=true] b{left:12px;top:auto;bottom:12px;font-size:25px;line-height:1;color:#fff;padding:9px 13px 8px;background:rgba(10,2,4,.62);border-radius:6px;transition:background .25s,color .25s}
+.c9 .c6-g [aria-pressed=true] video{filter:brightness(1.25) contrast(1.05)}
+.c9 .c6-g button[aria-pressed=true]{box-shadow:inset 0 0 0 4px #F6D070}
+.c9 .c6-g [aria-pressed=true] b,.c9 .c6-g [data-n=X3][aria-pressed=true] b{background:#F6D070;color:#2a0409}
+.c9 .c6-g [aria-pressed=true] img{transform:scale(1.12) rotate(-5deg)}
+@media(min-width:740px){.c6-pick.c9{padding:110px 0 100px}.c9 .c6-g{width:min(1320px,100% - 60px);margin-inline:auto;grid-template-columns:repeat(3,1fr);gap:8px}.c9 .c6-g button{aspect-ratio:1/.86}.c9 .c6-g img{left:12%;width:76%;top:2%;height:86%}.c9 .c6-g b,.c9 .c6-g [data-n=X3][aria-pressed=true] b{font-size:32px;left:18px;bottom:18px}}
+/* IMPEGRA: the sun is up and stays up, its disc stands inside a capsule */
+.r5i .i-film video{transform-origin:52% 51%!important}
+@media(max-width:739px){.r5i .i-film video{transform:translate(24vw,-38vw) scale(1.55)!important}}
+@media(min-width:740px){.r5i .i-film video{transform:translate(0,-9vw) scale(1.25)!important}}
+/* Secret: the light streaks melt into the page, no seam at the bottom */
+[data-warp] canvas,canvas.r9-warp{-webkit-mask-image:linear-gradient(#000 72%,transparent 98%);mask-image:linear-gradient(#000 72%,transparent 98%)}

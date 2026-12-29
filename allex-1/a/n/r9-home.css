@@ -33,3 +33,6 @@
 .r5-fan.r5-fan{height:570px}
 @media(max-width:899px){.r5-fan.r5-fan{height:88vw;margin-top:4px}.r5-fan button{width:min(41%,270px);top:46%}}
 @media(prefers-reduced-motion:reduce){.r5-six>li>a::before{animation:none!important}}
+
+/* the four tiles: the still picture stands under the film until it plays */
+.on-b.r5-f:nth-child(1){background:#120709 url(r9-t-fire-m.webp) 50% 50%/cover!important}.on-b.r5-f:nth-child(2){background:#120709 url(r9-t-romance-m.webp) 50% 50%/cover!important}.on-b.r5-f:nth-child(3){background:#120709 url(r9-t-base-m.webp) 50% 50%/cover!important}.on-b.r5-f:nth-child(4){background:#120709 url(r9-t-even-m.webp) 50% 50%/cover!important}.on-b.r5-f video{transition:transform .7s cubic-bezier(.2,.8,.2,1),opacity .35s}

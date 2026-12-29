@@ -6,7 +6,7 @@
 .r6-r.r6-r{font:600 .36em/0 On,system-ui,sans-serif;vertical-align:baseline;position:relative;top:-1.18em;margin-left:.14em;letter-spacing:0;color:inherit;opacity:.82}
 .r6-r.r6-t{font-size:.33em;top:-1.35em}
 /* ---- phone: the packs and their words stand closer */
-@media(max-width:640px){.r6-im.n-sh .pk{height:81vw}.n-sh .n-tx.n-tx{padding-bottom:58px}}
+@media(max-width:640px){.n-sh .n-tx.n-tx{padding-bottom:58px}}
 /* ---- the diamond sits in the middle of the crown */
 .co .r6-cw::before{left:calc(0px - var(--l))}.co .r6-cw::after{left:calc(-4.5px - var(--l))}.co .up.r6-cw::after{bottom:-4.5px}
 /* ---- Где купить: the lines of light stand still */
@@ -82,22 +82,8 @@ h3 .r6-ov.r6-ov,.r5-p .r6-ov.r6-ov,.r6-pn .r6-ov.r6-ov{font-size:.74em;margin-bo
 /* one page papers: own class for the viewer bar */
 .svz.o1 #svl,.svz.o1 #svr,.svz.o1 #svn,.svz.o1 i:not(.fw){display:none}
 /* ---- IMPEGRA stands on a floor of its own: the light, the shade and the reflection are in the picture */
-.r6-im.n-sh .pk img{filter:none}
-@media(max-width:640px){.r6-im.n-sh .pk img{max-width:100%}}
-@media(min-width:900px){.r6-im.n-sh .pk{width:min(48vw,700px)}}
-@media(max-width:640px){.r6-im.r6-im.n-sh .pk{height:73vw}}
 /* ---- the pair in the fire: the new packs in their true sizes to each other, whole and in the middle */
-.ds.ds.ds{--sh:calc(var(--hh)*-.23)!important}
-.ds.ds.ds:has(.d1>:not([hidden])>.ht-impegra){--sh:calc(var(--hh)*.09)!important}
-.ds.ds .d1 .ht-impegra.ht-impegra{height:calc(var(--hh)*.6)!important}
-@media(max-width:599px){.ds.ds.ds:has(.d1>:not([hidden])>.ht-impegra){--hh:min(172px,43vw)!important}.ds.ds.ds:not(:has(.d1>:not([hidden])>.ht-impegra)){--hh:min(230px,58vw)!important}}
 /* the other three tiles stay readable, the gold line marks the chosen one */
 .r5-f.r5-f[aria-pressed=false] video{filter:brightness(.86) saturate(.95)}
 @media(hover:hover){.r5-f.r5-f[aria-pressed=false]:hover video{filter:none}}
-.ds.ds .d1 .ht-impegra.ht-impegra{rotate:none!important;margin-right:0!important}
-.ds.ds.ds:has(.d1>:not([hidden])>.ht-impegra){--sh:calc(var(--hh)*.075)!important}
-@media(max-width:599px){.ds.ds.ds:has(.d1>:not([hidden])>.ht-impegra){--hh:min(162px,41vw)!important}}
-@media(max-width:640px){.r6-im.r6-im.n-sh .pk{padding-top:28px}}
-.ds.ds .d1 .ht-impegra.ht-impegra{margin-top:calc(var(--hh)*.39)!important}
-@media(min-width:900px){.ds.ds.ds:has(.d1>:not([hidden])>.ht-impegra){--sh:calc(var(--hh)*.12)!important}}
 @media(max-width:640px){.on-b.r5-f:nth-child(2) span{width:min-content}}

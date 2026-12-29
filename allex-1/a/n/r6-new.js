@@ -46,7 +46,7 @@ $$('.t6').forEach(d=>{const A=$$('article',d),S=$('.t6-s',d);let i=0,from=null;c
  $('.t6-nx',d).onclick=()=>show(i+1);$('.t6-cl',d).onclick=()=>d.close();d.addEventListener('click',e=>{if(e.target===d)d.close()});d.addEventListener('close',()=>{document.documentElement.style.overflow='';from&&from.focus({preventScroll:true})})});
 
 /* one tap root goes from the box straight down to the tablet, a branch leaves it for every plant */
-{const E=$('.p6-earth'),box=$('.p-day figure');if(E&&box){const NS='http://www.w3.org/2000/svg';let g=null,w0=0,went=still;
+{const E=$('.p6-earth'),box=$('.p8-pk');if(E&&box){const NS='http://www.w3.org/2000/svg';let g=null,w0=0,went=still;
  const build=()=>{const R=E.getBoundingClientRect(),W=R.width,H=R.height;if(g&&Math.abs(W-w0)<2&&Math.abs(H-g.H)<4)return;w0=W;if(g)g.s.remove();
  const s=document.createElementNS(NS,'svg');s.setAttribute('viewBox','0 0 '+W+' '+H);s.setAttribute('class','p6-rt'+(went?' go':''));s.setAttribute('aria-hidden','true');g={s,H};
  let sd=29;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647,wide=W>=740,k=wide?Math.min(1.8,W/860):1,b=box.getBoundingClientRect(),x0=b.left-R.left+b.width*.5,T=$('.p-tab',E).getBoundingClientRect(),tx=T.left-R.left+T.width*.5,ty=T.top-R.top+T.height*.10;

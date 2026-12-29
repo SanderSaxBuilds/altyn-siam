@@ -5,9 +5,9 @@ const PV='precision highp float;attribute vec2 p;varying vec2 u;void main(){u=p*
 const PF='precision highp float;varying vec2 u;uniform sampler2D T;uniform vec2 S,O;void main(){gl_FragColor=vec4(texture2D(T,O+u*S).rgb*.92,1.);}';
 /* a: x y on the plate, side, half width · b: distance from the root, length of this root's longest branch, root phase, normal angle */
 const VV=`precision highp float;attribute vec4 a,b;uniform vec2 S,O,D;uniform float t,h,z,q;varying float s,k,w,n,e,g;varying vec2 c;
-void main(){float R=1.2*(b.y+60.),m0=q>0.?0.:sin(t*.40);
+void main(){float R=1.2*(b.y+60.),m0=q>0.?0.:sin(t*.75);
 s=b.x;e=R-s;float tp=clamp(e/70.,0.,1.);k=a.z;w=a.w*pow(tp,.55)*(1.+.06*sin(s*.05));
-vec2 v=D*.5+(a.xy-D*.5)*(1.034+.034*m0);float m=smoothstep(8.,190.,s);
+vec2 v=D*.5+(a.xy-D*.5)*(1.062+.058*m0);float m=smoothstep(8.,190.,s);
 n=sin(b.w)*a.z;float hw=w+h*(6.+w*1.6);v+=vec2(cos(b.w),sin(b.w))*a.z*(tp>0.?hw+.6:0.);g=(R/(b.y+60.));c=v/D;
 vec2 r=(c-O)/S;gl_Position=vec4(r.x*2.-1.,1.-r.y*2.,0.,1.);}`;
 const VF=`precision highp float;varying float s,k,w,n,e,g;varying vec2 c;uniform sampler2D M;uniform float t,h,z,hm;

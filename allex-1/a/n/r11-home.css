@@ -1,0 +1,12 @@
+/* round 11, home */
+/* Форте: filings in the field of the pack */
+.n-sh .n-w.n-w[data-k=r9f]{background:radial-gradient(75% 52% at 50% 45%,#20235C,#11133A 55%,#0A0B22)}
+.n-sh .n-w.n-w[data-k=r9f]::after{background:linear-gradient(#0B0908,rgba(11,9,8,0) 13% 60%,rgba(11,9,8,.72) 82%,#0B0908 97%)}
+@media(min-width:741px){.n-sh .n-w.n-w[data-k=r9f]{background:radial-gradient(48% 70% at 29% 50%,#20235C,#11133A 60%,#0A0B22)}.n-sh .n-w.n-w[data-k=r9f]::after{background:linear-gradient(#0B0908,rgba(11,9,8,0) 12% 84%,#0B0908 99%),linear-gradient(90deg,rgba(11,9,8,0) 44%,rgba(11,9,8,.84) 66%)}}
+/* papers: the threads are the warp of the carpet below, faint behind the words, gathering strength where the weaving starts */
+.n-mk .n-ln.n-ln{-webkit-mask:linear-gradient(transparent,rgba(0,0,0,.42) 9%,rgba(0,0,0,.34) 44%,#000 66%);mask:linear-gradient(transparent,rgba(0,0,0,.42) 9%,rgba(0,0,0,.34) 44%,#000 66%)}
+.n-mk .n-ln::before{opacity:1;background:repeating-linear-gradient(90deg,rgba(236,188,96,.26) 0 1px,transparent 1px 26px)}
+.n-mk .n-ln::after{opacity:1;background:repeating-linear-gradient(90deg,rgba(198,58,58,.34) 0 1px,transparent 1px 27.4px)}
+.n-mk .n-ln i{display:none}
+/* tiles: the colour of the pack */
+.on-b.r5-f.r5-f:nth-child(1){background:#070A26 url(t11-fire-m.webp) 50% 50%/cover!important}.on-b.r5-f.r5-f:nth-child(2){background:#1B0309 url(t11-romance-m.webp) 50% 50%/cover!important}.on-b.r5-f.r5-f:nth-child(3){background:#03130D url(t11-base-m.webp) 50% 50%/cover!important}.on-b.r5-f.r5-f:nth-child(4){background:#0E0418 url(t11-even-m.webp) 50% 50%/cover!important}

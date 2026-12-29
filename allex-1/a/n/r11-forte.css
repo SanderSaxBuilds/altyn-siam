@@ -1,0 +1,9 @@
+/* round 11, Форте: ginkgo leaves pressed into paper the green of the capsule. One picture, nothing is redrawn */
+.y-tbl.r6m-f.f9{background:#06261C}
+.r11-g{position:absolute;inset:0;z-index:-2;overflow:hidden;pointer-events:none;background:linear-gradient(rgba(3,18,13,.34),rgba(3,18,13,.10) 30%,rgba(3,18,13,.42)),url(r11-leaf-m.webp) 50% 0/620px}
+@media(min-width:740px){.r11-g{background:linear-gradient(rgba(3,18,13,.34),rgba(3,18,13,.10) 30%,rgba(3,18,13,.42)),url(r11-leaf.webp) 50% 0/1050px}}
+.r6m-f.f9.f9 .r6m-sw button{background:rgba(3,22,16,.82)}.r6m-f.f9.f9 .r6m-sw button[aria-pressed=true]{background:#F6D070;color:#0A2C20}
+.r6m-f.f9 .r6m-kurs{position:relative}
+.r6m-f.f9 .r6m-kurs::before{pointer-events:none;content:"";position:absolute;z-index:-1;inset:0 -30vw -60px;background:linear-gradient(rgba(3,20,14,0),rgba(3,20,14,.70) 26% 88%,rgba(3,20,14,0))}
+.f9 .r10-m small{color:#DCE9DC}
+@media(min-width:900px){.r6m-f.f9 .r6m-kurs{position:static}.r6m-f.f9 .r6m-kurs::before{display:none}}

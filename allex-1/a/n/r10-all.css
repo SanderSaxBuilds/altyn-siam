@@ -1,0 +1,5 @@
+/* round 10, 29.12.2026: the top bar with the menu stays with the reader on every page, the bar of the sections steps in when he scrolls back up */
+.prod .top.top,.prod.hup .top.top{position:sticky;top:0;z-index:40;animation:none}
+.prod .pb-bar.pb-bar{top:calc(var(--top) - var(--sub) - 6px);transition:top .26s cubic-bezier(.2,.8,.2,1)}.prod.hup .pb-bar.pb-bar{top:var(--top)}
+/* menu: the ornament stands away from the buttons */
+.menu .mw::after{margin-top:auto}.menu .mw>:last-child{margin-bottom:38px!important}

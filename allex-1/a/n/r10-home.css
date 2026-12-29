@@ -1,0 +1,35 @@
+/* round 10, home */
+/* first screen: more air */
+@media(max-width:599px){.r5-top .hw{margin-top:24px}.r5-top .hb{padding-top:14px}.r5-top .bs{margin-top:26px}.r5-top .r5-row{padding-top:38px}.r5-top .r5-p img{margin-bottom:15px}.r5-top.r5-top{padding-bottom:78px}}
+@media(min-width:600px){.r5-top .hw{margin-top:clamp(14px,2vw,30px)}}
+/* Impegra: the words step away from the pack */
+@media(max-width:640px){.n-sh:has([data-k=i]) .n-tx.n-tx{padding-top:42px}.n-sh:has([data-k=i]) .r5-s.r5-s{margin-top:12px}.n-sh:has([data-k=i]) .bd{margin-top:16px}}
+/* Форте: the cut of an old tree with fire in its heart */
+.n-sh .n-w.n-w[data-k=r9f]::after{background:linear-gradient(#0B0908,rgba(11,9,8,0) 13% 58%,rgba(11,9,8,.70) 80%,#0B0908 97%)}
+@media(min-width:741px){.n-sh .n-w.n-w[data-k=r9f]::after{background:linear-gradient(#0B0908,rgba(11,9,8,0) 12% 84%,#0B0908 99%),linear-gradient(90deg,rgba(11,9,8,0) 44%,rgba(11,9,8,.84) 66%)}}
+@media(max-width:640px){.n-sh:has([data-k=r9f]) .pk{height:104vw;padding-bottom:9vw}.n-w[data-k=r9f]{height:128vw!important}.n-sh:has([data-k=r9f]) .n-tx.n-tx{padding-top:26px}}
+/* papers: the little carpet lies under the documents, the threads run down behind the words and move with the page */
+.n-mk.n-mk{position:relative;overflow:hidden;background:#3A0911}
+.n-mk .n-ln{opacity:1;transition:none}
+.n-mk .n-ln::before,.n-mk .n-ln::after{inset:0 -60px}
+.n-mk .n-ln::before{background:repeating-linear-gradient(90deg,rgba(236,188,96,.34) 0 1px,transparent 1px 13px);transform:translateX(var(--lx,0))}
+.n-mk .n-ln::after{background:repeating-linear-gradient(90deg,rgba(214,70,62,.46) 0 1.5px,transparent 1.5px 13.8px);transform:translateX(calc(var(--lx,0px)*-1))}
+.n-mk .n-ln i{position:absolute;inset:0 -60px;background:repeating-linear-gradient(90deg,rgba(255,226,160,.20) 0 2px,transparent 2px 41px);transform:translateX(calc(var(--lx,0px)*1.6))}
+.n-mk .w{position:relative;z-index:1}
+.r5-fan.r5-fan{isolation:isolate}
+.r10-rug{position:absolute;z-index:0;left:50%;top:50%;width:min(100%,620px);height:88%;transform:translate(-50%,-50%);overflow:hidden;background:#4A0D16;box-shadow:0 26px 40px -14px rgba(10,0,2,.75),0 0 0 1px rgba(236,188,96,.4)}
+.r10-rug::before,.r10-rug::after{content:"";position:absolute;z-index:2;left:0;right:0;height:26px;background:url(rug-home.webp) 50% 50%/auto 100% repeat-x}.r10-rug::before{top:0}.r10-rug::after{bottom:0}
+.r5-fan button{z-index:1}
+@media(max-width:899px){.r5-fan.r5-fan{height:104vw;margin-top:34px}.r10-rug{width:calc(100% + 8px);height:100%}.r5-fan button{top:47%}}
+/* tiles */
+.on-b.r5-f{background-blend-mode:normal!important}
+.on-b.r5-f:nth-child(1){background:#120709 url(t10-fire-m.webp) 50% 50%/cover!important}.on-b.r5-f:nth-child(2){background:#120709 url(t10-romance-m.webp) 50% 50%/cover!important}.on-b.r5-f:nth-child(3){background:#120709 url(t10-base-m.webp) 50% 50%/cover!important}.on-b.r5-f:nth-child(4){background:#120709 url(t10-even-m.webp) 50% 50%/cover!important}
+.on-b.r5-f.r5-f video,.on-b.r5-f[aria-pressed=false] video{filter:none}
+/* the blow: the packs ran into each other and lean where they stopped */
+.ds .mir{display:none}
+.ds .d1 img{transform:translate(9px,3px) rotate(9deg)}.ds .d2 img{transform:translate(-11px,-4px) rotate(-10deg)}
+.ds .d1,.ds .d2{z-index:2}.ds::after{content:"";position:absolute;z-index:1;left:50%;top:calc((var(--xh) + var(--hh))/2 - 6px);width:min(330px,84%);height:34px;transform:translateX(-50%);background:radial-gradient(50% 50%,rgba(0,0,0,.9),rgba(0,0,0,.5) 50%,transparent)}
+.n-sh:has([data-k=i]) .r5-si{white-space:nowrap}@media(max-width:640px){.n-sh:has([data-k=i]) .r5-si.r5-si.r5-si{font-size:min(28px,7.05vw)!important}}
+.n-mk .n-ln::before{opacity:.8}.n-mk .n-ln::after{opacity:.82}
+.r10-rug{top:0;transform:translate(-50%,0);height:calc(100% - 64px)}.r5-fan .r5-cap{bottom:2px}
+@media(max-width:899px){.r5-fan.r5-fan{height:calc(100vw + 64px)}.r10-rug{height:100vw}.r5-fan button{top:calc(50vw + 2px)}}

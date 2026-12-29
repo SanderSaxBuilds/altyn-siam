@@ -1,0 +1,53 @@
+/* round 10, Форте. The box lies open on the dark blue of its own label, engraved like a banknote. Nothing here is redrawn while scrolling */
+.y-tbl.r6m-f.f9{background:linear-gradient(#0B0D30,#141849 22%,#10133C 58%,#080A26)}
+.r10-g{position:absolute;inset:0;z-index:-2;overflow:hidden;pointer-events:none}
+.r10-g i{position:absolute;left:50%;width:min(178vw,1250px);aspect-ratio:1;margin-left:calc(min(178vw,1250px)/-2);background:url(r10-ros.webp) 50% 50%/100%;opacity:.5;animation:r10-tn 240s linear infinite;will-change:transform}
+.r10-g i:nth-child(1){top:-26vw}.r10-g i:nth-child(2){top:44%;opacity:.36;animation-direction:reverse}.r10-g i:nth-child(3){top:78%;opacity:.42}
+@keyframes r10-tn{to{transform:rotate(360deg)}}
+.y-tbl.r6m-f.f9 .r6m-kurs p{text-shadow:none}
+.r6m-f.f9 .r6m-sw button{background:rgba(8,10,38,.6)}.r6m-f.f9 .r6m-sw button[aria-pressed=true]{background:#F6D070;color:#1B1F5E}
+/* the month: three packs or six, ten capsules under each */
+.r10-m{list-style:none;margin:34px 0 0;padding:0;display:flex;align-items:flex-end;justify-content:center}
+.r10-m li{flex:1 1 0;min-width:0;display:grid;justify-items:center;transition:flex-grow .7s cubic-bezier(.3,.85,.25,1),opacity .45s}
+.r10-m .bx{display:block;width:100%;max-width:150px;filter:drop-shadow(0 14px 10px rgba(2,3,20,.7));padding:0 5%}
+.r10-m .bx img{display:block;width:100%;height:auto}
+.r10-m .cp{display:grid;grid-template-columns:repeat(5,1fr);gap:5px 4px;width:72%;max-width:104px;margin-top:18px}
+.r10-m .cp i{aspect-ratio:398/1093;background:url(../p/forte_capsule_code-420.webp) 50%/100% 100%}
+.r10-m b{margin-top:11px;font:400 clamp(17px,4.9vw,23px)/1 PA,Georgia,serif;color:#F6D070;white-space:nowrap}
+.r10-m small{margin-top:5px;font-size:14px;color:#D9DBF2}
+.r10-m li:nth-child(n+4){flex-grow:.0001;opacity:0;overflow:hidden;height:0}
+[data-n="2"] .r10-m li:nth-child(n+4){flex-grow:1;opacity:1;height:auto;overflow:visible}
+[data-n="2"] .r10-m .cp{width:86%;gap:4px 2px}[data-n="2"] .r10-m b{font-size:clamp(14px,3.9vw,21px)}
+@media(max-width:899px){.r10-m{order:10;margin-inline:-2px}}
+@media(min-width:900px){.r10-m{grid-area:u;align-self:center;margin:0;padding-left:clamp(24px,2.6vw,48px)}[data-n="2"] .r10-m{flex-wrap:wrap;gap:22px 0}[data-n="2"] .r10-m li{flex:0 0 33.3%}[data-n="2"] .r10-m .bx{max-width:104px}}
+/* age is no obstacle: rings of an old tree, alive inside */
+.r10-age{position:relative;overflow:hidden;isolation:isolate;background:#0B0706;color:#FFF3DC;display:grid}
+.r10-age canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.r10-age::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(11,7,6,.75),rgba(11,7,6,0) 9% 48%,rgba(11,7,6,.82) 74%,#0B0706 96%)}
+.r10-age figure{margin:0;display:grid;place-items:center;padding:14vw 0 4vw}.r10-age figure img{width:45vw;height:auto;transform:rotate(7deg);filter:drop-shadow(0 22px 18px rgba(0,0,0,.65))}
+.r10-age .q-in{padding:4vw var(--pad) 58px}.pg .r10-age h2{font-size:clamp(40px,10.6vw,92px);line-height:1.02;color:#FFF3DC;text-wrap:balance}
+.pg .r10-age p{margin-top:16px;font-size:clamp(19px,1.6vw,25px);line-height:1.4;max-width:26ch}
+.r10-go{display:inline-flex;align-items:center;min-height:56px;margin-top:26px;padding:0 26px;border-radius:12px;background:#F6C04A;color:#2A0D02;font-weight:600;font-size:18px;text-decoration:none}
+@media(min-width:740px){.r10-age{grid-template-columns:54fr 46fr;align-items:center;min-height:720px}.r10-age::before{background:linear-gradient(#0B0706,rgba(11,7,6,0) 12% 88%,#0B0706),linear-gradient(90deg,rgba(11,7,6,0) 40%,rgba(11,7,6,.86) 62%)}.r10-age figure{padding:0}.r10-age figure img{width:min(23vw,330px)}}
+/* the second page: Форте on film */
+.f10-v video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.f10-h{position:relative;isolation:isolate;overflow:hidden;height:calc(100svh - var(--top) - var(--sub));min-height:430px;max-height:940px;background:#070302;color:#FFF3DC;display:grid;grid-template-rows:auto 1fr auto;-webkit-user-select:none;user-select:none}
+.f10-h video{transform:scale(calc(1.02 + var(--h,0)*.5));transform-origin:50% 60%;filter:brightness(calc(.82 + var(--h,0)*.75)) saturate(calc(1 + var(--h,0)*.25))}
+.f10-h::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(7,3,2,.78),rgba(7,3,2,0) 34% 62%,rgba(7,3,2,.86) 92%)}
+.f10-h .f10-w{padding:clamp(22px,5vh,56px) var(--pad) 0}.pg .f10-h h1{font:400 clamp(64px,18vw,150px)/.9 PA,Georgia,serif;color:#FFD25E}.pg .f10-h .f10-w p{margin:10px 0 0;font:400 clamp(27px,7vw,46px)/1.08 PA,Georgia,serif;max-width:12em}
+.f10-h figure{margin:0;min-height:0;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:end center}.f10-h figure img{height:min(100%,56vh);width:auto;max-width:86vw;object-fit:contain;object-position:50% 100%;transform:scale(calc(1 + var(--h,0)*.07));filter:drop-shadow(0 18px 16px rgba(0,0,0,.7)) brightness(calc(1 + var(--h,0)*.12))}
+.f10-h .ac{padding:18px var(--pad) max(24px,env(safe-area-inset-bottom));display:grid;justify-items:center}
+.f10-b{position:relative;overflow:hidden;width:100%;max-width:440px;min-height:62px;border:0;border-radius:14px;background:#3B1407;color:#FFE7B8;font:600 19px/1.2 On,Arial,sans-serif;cursor:pointer;touch-action:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.f10-b::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#C5330A,#FFB52E);transform:scaleX(var(--h,0));transform-origin:0 50%}.f10-b span{position:relative}.f10-h.lit .f10-b{color:#2A0D02}
+.f10-c{position:relative;height:330svh;background:#070302;color:#fff}.f10-s{position:sticky;top:var(--top);height:calc(100svh - var(--top));overflow:hidden;isolation:isolate}
+.f10-s>div{position:absolute;inset:0;opacity:0;transition:opacity .5s;display:grid;align-content:end;isolation:isolate;padding:0 var(--pad) clamp(56px,10vh,110px)}.f10-s>div.on{opacity:1}
+.f10-s>div::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(7,3,2,.35),rgba(7,3,2,0) 30%,rgba(7,3,2,.86) 92%)}
+.pg .f10-s h2{font:400 clamp(58px,17vw,170px)/.92 PA,Georgia,serif;color:#fff;letter-spacing:-.01em}.pg .f10-s p{margin:14px 0 0;font-size:clamp(20px,1.8vw,27px);line-height:1.38;max-width:22em}
+.f10-m{position:relative;isolation:isolate;background:#D9D3C6;color:#1A120C;overflow:hidden;padding:clamp(44px,7vw,96px) var(--pad) clamp(50px,7vw,100px)}
+.f10-m .f10-f{position:relative;aspect-ratio:16/9;max-width:1100px;margin:0 calc(-1*var(--pad))}.f10-m video{z-index:0;mix-blend-mode:multiply;-webkit-mask:linear-gradient(90deg,transparent,#000 9% 91%,transparent);mask:linear-gradient(90deg,transparent,#000 9% 91%,transparent);clip-path:inset(3% 0 9%)}
+.pg.pg .f10-m h2{margin-top:14px;font-size:clamp(42px,11.6vw,110px);line-height:1;color:#7A0F14;text-wrap:balance}.pg .f10-m p{margin:16px 0 0;font-size:clamp(20px,1.7vw,26px);line-height:1.42;max-width:25em}
+@media(min-width:900px){.f10-m .f10-f{margin:0 auto}.pg.pg .f10-m h2,.pg.pg .f10-m p{max-width:none;margin-left:max(0px,calc(50% - 550px))}.f10-s>div,.f10-h .f10-w{padding-inline:max(var(--pad),calc(50vw - var(--cw,1240px)/2))}}
+@media(prefers-reduced-motion:reduce){.r10-g i{animation:none}.f10-c{height:auto}.f10-s{position:static;height:auto}.f10-s>div{position:relative;opacity:1;min-height:80svh}}
+@media(max-height:620px){.f10-h .f10-w{padding-top:14px}.pg .f10-h h1{font-size:54px}.pg .f10-h .f10-w p{font-size:23px;margin-top:4px}.f10-h .ac{padding-top:10px;padding-bottom:14px}.f10-b{min-height:54px}}
+
+#blik{scroll-margin-top:calc(var(--top) + 30px)}

@@ -3,6 +3,8 @@
 const fd=document.createElement('div');fd.className='qx-fd';fd.setAttribute('aria-hidden','true');const F=field(fd);
 const open=(b,now)=>{const was=st.querySelector('.qx-b.on');if(was===b&&!now)return;B.forEach(x=>{const o=x===b;x.classList.toggle('on',o);if(!o&&!sq)x.classList.remove('q');x.querySelector('.qx-bh').setAttribute('aria-expanded',o);x.querySelector('.qx-bx').inert=!o});
  if(F){fd.classList.remove('lit');setTimeout(()=>{if(!b.classList.contains('on'))return;b.prepend(fd);F.start(b.dataset.f);fd.classList.add('lit')},now?0:230)}};
+/* a closed shelf shows its pack whole, whatever the height of the phone */
+const thumb=()=>{if(wd.matches)return;const c=B[1].querySelector('.qx-pk'),W=innerWidth;B.forEach(b=>{const i=b.querySelector('.qx-pk'),r=i.getAttribute('width')/i.getAttribute('height'),bh=i.offsetHeight,bw=sq&&b.classList.contains('on')?W-40:i.offsetWidth,h=Math.min(bh,bw/r);i.style.setProperty('--ts',Math.min(48/h,84/(h*r)).toFixed(4))})};thumb();new ResizeObserver(thumb).observe(st);addEventListener('load',thumb);addEventListener('resize',thumb);
 let hv=0;B.forEach(b=>{const h=b.querySelector('.qx-bh');h.addEventListener('click',()=>open(b));h.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'&&wd.matches){clearTimeout(hv);hv=setTimeout(()=>open(b),160)}});h.addEventListener('pointerleave',()=>clearTimeout(hv));
  const q=b.querySelector('[data-qr]');if(q)q.addEventListener('click',()=>{const o=b.classList.toggle('q');q.textContent=o?'Показать упаковку':'Показать QR-код'});
  const c=b.querySelector('[data-cp]');if(c)c.addEventListener('click',()=>{const t=c.textContent;navigator.clipboard.writeText(c.dataset.cp).then(()=>{c.textContent='Ссылка скопирована';setTimeout(()=>c.textContent=t,1800)},()=>{})})});

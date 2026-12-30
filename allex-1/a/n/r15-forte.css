@@ -1,0 +1,12 @@
+/* round 15, Форте. The bottle stands in the middle of the lava, lit by it */
+.r14-v figure{position:relative}.r15-j{position:absolute;pointer-events:none;max-width:none}.r15-on img{visibility:hidden}
+@media(max-width:739px){.r10-age.r14-v video{width:136vw;max-width:none;height:112vw;left:-3vw}.r14-v::before{background:linear-gradient(#0A0403,rgba(10,4,3,0) 12vw 74vw,rgba(10,4,3,.86) 102vw,#0A0403 111vw)!important}.r10-age.r14-v figure{padding:23vw 0 0;justify-items:center;display:grid}.r10-age.r14-v figure img{width:47vw;margin:0 auto}.r10-age.r14-v .q-in{padding:17vw var(--pad) 46px}}
+@media(min-width:740px){.r10-age.r14-v figure{display:grid;justify-items:center;padding:70px 0 74px;margin-left:12%}}
+/* a few red lights that wink among the tulips */
+.r15-w{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.r15-w i{position:absolute;width:var(--s);height:var(--s);margin:calc(var(--s)/-2);opacity:0;background:radial-gradient(circle,#FFE3D6 0 4%,#FF4A5C 9%,rgba(255,30,60,.42) 17%,rgba(255,30,60,.12) 34%,transparent 52%),linear-gradient(90deg,transparent 4%,rgba(255,96,110,.9) 50%,transparent 96%) 50%/100% 1px no-repeat,linear-gradient(transparent 4%,rgba(255,96,110,.9) 50%,transparent 96%) 50%/1px 100% no-repeat;animation:r15w var(--d) ease-in-out var(--l) infinite}
+.r15-w.off i{animation-play-state:paused}
+@keyframes r15w{0%,100%{opacity:0;transform:scale(.3) rotate(0)}38%{opacity:.95;transform:scale(1) rotate(14deg)}52%{opacity:.55;transform:scale(.8) rotate(18deg)}64%{opacity:.85;transform:scale(.95) rotate(22deg)}84%{opacity:0;transform:scale(.4) rotate(30deg)}}
+@media(prefers-reduced-motion:reduce){.r15-w i{animation:none;opacity:.5}}
+/* Safari hands a canvas the film at the size it is shown, so it has to be shown at its full size to burn sharply inside the letters */
+.r14-w.r14-w video{left:0;top:0;width:100%;height:100%;object-fit:fill;opacity:.004;z-index:-1}

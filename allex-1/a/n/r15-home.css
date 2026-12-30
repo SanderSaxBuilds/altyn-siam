@@ -1,0 +1,8 @@
+/* round 15, home: the buttons, the goods and the carpet stand a little closer */
+@media(max-width:599px){.r5-top .bs{margin-top:24px}.r5-top .r5-row{padding-top:20px}.r5-top.r5-top.r5-top{padding-bottom:54px}}
+/* the chosen case is a step ahead of the others, not a jump */
+.on-b.r5-f.r5-f.r5-f[aria-pressed=true]{transform:scale(1.012);box-shadow:0 0 0 3px #F6D070,0 8px 18px rgba(8,0,2,.5)}
+.on-b.r5-f.r5-f.r5-f[aria-pressed=false] video{filter:brightness(.74) saturate(.82)}.on-b.r5-f.r5-f.r5-f[aria-pressed=false] span{opacity:1}
+@media(max-width:640px){.on-b.r5-f.r5-f.r5-f[aria-pressed=true] span{padding:9px 6px 10px}}
+/* tulips go down into the dark by themselves, no shade cuts them */
+@media(max-width:640px){.n-sh .n-w.n-w[data-k=r9f]::after{background:linear-gradient(#0B0908,rgba(11,9,8,0) 9% 74%,rgba(11,9,8,.6) 90%,#0B0908)}}

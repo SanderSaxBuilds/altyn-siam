@@ -1,0 +1,7 @@
+/* round 15, Prostate: the counter turns like the one in a car, whole drums, the last one all the time */
+(()=>{const r=document.querySelector('.r15-od');if(!r)return;const o=r.querySelector('.od'),n=r.querySelector('input'),u=r.querySelector('output'),still=matchMedia('(prefers-reduced-motion:reduce)').matches,B=[...o.children].map(i=>{const b=document.createElement('b');b.innerHTML=[0,1,2,3,4,5,6,7,8,9,0].map(d=>`<s>${d}</s>`).join('');i.replaceChildren(b);return b});let v=0,on=0,run=0,last=0;
+const goal=()=>Math.round(n.value*365.25),word=a=>{const d=a%10,h=a%100;return d===1&&h!==11?'год':d>1&&d<5&&(h<12||h>14)?'года':'лет'};
+const put=()=>{let c=1;for(let k=4;k>=0;k--){const p=10**(4-k),w=Math.floor(v/p)%10,f=k===4?v%1:c;B[k].style.transform=`translateY(${-(w+f)*68}px)`;/* a drum moves only while the one on its right goes from 9 to 0 */c=w===9?f:0}};
+const txt=()=>{u.textContent=n.value+' '+word(+n.value);n.setAttribute('aria-valuetext',u.textContent+', '+goal()+' ночей');n.style.setProperty('--v',(n.value-n.min)/(n.max-n.min)*100+'%')};
+const go=m=>{const d=Math.min(50,m-last)/1000;last=m;const g=goal(),e=g-v;if(Math.abs(e)<.02){v=g;put();run=0;return}v+=Math.sign(e)*Math.min(Math.abs(e),Math.max(.9,Math.abs(e)*3.4)*d);put();requestAnimationFrame(go)};
+const start=()=>{txt();if(still){v=goal();put();return}if(on&&!run){run=1;last=performance.now();requestAnimationFrame(go)}};n.addEventListener('input',start);txt();put();if(still)start();new IntersectionObserver(E=>{on=E[E.length-1].isIntersecting;if(on)start()},{threshold:.5}).observe(o)})();

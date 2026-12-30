@@ -1,0 +1,11 @@
+/* round 15: a slow emerald flame with ruby tongues burns inside the word Форте */
+(()=>{const w=document.querySelector('.r14-w');if(!w)return;const still=matchMedia('(prefers-reduced-motion:reduce)').matches,A=document.currentScript.src.replace(/[^/]*$/,''),c=document.createElement('canvas'),x=c.getContext('2d'),v=document.createElement('video'),i=new Image;
+c.setAttribute('aria-hidden','true');v.muted=v.loop=v.playsInline=true;v.setAttribute('muted','');v.setAttribute('playsinline','');v.setAttribute('aria-hidden','true');v.tabIndex=-1;v.preload='none';
+let W=0,H=0,D=1,on=0,m=null,last=-1;
+const size=()=>{const r=w.getBoundingClientRect();if(!r.width)return;const cs=getComputedStyle(w),fs=parseFloat(cs.fontSize),b=w.querySelector('b').getBoundingClientRect().bottom-r.top,px=fs*.12,py=fs*.1;D=Math.min(devicePixelRatio||1,2);W=Math.round((r.width+px*2)*D);H=Math.round((r.height+py*2)*D);c.width=W;c.height=H;c.style.cssText=`left:${-px}px;top:${-py}px;width:${W/D}px;height:${H/D}px`;
+ m=document.createElement('canvas');m.width=W;m.height=H;const y=m.getContext('2d');y.scale(D,D);y.font=`${cs.fontWeight} ${fs}px ${cs.fontFamily}`;y.textBaseline='alphabetic';let X=px;const T=w.dataset.t,ls=parseFloat(cs.letterSpacing)||0;
+ for(let k=0;k<T.length;k++){y.fillText(T[k],X,py+b);X+=y.measureText(T.slice(k,k+2)).width-(k+1<T.length?y.measureText(T[k+1]).width:0)+ls}
+ draw(1)};
+const draw=f=>{if(!m)return;const s=v.readyState>1&&v.currentTime>0?v:i.complete&&i.naturalWidth?i:null;if(!s||(!f&&v.currentTime===last))return;last=v.currentTime;const sw=s.videoWidth||s.naturalWidth,sh=s.videoHeight||s.naturalHeight,k=Math.max(W/sw,H/sh);x.globalCompositeOperation='copy';x.drawImage(s,(W-sw*k)/2,(H-sh*k)/2,sw*k,sh*k);x.globalCompositeOperation='destination-in';x.drawImage(m,0,0);w.classList.add('on')};
+const go=()=>{if(!on)return;requestAnimationFrame(go);draw()},play=()=>{const p=v.play();p&&p.catch(()=>addEventListener('touchstart',()=>on&&v.play().catch(()=>{}),{once:true,passive:true}))};
+i.onload=()=>draw(1);i.src=A+'r15-flame.webp';w.append(c,v);document.fonts.ready.then(()=>{size();new ResizeObserver(size).observe(w);if(still)return;v.src=A+'r15-flame.mp4';new IntersectionObserver(E=>{const e=E[E.length-1].isIntersecting;if(e&&!on){on=1;play();go()}else if(!e){on=0;v.pause()}}).observe(w)})})();

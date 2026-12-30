@@ -1,0 +1,15 @@
+/* round 15, IMPEGRA: threads of light and grain over the sunrise */
+.r15-l,.r15-g{position:absolute;pointer-events:none}.r15-l{mix-blend-mode:screen}
+.r15-g{inset:0;overflow:hidden;opacity:.17;mix-blend-mode:overlay}.r15-g::before{content:"";position:absolute;inset:-140px;background:url(r15-grain.webp) 0 0/190px;animation:r15g .9s steps(1) infinite}
+@keyframes r15g{0%{transform:translate(0,0)}14%{transform:translate(-61px,37px)}28%{transform:translate(43px,-72px)}42%{transform:translate(-94px,-28px)}56%{transform:translate(77px,58px)}70%{transform:translate(-22px,-101px)}85%{transform:translate(108px,14px)}}
+@media(max-width:739px){.i-film .r15-l{top:0;left:50%;width:158vw;height:89vw;margin-left:-70vw}}
+@media(min-width:740px){.i-film .r15-l{left:-2%;top:8%;width:104%;height:96%}}
+@media(prefers-reduced-motion:reduce){.r15-g::before{animation:none}}
+/* take her hand: press and hold */
+.r15-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.i-cn .r15-c{-webkit-mask:linear-gradient(transparent,#000 34%);mask:linear-gradient(transparent,#000 34%)}
+.i-note .x5q{transition:opacity .35s}.r5i .i-note .x5q{min-height:2.05em}
+.r15-h{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;justify-content:center;width:100%;max-width:420px;min-height:66px;padding:0 26px;border:2px solid #FFC98F;border-radius:33px;background:rgba(52,10,26,.62);color:#FFE9D2;font:600 19px/1.15 On,sans-serif;cursor:pointer;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:none;-webkit-tap-highlight-color:transparent;transition:transform .25s,background .3s}
+.r15-h::before{content:"";position:absolute;inset:-2px;z-index:-1;background:linear-gradient(90deg,#E8622A,#FFB45C 70%,#FFE2A8);transform-origin:0 50%;transform:scaleX(var(--p,0))}
+.r15-h span{position:relative;transition:color .2s}.r15-h.hold{transform:scale(.975)}.r15-h.half span{color:#33060F}.r15-h.half{border-color:#FFE2A8}
+.r15-h:focus-visible{outline:3px solid #fff;outline-offset:4px}
+@media(prefers-reduced-motion:no-preference){.r15-h:not(.hold):not(.done){animation:r15h 2.4s ease-in-out infinite}@keyframes r15h{0%,34%,100%{box-shadow:0 0 0 0 rgba(255,170,96,.5)}10%{box-shadow:0 0 0 7px rgba(255,170,96,.12)}17%{box-shadow:0 0 0 3px rgba(255,170,96,.3)}28%{box-shadow:0 0 0 13px rgba(255,170,96,0)}}}

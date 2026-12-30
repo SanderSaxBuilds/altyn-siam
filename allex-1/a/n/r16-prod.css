@@ -1,0 +1,33 @@
+/* round 15, Prostate Complex: the name sits lower, the wall is shorter */
+@media(max-width:739px){.p8-top.p8-top{height:clamp(560px,calc(100svh - 116px),684px)}.p8-top .p8-h{top:46px}.p8-top .p8-pk{bottom:5.5%!important}.p8-top .p9-v.p9-v{top:44px!important;height:calc(100% - 44px)!important;-webkit-mask:linear-gradient(transparent,#000 24%)!important;mask:linear-gradient(transparent,#000 24%)!important}.p8-top .p9-v.p9-v::after{background:linear-gradient(#0A2A1C 4%,rgba(8,34,23,.86) 15%,rgba(8,34,23,.74) 21%,rgba(8,34,23,0) 31% 78%,#0E3A29 97%)!important}}
+/* the words come closer to the pack */
+@media(max-width:739px){.p8-top.p8-top{height:clamp(540px,calc(100svh - 132px),664px)}.p8-top .p8-pk{bottom:3%!important}.p6-earth .p-buy.p-buy{padding-top:10px}}
+/* breakfast, lunch and dinner in warm evening light */
+.p8-day .p8-s video{filter:none!important}
+.p8-day .p8-s::after{background:linear-gradient(#0B1A14,rgba(11,26,20,0) 13% 87%,#0B1A14),linear-gradient(90deg,rgba(9,24,17,.72),rgba(9,24,17,.34) 44%,rgba(9,24,17,0) 74%)!important}.p8-day h3,.p8-day p{text-shadow:0 2px 14px rgba(4,16,10,.8)}
+@media(min-width:740px){.p8-day .p8-s::after{background:linear-gradient(rgba(9,24,17,.45),rgba(9,24,17,0) 40% 60%,rgba(9,24,17,.6)),linear-gradient(90deg,#0B1A14,rgba(11,26,20,0) 14% 86%,#0B1A14)!important}}
+/* yearly check: the car has three lamps, the man has one */
+.r5p .p-core.p-core{padding-bottom:26px}
+.r16-to{margin-top:26px;max-width:420px;padding:16px 16px 18px;border-radius:22px;background:linear-gradient(#17251D,#0B1610);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),inset 0 0 0 1px rgba(255,255,255,.05),0 20px 30px -12px rgba(0,14,8,.8)}
+.r16-to svg.dl{display:block;width:100%;max-width:330px;height:auto;margin:0 auto -14px}
+.p-core .r16-to p{margin:0 0 14px!important;min-height:2.5em;display:grid;place-items:center;text-align:center;font:400 22px/1.2 PA,Georgia,serif;color:#F6D08A;max-width:none}
+.r16-to .lm{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.r16-to button{display:grid;justify-items:center;align-content:center;gap:7px;min-height:88px;padding:8px 2px;border:0;border-radius:14px;background:#0A110D;box-shadow:inset 0 0 0 1px rgba(255,255,255,.09),inset 0 6px 14px rgba(0,0,0,.6);color:#FFB02E;font:500 15px/1 On,sans-serif;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:color .25s,background .25s}
+.r16-to button svg{width:36px;height:36px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 6px rgba(255,150,20,.65))}
+.r16-to button b{font-weight:500;color:#EFE7D2}.r16-to button[aria-pressed=true]{color:#5FE08E;background:#0D2A1A}.r16-to button[aria-pressed=true] svg{filter:drop-shadow(0 0 7px rgba(70,230,130,.6))}
+.r16-to button:focus-visible{outline:2px solid #fff;outline-offset:2px}.r16-to .gl{transition:opacity .5s;opacity:0}.r16-to.ok .gl{opacity:1}
+@media(max-width:739px){.p8-say.p8-say{padding-top:22px}}
+@media(min-width:740px){.p-core .r16-to{grid-column:1/-1;justify-self:center;display:grid;grid-template-columns:330px 1fr;column-gap:44px;align-items:center;width:min(860px,100%);max-width:none;margin-top:34px;padding:26px 34px;box-sizing:border-box}.r16-to svg.dl{grid-row:1/3;margin:0}.p-core .r16-to p{align-self:end;font-size:27px;margin:0 0 18px!important}.r16-to .lm{align-self:start}}
+/* Секрет: rain on the window, a red flower alight behind it */
+.s6-red .f6.r15-win::after{background:linear-gradient(#1a0207,rgba(22,2,7,.30) 15%,rgba(22,2,7,.40) 85%,#1a0207)}.s6-red .r15-win~*{text-shadow:0 1px 10px rgba(18,0,4,.85)}
+.r15-win video{width:100%;height:100%;object-fit:cover}
+/* резина: words stand on shade, the six films end softly */
+.c6 .c6-say{padding-bottom:58px;background:linear-gradient(rgba(18,2,5,0),#120205 92%)}.c6-pick.c9.c9{padding-top:34px}
+@media(min-width:740px){.c6 .c6-say{padding-bottom:84px}.c6-pick.c9.c9{padding-top:56px}}
+.c6-silks::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(34,8,0,.66),rgba(34,8,0,.40) 25%,rgba(34,8,0,0) 47% 58%,rgba(30,6,0,.72) 82%,rgba(26,5,0,.84));transition:opacity .3s}.c6-deck[data-on=x3] .c6-silks::after{opacity:0}
+.c6-deck:not([data-on=x3]) :is(.c6-t h2,.c6-t p,.c6-tabs a,h1){text-shadow:0 1px 3px rgba(26,5,0,.75),0 2px 16px rgba(26,5,0,.6)}.c6-deck:not([data-on=x3]) .c6-n{text-shadow:0 4px 26px rgba(26,5,0,.55)}
+.c6-tabs a.c6-tabs a,.c6-tabs a{opacity:.86}.c6-tabs a.on{opacity:1;box-shadow:none;background:linear-gradient(currentColor,currentColor) 50% 100%/calc(100% - 18px) 3px no-repeat}
+@media(min-width:740px){.c6-tabs a.on{background-size:calc(100% - 28px) 3px}}
+.c9 .c6-g.c6-g{gap:0}.c9 .c6-g.c6-g video{filter:none;-webkit-mask:linear-gradient(90deg,transparent,#000 13% 87%,transparent);mask:linear-gradient(90deg,transparent,#000 13% 87%,transparent)}.c9 .c6-g.c6-g button::after{content:""!important;display:block!important;position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(#120205,rgba(18,2,5,0) 13% 80%,#120205);border:0;box-shadow:none}
+.c9 .c6-g.c6-g b.b,.c9 .c6-g.c6-g b{background:none;padding:0;left:18px;bottom:20px;text-shadow:0 2px 10px #120205,0 0 4px #120205}
+.c9 .c6-g.c6-g button[aria-pressed=true]{box-shadow:none}.c9 .c6-g.c6-g [aria-pressed=true] video{filter:brightness(1.22)}.c9 .c6-g.c6-g [aria-pressed=true] b{background:#F6D070!important;color:#2a0409;padding:9px 13px 8px;left:12px;bottom:12px;text-shadow:none}

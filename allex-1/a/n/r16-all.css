@@ -1,0 +1,11 @@
+/* round 16, all pages: the full name keeps together, the contact buttons are easier to hit */
+.r16-nm sup{font-size:.36em;vertical-align:super;line-height:0;margin-left:.04em;font-family:On,sans-serif}
+h2 .r16-nm i{font-style:normal;display:block}.r5-p .r16-nm i{display:block;font-style:normal}.r16-nm i{font-style:normal}
+.n-cx.n-cx a{min-height:66px}.n-cx.n-cx a.wa{min-height:78px;font-size:20px;gap:14px;border-radius:16px}.n-cx.n-cx a.wa svg{width:32px;height:32px}
+/* papers: the name of the paper stands under the carpet, not on its edge */
+.r5-fan.r5-fan.r5-fan{height:calc(100vw + 122px)}.r5-fan .r5-cap.r5-cap{bottom:auto;top:calc(100vw + 18px)}
+@media(min-width:600px){.r5-fan.r5-fan.r5-fan{height:690px}.r5-fan .r10-rug.r10-rug{height:570px}.r5-fan button.on,.r5-fan button{top:287px}.r5-fan .r5-cap.r5-cap{top:588px}}
+/* Двойной удар: two names side by side, the long one on two lines */
+.sg.sg button .r16-nm,.sg.sg button .r16-nm i{display:block;position:static;width:auto;height:auto;transform:none;background:none;text-align:left;white-space:nowrap}
+.sg.sg button{font-size:clamp(26px,2.7vw,40px)!important;text-align:left}.sg.sg{align-items:flex-end}
+@media(max-width:374px){.sg.sg button{font-size:23px!important}.sg.sg{gap:18px!important}}

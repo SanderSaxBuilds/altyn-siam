@@ -1,0 +1,25 @@
+/* round 14, Форте */
+/* the word: a blue flame inside the letters, the plain ink stays under it until the first frame is there */
+.r14-w{position:relative;display:inline-block}.r14-w b{display:inline-block;width:0;height:0;vertical-align:baseline}.r14-w canvas{position:absolute;max-width:none;pointer-events:none}.r14-w video{position:absolute;left:0;top:0;width:2px;height:2px;opacity:.01;pointer-events:none}
+.r14-w.on{color:transparent}
+/* the course: every pack is seen from another side, one capsule speaks for its ten */
+.r10-m.r14-m .bx{max-width:none;padding:0 3%;display:flex;justify-content:center;align-items:flex-end}.r10-m.r14-m .bx img{width:auto;height:clamp(168px,47vw,300px);max-width:none}
+.r10-m.r14-m .cp{display:flex;width:auto;max-width:none;align-items:center;justify-content:center;gap:9px;margin-top:16px;font:400 clamp(19px,5vw,25px)/1 PA,Georgia,serif;color:#FFF3DC}.r10-m.r14-m .cp i{width:15px;transform:rotate(24deg)}
+[data-n="2"] .r10-m.r14-m .bx img{height:clamp(96px,26vw,150px)}[data-n="2"] .r10-m.r14-m .cp{width:auto;gap:6px;font-size:clamp(15px,4vw,20px)}[data-n="2"] .r10-m.r14-m .cp i{width:10px}
+@media(max-width:899px){[data-n="2"] .r10-m.r14-m{flex-wrap:wrap;gap:24px 0}[data-n="2"] .r10-m.r14-m li{flex:0 0 33.3%}[data-n="2"] .r10-m.r14-m .bx img{height:clamp(140px,38vw,220px)}[data-n="2"] .r10-m.r14-m b{font-size:clamp(17px,4.9vw,23px)}}
+@media(min-width:900px){.r10-m.r14-m .bx img{height:min(23vw,330px)}[data-n="2"] .r10-m.r14-m .bx img{height:min(14vw,190px)}[data-n="2"] .r10-m.r14-m .bx{max-width:none}}
+/* age is no obstacle: a lava fountain in slow motion, the jar stands in front of it. No masks on the film, only a plain shade over it */
+.r10-age.r14-v{background:#0A0403}.r14-v::before{background:linear-gradient(#0A0403,rgba(10,4,3,0) 9%,rgba(10,4,3,0) 36%,rgba(10,4,3,.86) 58%,#0A0403 66%)!important}
+.r10-age.r14-v video{position:absolute;z-index:-2;left:0;top:0;width:100%;height:92vw;object-fit:cover;object-position:30% 50%;filter:brightness(.86)}
+.r10-age.r14-v figure{padding:20vw 7vw 0 0;justify-items:end}.r10-age.r14-v figure img{width:47vw;transform:none;filter:drop-shadow(0 18px 16px rgba(20,4,0,.8))}.r10-age.r14-v .q-in{padding:7vw var(--pad) 46px}
+@media(min-width:740px){.r10-age.r14-v{min-height:620px;grid-template-columns:50fr 50fr}.r14-v::before{background:linear-gradient(#0A0403,rgba(10,4,3,0) 9% 82%,#0A0403 99%),linear-gradient(90deg,rgba(10,4,3,0) 36%,rgba(10,4,3,.93) 55%)!important}.r10-age.r14-v video{width:62%;height:100%;object-position:60% 50%}.r10-age.r14-v figure{align-self:end;padding:70px 26% 34px 0;justify-items:center}.r10-age.r14-v figure img{width:auto;height:470px}.r10-age.r14-v .q-in{padding:60px var(--pad)}}
+/* two blows: one bolt, then the other, over the same storm */
+.h-ink.r14-d{position:relative;overflow:hidden;isolation:isolate;background:#05061A;color:#F4F1FF}.r14-d>video{position:absolute;z-index:-2;left:0;top:0;width:100%;height:100vw;object-fit:cover}
+.r14-d::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#05061A,rgba(5,6,26,0) 34px,rgba(5,6,26,0) 72vw,#05061A 99vw)}
+.r14-d .f-twin.f-twin{border:0;padding-top:43vw;padding-bottom:52px}.pg .r14-d .f-twin h2{font-size:clamp(46px,13vw,96px);line-height:1}.r14-d .f-twin img{filter:drop-shadow(0 16px 14px rgba(2,3,20,.85))}
+@media(min-width:740px){.r14-d>video{height:100%;object-position:0 0}.r14-d::before{background:linear-gradient(#05061A,rgba(5,6,26,0) 60px,rgba(5,6,26,0) 74%,#05061A 99%)}.r14-d .f-twin.f-twin{padding-top:210px;padding-bottom:64px;min-height:600px;box-sizing:border-box}}
+@media(prefers-reduced-motion:reduce){.r14-d>video{object-fit:cover}}
+.r14-v::before{background:linear-gradient(#0A0403,rgba(10,4,3,0) 9vw 52vw,rgba(10,4,3,.9) 80vw,#0A0403 90vw)!important}
+.r14-d>video{filter:brightness(1.3) contrast(1.06)}
+@media(min-width:740px){.r14-v::before{background:linear-gradient(#0A0403,rgba(10,4,3,0) 9% 82%,#0A0403 99%),linear-gradient(90deg,rgba(10,4,3,0) 34%,rgba(10,4,3,.94) 52%,#0A0403 61%)!important}}
+@media(min-width:900px){.r10-m.r14-m .bx img{height:min(13.6vw,240px)}[data-n="2"] .r10-m.r14-m .bx img{height:min(12vw,190px)}}

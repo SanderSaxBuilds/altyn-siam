@@ -1,0 +1,18 @@
+/* round 13, home */
+/* Форте: tulips of the steppe get up when the pack comes */
+.n-sh .n-w.n-w[data-k=r9f]{background:#080A1E}
+.n-w[data-k=r9f]::before{content:"";display:block!important;position:absolute;inset:0;opacity:calc(.25 + .75*var(--up,0));background:radial-gradient(62% 46% at 50% 47%,rgba(58,74,190,.62),rgba(30,36,120,.42) 46%,transparent)!important;animation:none!important;transform:none!important}
+.n-sh .n-w.n-w[data-k=r9f]::after{background:linear-gradient(#0B0908,rgba(11,9,8,0) 10% 64%,rgba(11,9,8,.80) 84%,#0B0908 97%)}
+@media(max-width:640px){.n-sh:has([data-k=r9f]) .pk.pk{height:122vw;padding-bottom:9vw}.n-w.n-w[data-k=r9f]{height:146vw!important}}
+@media(min-width:741px){.n-w.n-w[data-k=r9f]::before{background:radial-gradient(34% 62% at 29% 52%,rgba(58,74,190,.62),rgba(30,36,120,.42) 50%,transparent)!important}.n-sh .n-w.n-w[data-k=r9f]::after{background:linear-gradient(#0B0908,rgba(11,9,8,0) 12% 78%,#0B0908 98%),linear-gradient(90deg,rgba(11,9,8,0) 50%,rgba(11,9,8,.88) 66%)}.n-sh:has([data-k=r9f]){min-height:min(860px,100svh)}.n-sh:has([data-k=r9f]) .pk.pk{top:60%}.n-sh:has([data-k=r9f]) .pk img{max-height:470px}}
+/* papers: the carpet without its two borders */
+.r10-rug.r10-rug::before,.r10-rug.r10-rug::after{content:none}
+/* four tiles: the chosen one is lit, framed and named on a gold plate, the other three wait in the dark */
+.on-g.on-g{overflow:visible}
+.on-b.r5-f.r5-f.r5-f{transition:filter .4s,box-shadow .35s,transform .45s cubic-bezier(.2,.8,.2,1);overflow:hidden}
+.on-b.r5-f.r5-f.r5-f[aria-pressed=false]{filter:none!important}.on-b.r5-f.r5-f.r5-f[aria-pressed=false] video{filter:brightness(.52) saturate(.6)}.on-b.r5-f.r5-f.r5-f[aria-pressed=false] span{opacity:.82}
+.on-b.r5-f.r5-f.r5-f[aria-pressed=true]{z-index:3;filter:none;transform:scale(1.045);box-shadow:0 0 0 5px #F6D070,0 0 0 8px #3A0D14,0 18px 34px 6px rgba(8,0,2,.75)}
+.on-b.r5-f.r5-f.r5-f[aria-pressed=true]::after{display:none}
+.on-b.r5-f.r5-f.r5-f[aria-pressed=true] span.span,.on-b.r5-f.r5-f.r5-f[aria-pressed=true] span{position:absolute;left:0;right:0;bottom:0;width:auto;margin:0;padding:12px 6px 13px;background:#F6D070;color:#2A0A10;text-shadow:none;border:0;text-decoration:none;line-height:1.05;font-weight:700}
+.on-b.r5-f.r5-f.r5-f[aria-pressed=true] span::after,.on-b.r5-f.r5-f.r5-f[aria-pressed=true] span::before{content:none!important}
+@media(hover:hover){.on-b.r5-f.r5-f.r5-f[aria-pressed=false]:hover video{filter:brightness(.85) saturate(.9)}}

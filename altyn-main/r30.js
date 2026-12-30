@@ -1,0 +1,2 @@
+// loops of the ALLEX goods: loaded when they come near, playing only while seen
+(()=>{const s=matchMedia('(prefers-reduced-motion:reduce)').matches,m=innerWidth<=760?'-m':'';document.querySelectorAll('video[data-v]').forEach(v=>{v.poster=v.dataset.v+m+'.webp';if(s)return;new IntersectionObserver(([e])=>{if(e.isIntersecting){if(!v.src){v.src=v.dataset.v+m+'.mp4'}v.play().catch(()=>{})}else v.pause()},{rootMargin:'160px'}).observe(v)})})();

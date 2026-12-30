@@ -1,0 +1,34 @@
+/* 29 Dec 2026 */
+/* threads as on the first page: they come up softly and go away softly */
+:is(#_,html) .tz.tz.tz{-webkit-mask:linear-gradient(transparent,#000 120px,#000 calc(100% - 120px),transparent);mask:linear-gradient(transparent,#000 120px,#000 calc(100% - 120px),transparent)}
+:is(#_,html) :is(.it,.dh)>.tz.tz.tz{-webkit-mask:linear-gradient(#000 calc(100% - 140px),transparent);mask:linear-gradient(#000 calc(100% - 140px),transparent)}
+/* catalog: no threads, behind every pack a soft shadow in the pack's own colour */
+:is(#_,html) .cg.cg.cg .ln.lq.lq .g.f.f:before{background:url(a/arch-l.svg) 50% 0/100% auto no-repeat,radial-gradient(74% 46% at 50% 66%,rgba(var(--pc),.30),rgba(var(--pc),.10) 62%,transparent),linear-gradient(rgba(24,20,16,.55),rgba(17,15,13,.2) 70%,transparent)}
+:is(#_,html) .cg.cg.cg .ln.lq.lq .g.f.f:after{content:"";display:block;position:absolute;z-index:-3;inset:0 calc((100% - 100cqw)/2 - 30px) -58px;margin-top:calc(-1*var(--hd2) - 26px);width:auto;height:auto;transform:none;pointer-events:none;background:radial-gradient(closest-side,rgba(var(--pc),.30),rgba(var(--pc),.13) 54%,transparent);-webkit-mask:none;mask:none}
+/* ALLEX: the cut of an old tree with the fire in its heart */
+.c-allex{--rk:11,9,8}
+.c-allex main{background:#0B0908}
+.rgx{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:#0B0908}
+.rgx canvas{position:absolute;inset:0;width:100%;height:100%}
+.rgx:after{content:"";position:absolute;inset:0;background:linear-gradient(#0B0908,rgba(var(--rk),0) 16% 80%,#0B0908),linear-gradient(90deg,#0B0908 4%,rgba(var(--rk),.80) 30%,rgba(var(--rk),0) 54%)}
+.rv>.rgx:after,.lh>.rgx:after{background:linear-gradient(#0B0908,rgba(var(--rk),0) 16% 80%,#0B0908),linear-gradient(270deg,#0B0908 4%,rgba(var(--rk),.80) 34%,rgba(var(--rk),0) 58%)}
+:is(#_,html).js .c-allex .dh.d-allex,:is(#_,html) .c-allex .as3.as3{position:relative;isolation:isolate;background:none}
+:is(#_,html) .c-allex .dh.d-allex .gb.gb.gb{width:min(100cqw,800px);aspect-ratio:2.32}
+:is(#_,html) .c-allex .dh .gb>.g.f.f:before,:is(#_,html) .c-allex .as3 .aph>.fs>.g.f.f:before{background:radial-gradient(closest-side,rgba(8,5,3,.72),rgba(8,5,3,.34) 56%,transparent)}
+:is(#_,html) .c-allex .g.f>img:not(.rf){filter:drop-shadow(0 18px 20px rgba(0,0,0,.5))}
+.c-allex .as3 h2{font:600 clamp(33px,3.3vw,50px)/1.1 EM,"El Messiri",C7,serif}
+.c-allex .as3 h2 a{color:#F3D08A}
+.c-allex .as3 .sb{font-size:18px;margin-top:8px}
+.c-allex .as3 h3{color:#F3D08A}
+@media(min-width:761px){:is(#_,html) .c-allex .as3.as3{margin-top:0;min-height:760px}
+:is(#_,html) .c-allex .as3 .aph>.fs.fs.fs.fs{--ph:min(470px,40vw);--mw:86%}}
+@media(max-width:760px){.rgx.rgx:after{background:linear-gradient(#0B0908,rgba(var(--rk),0) 12% 56%,rgba(var(--rk),.86) 84%,#0B0908)}
+.dh>.rgx{bottom:auto;height:min(142vw,620px)}
+.as3>.rgx{bottom:auto;height:min(124vw,560px)}
+:is(#_,html) .c-allex .dh.d-allex .gb.gb.gb{width:min(100cqw,470px);aspect-ratio:1}
+:is(#_,html) .c-allex .dh .gb>.g.f.f.forte{--x:50!important;--y:42!important;--h:57!important}
+:is(#_,html) .c-allex .dh .gb>.g.f.f.impegra{--x:28.5!important;--y:4!important;--h:30!important}
+:is(#_,html) .c-allex .dh .gb>.g.f.f.complex{--x:78.5!important;--y:4!important;--h:39!important}
+:is(#_,html) .c-allex .dh .gb>.g.f.f.forte .rf{display:none}
+:is(#_,html) .c-allex .dh.dh .pc .st.gr.gr.gr{padding-top:16px}
+:is(#_,html) .c-allex .as3 .aph.aph>.fs.fs.fs.fs{--ph:320px;--mw:min(86%,350px);padding-top:44px}}

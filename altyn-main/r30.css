@@ -1,0 +1,51 @@
+/* 30 Dec 2026. Every department stands on its own material: lacquer, silk, banana leaf, silver, hammered bronze, celadon */
+:is(#_,html) .bm.bm{position:absolute;inset:0;z-index:-1;display:block;overflow:hidden;pointer-events:none;width:auto;height:auto;margin:0;max-width:none}
+:is(#_,html) .tzz.tzz{position:relative;isolation:isolate}
+.k-oils{--bm:url(a/b/oils.webp);--bs:url(a/b/oils-m.webp)}.k-balms{--bm:url(a/b/balms.webp);--bs:url(a/b/balms-m.webp)}.k-inhalers{--bm:url(a/b/inhalers.webp);--bs:url(a/b/inhalers-m.webp)}.k-tea{--bm:url(a/b/tea.webp);--bs:url(a/b/tea-m.webp)}.k-care{--bm:url(a/b/care.webp);--bs:url(a/b/care-m.webp)}.k-herbs{--bm:url(a/b/herbs.webp);--bs:url(a/b/herbs-m.webp)}.k-silk{--bm:url(a/b/grey.webp);--bs:url(a/b/grey-m.webp)}
+/* behind the goods of the first screen */
+:is(#_,html) .it>.bm.m1{background:radial-gradient(30% 56% at 25% 46%,rgba(10,7,5,.10),rgba(10,7,5,.46)),var(--bm) 0 40%/cover;-webkit-mask:linear-gradient(90deg,#000 34%,rgba(0,0,0,.18) 60%,rgba(0,0,0,.10)),linear-gradient(#000 calc(100% - 150px),transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#000 34%,rgba(0,0,0,.18) 60%,rgba(0,0,0,.10)),linear-gradient(#000 calc(100% - 150px),transparent);mask-composite:intersect}
+:is(#_,html) .dh>.bm.m1{background:radial-gradient(34% 60% at 74% 48%,rgba(10,7,5,.10),rgba(10,7,5,.46)),var(--bm) 100% 40%/cover;-webkit-mask:linear-gradient(270deg,#000 40%,rgba(0,0,0,.20) 62%,rgba(0,0,0,.08)),linear-gradient(#000 calc(100% - 150px),transparent);-webkit-mask-composite:source-in;mask:linear-gradient(270deg,#000 40%,rgba(0,0,0,.20) 62%,rgba(0,0,0,.08)),linear-gradient(#000 calc(100% - 150px),transparent);mask-composite:intersect}
+@media(max-width:760px){:is(#_,html) :is(.it,.dh)>.bm.m1{bottom:auto;height:min(122vw,520px);background:radial-gradient(56% 44% at 50% 46%,rgba(10,7,5,.08),rgba(10,7,5,.40)),var(--bs) 50% 0/cover;-webkit-mask:linear-gradient(#000 66%,transparent);mask:linear-gradient(#000 66%,transparent)}}
+/* the other rooms of the page: silk in the colour of the department, the ikat net, the material once more, all of it quiet */
+:is(#_,html) .bm.m2{background:var(--bm) 50% 50%/cover rgb(var(--r2,150,110,60));background-blend-mode:multiply;opacity:.34;-webkit-mask:linear-gradient(transparent,#000 24% 72%,transparent);mask:linear-gradient(transparent,#000 24% 72%,transparent)}
+:is(#_,html) .bm.m3{background:var(--bm) 50% 60%/cover;opacity:.27;-webkit-mask:linear-gradient(transparent,#000 24% 76%,transparent);mask:linear-gradient(transparent,#000 24% 76%,transparent)}
+:is(#_,html) .bm.net{background:linear-gradient(rgba(255,214,140,0),rgba(255,214,140,.13) 22% 78%,rgba(255,214,140,0));-webkit-mask:url(a/z/net.webp) 50% 0/168px auto;mask:url(a/z/net.webp) 50% 0/168px auto}
+:is(#_,html) .b7>.bm.net{background:rgba(255,220,150,.13);-webkit-mask-size:120px auto;mask-size:120px auto}
+@media(max-width:760px){:is(#_,html) :is(.bm.m2,.bm.m3){background-image:var(--bs)}}
+/* ALLEX goods keep the pictures of their own site */
+:is(#_,html) .rgx video,:is(#_,html) .bx video{position:absolute;max-width:none;object-fit:cover}
+.c-allex .as3>.rgx.x-dawn,.c-allex .as3>.rgx.x-root,.c-allex .as3>.rgx.x-volc{background:#0B0908}
+.c-allex .rgx[data-tulips]{background:radial-gradient(38% 60% at 74% 46%,rgba(52,66,176,.60),rgba(20,24,84,.40) 60%,transparent),#0B0908}
+:is(#_,html) .it>.bx{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+:is(#_,html) .it>.bx[data-tulips]{background:radial-gradient(36% 64% at 25% 46%,rgba(52,66,176,.66),rgba(20,24,84,.44) 60%,transparent)}
+.x-volc video{left:23%;top:-380px;width:1300px;height:1462px;margin-left:-618px}
+.rv>.x-volc video{left:75%}
+.x-dawn video{right:0;top:0;width:70%;height:100%;-webkit-mask:linear-gradient(90deg,transparent,#000 46%);mask:linear-gradient(90deg,transparent,#000 46%)}
+.x-root{background:url(a/x/root.webp) 0 0/cover!important}
+:is(#_,html) .it>.x-dawn video{right:auto;left:0;width:64%;-webkit-mask:none;mask:none}
+:is(#_,html) .it>.bx{-webkit-mask:linear-gradient(90deg,#000 34%,transparent 58%),linear-gradient(#000 74%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#000 34%,transparent 58%),linear-gradient(#000 74%,transparent);mask-composite:intersect}
+@media(min-width:761px){.c-allex .as3>.rgx.rgx:after{background:linear-gradient(#0B0908,rgba(11,9,8,0) 16% 80%,#0B0908),linear-gradient(270deg,#0B0908 20%,rgba(11,9,8,.84) 46%,rgba(11,9,8,0) 64%)}
+.c-allex .as3.rv>.rgx.rgx:after{background:linear-gradient(#0B0908,rgba(11,9,8,0) 16% 80%,#0B0908),linear-gradient(90deg,#0B0908 20%,rgba(11,9,8,.84) 42%,rgba(11,9,8,0) 62%)}
+:is(#_,html) .dh.lf>.bm.m1{background:radial-gradient(34% 60% at 25% 48%,rgba(10,7,5,.10),rgba(10,7,5,.46)),var(--bm) 0 40%/cover;-webkit-mask:linear-gradient(90deg,#000 40%,rgba(0,0,0,.20) 62%,rgba(0,0,0,.08)),linear-gradient(#000 calc(100% - 150px),transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#000 40%,rgba(0,0,0,.20) 62%,rgba(0,0,0,.08)),linear-gradient(#000 calc(100% - 150px),transparent);mask-composite:intersect}}
+@media(max-width:760px){.x-dawn.x-dawn video{-webkit-mask:none;mask:none}
+.c-allex .rgx[data-tulips]{background:radial-gradient(76% 46% at 50% 44%,rgba(52,66,176,.66),rgba(20,24,84,.42) 60%,transparent),#0B0908}
+:is(#_,html) .it>.bx{bottom:auto;height:min(118vw,500px)}
+:is(#_,html) .it>.bx[data-tulips]{background:radial-gradient(76% 56% at 50% 46%,rgba(52,66,176,.66),rgba(20,24,84,.42) 60%,transparent)}
+:is(#_,html) .it>.bx{-webkit-mask:linear-gradient(#000 60%,transparent 98%);mask:linear-gradient(#000 60%,transparent 98%)}
+:is(#_,html) .c-allex #forte.as3 .aph.aph>.fs.fs.fs.fs{padding-top:37vw}.as3>.rgx.x-volc.x-volc{height:min(150vw,660px)}
+.x-volc.x-volc video{left:50%;top:-33vw;width:128vw;height:144vw;margin-left:-61vw}
+.x-dawn.x-dawn video,:is(#_,html) .it>.x-dawn video{left:0;right:0;width:100%;height:100%}
+.x-root{background:url(a/x/root-m.webp) 50% 0/cover!important}}
+/* catalog arches: the golden hall and its threads are back, under half strength, the pack stays first */
+:is(#_,html) .cg.cg.cg .ln.lq.lq .g.f.f:before{background:url(a/arch-l.svg) 50% 0/100% auto no-repeat,radial-gradient(74% 46% at 50% 66%,rgba(var(--pc),.26),rgba(var(--pc),.08) 62%,transparent),url(a/b/th.webp) 50% 100%/100% 74% no-repeat,linear-gradient(rgba(14,12,10,.62),rgba(14,12,10,.54) 60%,rgba(14,12,10,.70)),var(--rm) 50% 100%/cover;background-blend-mode:normal,normal,soft-light,normal,normal}
+/* new drawings */
+:is(#_,html) .as4 img.dw.dw{width:auto;max-width:92px;height:62px;filter:saturate(.8) brightness(.86);opacity:.95}
+:is(#_,html) .as4 [aria-selected=true] img.dw.dw,:is(#_,html) .as4 button:hover img.dw.dw{filter:none;opacity:1}
+:is(#_,html) .st7.st7 img.ic6[src*="30."]{width:128px;height:128px}
+@media(max-width:760px){:is(#_,html) .st7.st7 img.ic6[src*="30."]{width:104px;height:104px;margin-inline:-4px}}
+/* the name of the shop: warm light walks slowly over the gold */
+.lgw{position:relative;display:block}.lgw>img{display:block}
+.gl{position:absolute;pointer-events:none;background:linear-gradient(105deg,#B9812F 0,#E9C274 12%,#FFF3CF 20%,#EDB48A 28%,#D9A045 40%,#B9812F 50%,#E9C274 62%,#FFF3CF 70%,#EDB48A 78%,#D9A045 90%,#B9812F 100%) 0 0/300% 100%;animation:gl 11s linear infinite}
+@keyframes gl{to{background-position:-150% 0}}
+.lgw .gl.gl{inset:0;margin:0!important;-webkit-mask:url(a/lockup.svg) 50% 50%/100% 100% no-repeat;mask:url(a/lockup.svg) 50% 50%/100% 100% no-repeat}
+@media(prefers-reduced-motion:reduce){.gl{animation:none}}

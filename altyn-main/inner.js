@@ -2,8 +2,7 @@
 (()=>{const R=document.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)').matches,B=document.body,N=11,PH=48,TOP=8,OWN=10;
 const ON=[['.it',.58,.5],['.dh',.62,.52],['.b7',.5,.36],['.hgt,.as3,.sol,.tee,.ro,.pr,.rk',.6,.42],['*',.5,.36]];
 const D7={oils:0,balms:1,inhalers:2,tea:4,care:5,herbs:6,allex:7,siam:8},dep=e=>{for(const x of [e,e.closest('[class*="d-"]'),B])if(x)for(const k in D7)if(x.classList.contains('d-'+k)||x.classList.contains('c-'+k))return D7[k];return 8};
-document.querySelectorAll('.tzz').forEach(s=>new IntersectionObserver(([e])=>s.classList.toggle('tzv',e.isIntersecting),{rootMargin:'40px 0px'}).observe(s));
-let E=[...document.querySelectorAll('main .wy,#goods .wy')];if(!E.length)return;
+let E=[...document.querySelectorAll('main .it,main .s6,main .b7,main .sim,main .dh,main .wy,main .stp,main .nx,#goods .hgt,#goods>.as3,#goods>.sol,#goods>.tee,#goods>.ro,#goods .pr,#goods>.rk')].filter(e=>!e.querySelector(':scope>.rgx,:scope>.bx'));if(!E.length)return;
 const c=document.createElement('canvas'),g=c.getContext('webgl',{alpha:true,premultipliedAlpha:true,antialias:false,depth:false,preserveDrawingBuffer:true,powerPreference:'low-power'});if(!g)return;
 const FS=`precision highp float;uniform sampler2D A;uniform vec2 Z,S;uniform float N,K,R,X,L,F,Q;
 vec3 at(float x,float r){return texture2D(A,vec2(x,(K+clamp(r,.01,.99)*.98+.01)/N)).rgb;}

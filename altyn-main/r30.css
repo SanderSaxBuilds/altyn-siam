@@ -2,40 +2,44 @@
 :is(#_,html) .bm.bm{position:absolute;inset:0;z-index:-1;display:block;overflow:hidden;pointer-events:none;width:auto;height:auto;margin:0;max-width:none}
 :is(#_,html) .tzz.tzz{position:relative;isolation:isolate}
 .k-oils{--bm:url(a/b/oils.webp);--bs:url(a/b/oils-m.webp)}.k-balms{--bm:url(a/b/balms.webp);--bs:url(a/b/balms-m.webp)}.k-inhalers{--bm:url(a/b/inhalers.webp);--bs:url(a/b/inhalers-m.webp)}.k-tea{--bm:url(a/b/tea.webp);--bs:url(a/b/tea-m.webp)}.k-care{--bm:url(a/b/care.webp);--bs:url(a/b/care-m.webp)}.k-herbs{--bm:url(a/b/herbs.webp);--bs:url(a/b/herbs-m.webp)}.k-silk{--bm:url(a/b/grey.webp);--bs:url(a/b/grey-m.webp)}
-/* behind the goods of the first screen */
-:is(#_,html) .it>.bm.m1{background:radial-gradient(30% 56% at 25% 46%,rgba(10,7,5,.10),rgba(10,7,5,.46)),var(--bm) 0 40%/cover;-webkit-mask:linear-gradient(90deg,#000 34%,rgba(0,0,0,.18) 60%,rgba(0,0,0,.10)),linear-gradient(#000 calc(100% - 150px),transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#000 34%,rgba(0,0,0,.18) 60%,rgba(0,0,0,.10)),linear-gradient(#000 calc(100% - 150px),transparent);mask-composite:intersect}
-:is(#_,html) .dh>.bm.m1{background:radial-gradient(34% 60% at 74% 48%,rgba(10,7,5,.10),rgba(10,7,5,.46)),var(--bm) 100% 40%/cover;-webkit-mask:linear-gradient(270deg,#000 40%,rgba(0,0,0,.20) 62%,rgba(0,0,0,.08)),linear-gradient(#000 calc(100% - 150px),transparent);-webkit-mask-composite:source-in;mask:linear-gradient(270deg,#000 40%,rgba(0,0,0,.20) 62%,rgba(0,0,0,.08)),linear-gradient(#000 calc(100% - 150px),transparent);mask-composite:intersect}
-@media(max-width:760px){:is(#_,html) :is(.it,.dh)>.bm.m1{bottom:auto;height:min(122vw,520px);background:radial-gradient(56% 44% at 50% 46%,rgba(10,7,5,.08),rgba(10,7,5,.40)),var(--bs) 50% 0/cover;-webkit-mask:linear-gradient(#000 66%,transparent);mask:linear-gradient(#000 66%,transparent)}}
-/* the other rooms of the page: silk in the colour of the department, the ikat net, the material once more, all of it quiet */
-:is(#_,html) .bm.m2{background:var(--bm) 50% 50%/cover rgb(var(--r2,150,110,60));background-blend-mode:multiply;opacity:.34;-webkit-mask:linear-gradient(transparent,#000 24% 72%,transparent);mask:linear-gradient(transparent,#000 24% 72%,transparent)}
-:is(#_,html) .bm.m3{background:var(--bm) 50% 60%/cover;opacity:.27;-webkit-mask:linear-gradient(transparent,#000 24% 76%,transparent);mask:linear-gradient(transparent,#000 24% 76%,transparent)}
-:is(#_,html) .bm.net{background:linear-gradient(rgba(255,214,140,0),rgba(255,214,140,.13) 22% 78%,rgba(255,214,140,0));-webkit-mask:url(a/z/net.webp) 50% 0/168px auto;mask:url(a/z/net.webp) 50% 0/168px auto}
-:is(#_,html) .b7>.bm.net{background:rgba(255,220,150,.13);-webkit-mask-size:120px auto;mask-size:120px auto}
+/* the threads stay everywhere. The material of the department only breathes behind the goods of the first screen */
+:is(#_,html) :is(.it,.dh)>.bm.m1{background:var(--bm) 0 40%/cover;opacity:.30;-webkit-mask:radial-gradient(27% 50% at 25% 44%,#000 20%,transparent);mask:radial-gradient(27% 50% at 25% 44%,#000 20%,transparent)}
+:is(#_,html) .dh>.bm.m1{background-position:100% 40%;-webkit-mask:radial-gradient(30% 54% at 74% 48%,#000 20%,transparent);mask:radial-gradient(30% 54% at 74% 48%,#000 20%,transparent)}
+@media(min-width:761px){:is(#_,html) .dh.lf>.bm.m1{background-position:0 40%;-webkit-mask:radial-gradient(30% 54% at 25% 48%,#000 20%,transparent);mask:radial-gradient(30% 54% at 25% 48%,#000 20%,transparent)}}
+@media(max-width:760px){:is(#_,html) :is(.it,.dh)>.bm.m1{bottom:auto;height:min(108vw,440px);background:var(--bs) 50% 30%/cover;opacity:.32;-webkit-mask:radial-gradient(62% 46% at 50% 48%,#000 12%,transparent);mask:radial-gradient(62% 46% at 50% 48%,#000 12%,transparent)}}
+:is(#_,html) :is(.bm.m2,.bm.m3){background:var(--bm) 50% 50%/cover;opacity:.10;-webkit-mask:linear-gradient(transparent,#000 30% 60%,transparent);mask:linear-gradient(transparent,#000 30% 60%,transparent)}
 @media(max-width:760px){:is(#_,html) :is(.bm.m2,.bm.m3){background-image:var(--bs)}}
-/* ALLEX goods keep the pictures of their own site */
-:is(#_,html) .rgx video,:is(#_,html) .bx video{position:absolute;max-width:none;object-fit:cover}
-.c-allex .as3>.rgx.x-dawn,.c-allex .as3>.rgx.x-root,.c-allex .as3>.rgx.x-volc{background:#0B0908}
+/* ALLEX goods keep the living backgrounds of their own site: tulips, lava, crowns, vessels */
+:is(#_,html) .rgx video{position:absolute;max-width:none;object-fit:cover}
 .c-allex .rgx[data-tulips]{background:radial-gradient(38% 60% at 74% 46%,rgba(52,66,176,.60),rgba(20,24,84,.40) 60%,transparent),#0B0908}
 :is(#_,html) .it>.bx{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
 :is(#_,html) .it>.bx[data-tulips]{background:radial-gradient(36% 64% at 25% 46%,rgba(52,66,176,.66),rgba(20,24,84,.44) 60%,transparent)}
-.x-volc video{left:23%;top:-380px;width:1300px;height:1462px;margin-left:-618px}
-.rv>.x-volc video{left:75%}
-.x-dawn video{right:0;top:0;width:70%;height:100%;-webkit-mask:linear-gradient(90deg,transparent,#000 46%);mask:linear-gradient(90deg,transparent,#000 46%)}
-.x-root{background:url(a/x/root.webp) 0 0/cover!important}
-:is(#_,html) .it>.x-dawn video{right:auto;left:0;width:64%;-webkit-mask:none;mask:none}
-:is(#_,html) .it>.bx{-webkit-mask:linear-gradient(90deg,#000 34%,transparent 58%),linear-gradient(#000 74%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#000 34%,transparent 58%),linear-gradient(#000 74%,transparent);mask-composite:intersect}
-@media(min-width:761px){.c-allex .as3>.rgx.rgx:after{background:linear-gradient(#0B0908,rgba(11,9,8,0) 16% 80%,#0B0908),linear-gradient(270deg,#0B0908 20%,rgba(11,9,8,.84) 46%,rgba(11,9,8,0) 64%)}
-.c-allex .as3.rv>.rgx.rgx:after{background:linear-gradient(#0B0908,rgba(11,9,8,0) 16% 80%,#0B0908),linear-gradient(90deg,#0B0908 20%,rgba(11,9,8,.84) 42%,rgba(11,9,8,0) 62%)}
-:is(#_,html) .dh.lf>.bm.m1{background:radial-gradient(34% 60% at 25% 48%,rgba(10,7,5,.10),rgba(10,7,5,.46)),var(--bm) 0 40%/cover;-webkit-mask:linear-gradient(90deg,#000 40%,rgba(0,0,0,.20) 62%,rgba(0,0,0,.08)),linear-gradient(#000 calc(100% - 150px),transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#000 40%,rgba(0,0,0,.20) 62%,rgba(0,0,0,.08)),linear-gradient(#000 calc(100% - 150px),transparent);mask-composite:intersect}}
-@media(max-width:760px){.x-dawn.x-dawn video{-webkit-mask:none;mask:none}
+.c-allex .as3>.rgx.x-lava{background:#0A0403}.x-lava video{left:0;top:0;width:64%;height:100%;object-position:62% 50%;filter:brightness(.72)}
+.x-crown.x-crown.x-crown{background:linear-gradient(#1E1408,#2B1D0A 50%,#140D06)}
+.x-crown .cr{position:absolute;display:block;left:0;top:0;bottom:0;width:calc(100% + 320px);background:url(a/x/crown.svg) 0 0/160px 240px;opacity:.8;will-change:transform;animation:cr1 11s linear infinite}
+.x-crown .cr.c2{background-position:80px 120px;opacity:.5;animation-duration:16s;animation-direction:reverse}
+@keyframes cr1{to{transform:translate3d(-160px,0,0)}}@keyframes cr2{to{transform:translate3d(-120px,0,0)}}
+.x-vein.x-vein.x-vein{background:#2A0C12}.x-vein .n-w,.x-vein .vn{position:absolute;inset:0;width:100%;height:100%}.x-vein .vn{opacity:0;transition:opacity .6s}.x-vein .vn.on{opacity:1}
+@media(min-width:761px){.c-allex .as3>.rgx.rgx:after{background:linear-gradient(#0B0908,rgba(11,9,8,0) 14% 82%,#0B0908),linear-gradient(270deg,#0B0908 20%,rgba(11,9,8,.88) 46%,rgba(11,9,8,0) 62%)}
+.c-allex .as3.rv>.rgx.rgx:after{background:linear-gradient(#0B0908,rgba(11,9,8,0) 14% 82%,#0B0908),linear-gradient(90deg,#0B0908 20%,rgba(11,9,8,.88) 42%,rgba(11,9,8,0) 60%)}
+:is(#_,html) .it>.bx:after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(14,12,9,0) 74%,#0E0C09),linear-gradient(90deg,rgba(14,12,9,0) 36%,#0E0C09 58%)}}
+@media(max-width:760px){.x-crown .cr{background-size:120px 180px;animation-name:cr2}.x-crown .cr.c2{background-position:60px 90px}
 .c-allex .rgx[data-tulips]{background:radial-gradient(76% 46% at 50% 44%,rgba(52,66,176,.66),rgba(20,24,84,.42) 60%,transparent),#0B0908}
-:is(#_,html) .it>.bx{bottom:auto;height:min(118vw,500px)}
+:is(#_,html) .it>.bx{bottom:auto;height:min(112vw,470px)}
+:is(#_,html) .it>.bx:after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(14,12,9,0) 58%,#0E0C09 97%)}
 :is(#_,html) .it>.bx[data-tulips]{background:radial-gradient(76% 56% at 50% 46%,rgba(52,66,176,.66),rgba(20,24,84,.42) 60%,transparent)}
-:is(#_,html) .it>.bx{-webkit-mask:linear-gradient(#000 60%,transparent 98%);mask:linear-gradient(#000 60%,transparent 98%)}
-:is(#_,html) .c-allex #forte.as3 .aph.aph>.fs.fs.fs.fs{padding-top:37vw}.as3>.rgx.x-volc.x-volc{height:min(150vw,660px)}
-.x-volc.x-volc video{left:50%;top:-33vw;width:128vw;height:144vw;margin-left:-61vw}
-.x-dawn.x-dawn video,:is(#_,html) .it>.x-dawn video{left:0;right:0;width:100%;height:100%}
-.x-root{background:url(a/x/root-m.webp) 50% 0/cover!important}}
+.x-lava.x-lava video{width:100%;height:100%;object-position:34% 50%}}
+/* an ALLEX page has one ground under its first screen, no floor line across the flowers */
+:is(#_,html) .it.it.it.it.d-allex{background:#0E0C09}
+/* home, ALLEX: a low wide panel of its own behind each pack, the pack stands out of it */
+.th3>li>.hp{display:block;grid-row:1;grid-column:1;align-self:end;justify-self:stretch;height:58%;margin:0 -4px 4px;border-radius:14px;position:relative;z-index:0;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(240,205,130,.30)}
+.hp-impegra{background:url(a/x/crown.svg) 50% 30%/96px 144px,linear-gradient(#3A270D,#1D1307)}.hp-forte{background:linear-gradient(rgba(12,16,66,.10),rgba(8,10,40,.35)),url(a/x/field.webp) 40% 22%/150% auto,#0E1240}.hp-complex{background:linear-gradient(rgba(42,12,18,0),rgba(42,12,18,.3)),url(a/x/vess.webp) 50% 20%/150% auto,#3A1019}
+@media(max-width:760px){.th3.th3>li>.hp{grid-row:1/3;height:122px;margin:0 -6px 0 -6px}}
+/* small buttons: solid, one height, the label in the middle, no threads through them */
+:is(#_,html) .plus.plus,:is(#_,html) .b.s.s{background:#1B1812;box-shadow:inset 0 0 0 1px rgba(236,190,100,.62)}
+:is(#_,html) .plus.plus{height:46px;padding:0 18px 0 14px;gap:9px;line-height:1;color:#F0C772}:is(#_,html) .plus.plus span{display:block;line-height:20px;padding-bottom:2px}
+:is(#_,html) .plus.plus.on,:is(#_,html) .b.s.s.on{background:#33270F}
+@media(hover:hover){:is(#_,html) .plus.plus:hover,:is(#_,html) .b.s.s:hover{background:#2C2618}}
 /* catalog arches: the golden hall and its threads are back, under half strength, the pack stays first */
 :is(#_,html) .cg.cg.cg .ln.lq.lq .g.f.f:before{background:url(a/arch-l.svg) 50% 0/100% auto no-repeat,radial-gradient(74% 46% at 50% 66%,rgba(var(--pc),.26),rgba(var(--pc),.08) 62%,transparent),url(a/b/th.webp) 50% 100%/100% 74% no-repeat,linear-gradient(rgba(14,12,10,.62),rgba(14,12,10,.54) 60%,rgba(14,12,10,.70)),var(--rm) 50% 100%/cover;background-blend-mode:normal,normal,soft-light,normal,normal}
 /* new drawings */
@@ -49,3 +53,7 @@
 @keyframes gl{to{background-position:-150% 0}}
 .lgw .gl.gl{inset:0;margin:0!important;-webkit-mask:url(a/lockup.svg) 50% 50%/100% 100% no-repeat;mask:url(a/lockup.svg) 50% 50%/100% 100% no-repeat}
 @media(prefers-reduced-motion:reduce){.gl{animation:none}}
+:is(#_,html) .d-allex .fl7.fl7.fl7{background:linear-gradient(rgba(8,6,4,0),rgba(8,6,4,.5) 40%,rgba(0,0,0,0))}
+@media(min-width:761px){.th3.th3>li>.g.f{grid-row:1;grid-column:1}.th3.th3>li>.tt{grid-row:2;grid-column:1}}
+@media(max-width:760px){.c-allex #impegra>.rgx.rgx.rgx{height:min(84vw,372px)}.hp-impegra{background:url(a/x/crown.svg) 50% 8px/66px 99px,linear-gradient(#4A3311,#1D1307)}}
+:is(#_,html) .it>.bx canvas{position:absolute;left:0;top:0;width:100%;height:100%}
